@@ -1992,16 +1992,16 @@
      "sha256": "2d6bf03bf0f03a4de18a41d3c25213859b930440379091b611b280399bb3b163"
     },
     {
-     "path": "assets/images/story/mapa_cidade_gigante.jpg",
-     "remote": "assets__images__story__mapa_cidade_gigante.jpg.b64",
-     "bytes": 1903120,
-     "sha256": "8daff98cc9c1694bc36d31ad9fd82649e02ebeaadf6cf3a2eb5962bd6d5b55ae"
+     "path": "assets/images/story/mapa_feliz_v232.jpg",
+     "remote": "assets__images__story__mapa_feliz_v232.jpg.b64",
+     "bytes": 3152707,
+     "sha256": "b90cd9b7260c19aa84725d3f550a8272197bdd668274e58a8ec2cc57304f0ae7"
     },
     {
-     "path": "assets/images/story/mapa_cidade_gigante_v231.jpg",
-     "remote": "assets__images__story__mapa_cidade_gigante_v231.jpg.b64",
-     "bytes": 2570956,
-     "sha256": "12df594d4f3e863c0a61d042351c8d7299ff664dd31bc91d87de07c310cb7df9"
+     "path": "assets/images/story/mapa_triste_v232.jpg",
+     "remote": "assets__images__story__mapa_triste_v232.jpg.b64",
+     "bytes": 2029280,
+     "sha256": "3a8fcadbfceb15406009db3c60c11e6b10c1d1e5ad7092e7664a3730f4886e50"
     },
     {
      "path": "assets/images/story/mapa_pais.jpg",
