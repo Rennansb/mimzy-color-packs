@@ -1,0 +1,1997 @@
+{
+ "version": 3,
+ "baseUrl": "https://raw.githubusercontent.com/Rennansb/mimzy-color-packs/main/packs/",
+ "packs": [
+  {
+   "id": "theme_galaxy",
+   "namePt": "Tema Galáxia (essencial)",
+   "embedded": true,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_galaxy.webp",
+     "remote": "assets__images__themes__theme_galaxy.webp.b64",
+     "bytes": 30810,
+     "sha256": "ca202a340ae145229a800d8c4b1129044c551faa8d99af3c67608e1d73f76e89"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_classic.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_classic.webp.b64",
+     "bytes": 33604,
+     "sha256": "5ad19a24b5dc5261a53d6e597e656a2e1f774d8cc2eb788dccd5387978db808f"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_chromatography.webp.b64",
+     "bytes": 56774,
+     "sha256": "470d526043087d70f9da51fd0ad8dc4c15b4da30dc24df8b76414aa7fe230fd4"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_microscope.webp.b64",
+     "bytes": 113496,
+     "sha256": "73e94bdef844114c05fdbbaf1677e9aabf70fff289fe0236a42b49e8cf24dea5"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_conveyor.webp.b64",
+     "bytes": 79360,
+     "sha256": "f9e61944422ed65a09ce02e8d6f884bf4673fd79c0664dfd0a831cc241016e75"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_filters.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_filters.webp.b64",
+     "bytes": 45608,
+     "sha256": "520ec5bc79e7796117703d7046322025475849c2dddb9090e963d5b1b610efb9"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_formula.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_formula.webp.b64",
+     "bytes": 75632,
+     "sha256": "6a66f24a524d8691312f993918a17520a2542365d9f2d1abb215b4e4f4daee87"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_prism.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_prism.webp.b64",
+     "bytes": 56146,
+     "sha256": "e68b157e5b854871af64b36e565f0d0b166f6ef552c520627c0148996adc5796"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_colorimeter.webp.b64",
+     "bytes": 82342,
+     "sha256": "d608278fd7c35dbe3205c387c60c0fdf0517c268f05544616baf91113c379fdc"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_galaxy_memory.webp",
+     "remote": "assets__images__themes__pack__theme_galaxy_memory.webp.b64",
+     "bytes": 36536,
+     "sha256": "9f03b56621c122b0c2be701347b68c0ff241929a3d093e923b309fe53cd38e4a"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
+     "remote": "assets__music__packs__shared__ambient_espacial_floating_cities.ogg.b64",
+     "bytes": 643781,
+     "sha256": "b2dd11a4959687829dbc883759cfca789eaa8eed7af7acdbaa7e3b1a4cf97729"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_mistico_virtutes_instrumenti.ogg",
+     "remote": "assets__music__packs__shared__ambient_mistico_virtutes_instrumenti.ogg.b64",
+     "bytes": 596447,
+     "sha256": "d1c203727690c540d5c26e39a1e42c143603574efa8897fb2928c33f9d960e7c"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_rio_river_flute.ogg",
+     "remote": "assets__music__packs__shared__flauta_rio_river_flute.ogg.b64",
+     "bytes": 746823,
+     "sha256": "222c85162d60685db16a6d9f5ff6a1fba89e478442a2c644e78141f8dc8f064a"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_white.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_white.ogg.b64",
+     "bytes": 598445,
+     "sha256": "d25eacaaec019d1658d274318c482cf4a50e5ac886028b1c8010878e7836c85e"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_03.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_03.ogg.b64",
+     "bytes": 554130,
+     "sha256": "f3d34fb1590567381c07f9e8113f435a4ff397947460c256727702171e335a77"
+    }
+   ]
+  },
+  {
+   "id": "theme_ocean",
+   "namePt": "Tema Oceano",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_ocean.webp",
+     "remote": "assets__images__themes__theme_ocean.webp.b64",
+     "bytes": 54376,
+     "sha256": "e4ef28a4a36a3938962511a65eef4eee57279635247e4a11f61a87106cee1e05"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_classic.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_classic.webp.b64",
+     "bytes": 55274,
+     "sha256": "0d85875a3e98b6c6d63412f64d423601751b52f36c5999be38005875fc63c95a"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_chromatography.webp.b64",
+     "bytes": 79976,
+     "sha256": "1fd4206691028c1e202bb7558976765f4a3f3cbefbe5bd71d1a91440a1c25859"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_microscope.webp.b64",
+     "bytes": 132652,
+     "sha256": "ad347a37379f2f6d99c3705931ee7ec0c3d387968e1206da96e424724ddf039b"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_conveyor.webp.b64",
+     "bytes": 84876,
+     "sha256": "f473146da5657c27a6eded522bd04491465ac868b28ab36d3452273267f3facd"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_filters.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_filters.webp.b64",
+     "bytes": 65484,
+     "sha256": "16a2385945320ed516d16535b5c1f65e33ee07f903b2516c57ecb1473e79c8df"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_formula.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_formula.webp.b64",
+     "bytes": 87954,
+     "sha256": "d2af29105ac49ddff46d7b873a4601ed162baaa40d1a446856b0993555f5615f"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_prism.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_prism.webp.b64",
+     "bytes": 102802,
+     "sha256": "385145fa70e5980345c77e44b7909dc6d7c50b7dd3abda21420c4103bed8425b"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_colorimeter.webp.b64",
+     "bytes": 82376,
+     "sha256": "f8082105cdaf4e9b4d6edd9e31fbb874722fc763ba63fa3077670677ffe87f7c"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_ocean_memory.webp",
+     "remote": "assets__images__themes__pack__theme_ocean_memory.webp.b64",
+     "bytes": 54938,
+     "sha256": "9b165d841161f3d600903fa10b00be8e69284942ded511288905f7116dcf6cb3"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_oceanicas_string_impromptu_number_1.ogg",
+     "remote": "assets__music__packs__shared__cordas_oceanicas_string_impromptu_number_1.ogg.b64",
+     "bytes": 622876,
+     "sha256": "86d0de72fe6b7b0b06bfc0f53906932652c26014422a47402280301b0070e150"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_mar_on_the_shore.ogg",
+     "remote": "assets__music__packs__shared__flauta_mar_on_the_shore.ogg.b64",
+     "bytes": 643188,
+     "sha256": "0cf612502d3e2fc3f8f5cb9535d444cadd9e86a536611e4c22b2fa95e3814e56"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_suaves_water_lily.ogg",
+     "remote": "assets__music__packs__shared__cordas_suaves_water_lily.ogg.b64",
+     "bytes": 656349,
+     "sha256": "fe5cd21c0ca0c06fa1c60119c13a4129be983314fe1896c8ff94e31c0951b821"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_rio_river_flute.ogg",
+     "remote": "assets__music__packs__shared__flauta_rio_river_flute.ogg.b64",
+     "bytes": 746823,
+     "sha256": "222c85162d60685db16a6d9f5ff6a1fba89e478442a2c644e78141f8dc8f064a"
+    },
+    {
+     "path": "assets/music/packs/shared/violoncelo_piano_reawakening.ogg",
+     "remote": "assets__music__packs__shared__violoncelo_piano_reawakening.ogg.b64",
+     "bytes": 466302,
+     "sha256": "c04e91efc4acc68bc3bf816911b9c74fb84f43f0654c875db6503fee144cb1c1"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_zen_healing.ogg",
+     "remote": "assets__music__packs__shared__flauta_zen_healing.ogg.b64",
+     "bytes": 677090,
+     "sha256": "60641788eaefdceccef48e0bfe41d5dde5911c47cf539871d21c405824e6910a"
+    }
+   ]
+  },
+  {
+   "id": "theme_neon",
+   "namePt": "Tema Neon",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_neon.webp",
+     "remote": "assets__images__themes__theme_neon.webp.b64",
+     "bytes": 103316,
+     "sha256": "12cc2065f8e4c589f76740a10ee419903ca9765231ecb42f35f202460813c74d"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_classic.webp",
+     "remote": "assets__images__themes__pack__theme_neon_classic.webp.b64",
+     "bytes": 95640,
+     "sha256": "0acd518a159a45eaa0c17543daa191121325b6d6f93cfbf073b74fd9c81dcc3a"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_neon_chromatography.webp.b64",
+     "bytes": 92376,
+     "sha256": "ea2bf4da86174f1299095287a8290f8a99baeb6ee0afc8bdde78125bbb24bb08"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_neon_microscope.webp.b64",
+     "bytes": 113758,
+     "sha256": "11a01330fced235134e35f898c7d88bb1650562b7684249a4906cb76a4cdc830"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_neon_conveyor.webp.b64",
+     "bytes": 68944,
+     "sha256": "039187350dd3a5fb74e377156d829b771e65c6b1ef65e52ec2ebd2b4e5e0ccb3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_filters.webp",
+     "remote": "assets__images__themes__pack__theme_neon_filters.webp.b64",
+     "bytes": 79426,
+     "sha256": "3400101d65680eafb6392d987d68364ee0de90c8979c60f1f80c15f711ed2f97"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_formula.webp",
+     "remote": "assets__images__themes__pack__theme_neon_formula.webp.b64",
+     "bytes": 110894,
+     "sha256": "a484a3543857db0a4915dd4646c1d2ab52440424882d66e4aa25899745d91532"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_prism.webp",
+     "remote": "assets__images__themes__pack__theme_neon_prism.webp.b64",
+     "bytes": 100828,
+     "sha256": "63afacda9a612c24abe413884542d1ce3ea63e78f96893a8ab02d3042b807b5d"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_neon_colorimeter.webp.b64",
+     "bytes": 111506,
+     "sha256": "fa721132240d8e6db8f680f1058a0a957469de58fdf6a23446297304bd39e8bc"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_neon_memory.webp",
+     "remote": "assets__images__themes__pack__theme_neon_memory.webp.b64",
+     "bytes": 58180,
+     "sha256": "5ae65573bab9b482dd705f96af98e3b026d1b79dcc8abb3a912c1449432ec2a7"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
+     "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
+     "bytes": 636752,
+     "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    },
+    {
+     "path": "assets/music/packs/shared/celesta_magica_dance_of_the_sugar_plum_fairies.ogg",
+     "remote": "assets__music__packs__shared__celesta_magica_dance_of_the_sugar_plum_fairies.ogg.b64",
+     "bytes": 625776,
+     "sha256": "6b6e9289a6db55c6c6548464154e665b2a371743d65b0949126ccab27daba451"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_white.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_white.ogg.b64",
+     "bytes": 598445,
+     "sha256": "d25eacaaec019d1658d274318c482cf4a50e5ac886028b1c8010878e7836c85e"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
+     "remote": "assets__music__packs__shared__ambient_espacial_floating_cities.ogg.b64",
+     "bytes": 643781,
+     "sha256": "b2dd11a4959687829dbc883759cfca789eaa8eed7af7acdbaa7e3b1a4cf97729"
+    },
+    {
+     "path": "assets/music/packs/shared/cristal_valsa_frost_waltz.ogg",
+     "remote": "assets__music__packs__shared__cristal_valsa_frost_waltz.ogg.b64",
+     "bytes": 598322,
+     "sha256": "ea36b61d938c151b3696cf30140602444ad70dde36ed05b469c132179f7a312c"
+    }
+   ]
+  },
+  {
+   "id": "theme_candy",
+   "namePt": "Tema Doce",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_candy.webp",
+     "remote": "assets__images__themes__theme_candy.webp.b64",
+     "bytes": 52272,
+     "sha256": "2f116278fbdbe48eab6325904874e8d2e9d4716f6c6ed59a73d2ef3e48599999"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_classic.webp",
+     "remote": "assets__images__themes__pack__theme_candy_classic.webp.b64",
+     "bytes": 55224,
+     "sha256": "63eb69d8510a3edd94af5c6822b1f1ab20be5e7f64773bfb5ab17ddee76e5477"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_candy_chromatography.webp.b64",
+     "bytes": 66102,
+     "sha256": "66bb2d8a1605c76991bbce83ffb9b0305e1ca1f2d29a20181283028869d3be7f"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_candy_microscope.webp.b64",
+     "bytes": 90760,
+     "sha256": "b34c566c1e5bc2768af4089bd07405764eaf92744b60573d8623bc028dad7731"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_candy_conveyor.webp.b64",
+     "bytes": 86428,
+     "sha256": "a410e996e1f8059988cdec3bf573592a0479aadc627a486da4e7c7af0e8d1fa0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_filters.webp",
+     "remote": "assets__images__themes__pack__theme_candy_filters.webp.b64",
+     "bytes": 64806,
+     "sha256": "1373961551d945137afb0d5eae5e0bd613f2a074cb1e1d97d2ea7a09981bcc8e"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_formula.webp",
+     "remote": "assets__images__themes__pack__theme_candy_formula.webp.b64",
+     "bytes": 105352,
+     "sha256": "e65aa795b8da3f760a3114bcd5187c3ce33ebcebb72a2521463baeeff42ee314"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_prism.webp",
+     "remote": "assets__images__themes__pack__theme_candy_prism.webp.b64",
+     "bytes": 100622,
+     "sha256": "5d4fed01163b544af0d796ac17ca4ada6dc01e215cb264ee0ce09a82bb8140f0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_candy_colorimeter.webp.b64",
+     "bytes": 97354,
+     "sha256": "90163b015c8bbe694d2de874f2f42f5a7e625f4803a8987bcbb2ac212543ec21"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_candy_memory.webp",
+     "remote": "assets__images__themes__pack__theme_candy_memory.webp.b64",
+     "bytes": 82406,
+     "sha256": "03a72fb8322aa5e60393b9845164205a8a35f7f238f18f0ecdd7750561f84fe3"
+    },
+    {
+     "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
+     "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
+     "bytes": 636752,
+     "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_alegre_two_together.ogg",
+     "remote": "assets__music__packs__shared__piano_alegre_two_together.ogg.b64",
+     "bytes": 602335,
+     "sha256": "4cdf17c14ef74e6c76fd004f9962666b1a9940e37ce0bcccb5c2ec89519cc05c"
+    },
+    {
+     "path": "assets/music/packs/shared/celesta_magica_dance_of_the_sugar_plum_fairies.ogg",
+     "remote": "assets__music__packs__shared__celesta_magica_dance_of_the_sugar_plum_fairies.ogg.b64",
+     "bytes": 625776,
+     "sha256": "6b6e9289a6db55c6c6548464154e665b2a371743d65b0949126ccab27daba451"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_cristalina_enchanted_journey.ogg",
+     "remote": "assets__music__packs__shared__harpa_cristalina_enchanted_journey.ogg.b64",
+     "bytes": 698212,
+     "sha256": "ceb37befe7da5321545c1483f40f8ad1a6e8ae448bf521eeb6c386cb849a0c98"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    }
+   ]
+  },
+  {
+   "id": "theme_sunset",
+   "namePt": "Tema Pôr do Sol",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_sunset.webp",
+     "remote": "assets__images__themes__theme_sunset.webp.b64",
+     "bytes": 113672,
+     "sha256": "ddad84e308514feed2d8a4e5950d678435ce988c80be2265e50bb5c35e6080c3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_classic.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_classic.webp.b64",
+     "bytes": 107888,
+     "sha256": "5360cd002a7cc91849305643a8d678915684ce3a474f0be485e03680f5204778"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_chromatography.webp.b64",
+     "bytes": 91316,
+     "sha256": "6f4110096721851ce85ed091d1c48c88ccf5ccc8fb4175acca882ec0c0210e19"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_microscope.webp.b64",
+     "bytes": 101960,
+     "sha256": "a17ab4a541d3e52c2f977e567b225588f0ea13e0dad8d24815e4d41e24e85ed3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_conveyor.webp.b64",
+     "bytes": 147638,
+     "sha256": "8fc0358c515ed60efbb60f36aeffb267189e4ad4df335db8163f43e353c2c28b"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_filters.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_filters.webp.b64",
+     "bytes": 72336,
+     "sha256": "1288200a39192156f847f4dbff23a4e822c36a009c280fb025c911150a41ecf6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_formula.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_formula.webp.b64",
+     "bytes": 128392,
+     "sha256": "d148ae165ce365436d2b4cb98baace2c106ee6d8ad299104f1d6de8208db5b29"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_prism.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_prism.webp.b64",
+     "bytes": 143666,
+     "sha256": "f57f047ec3287c7987dd43b58236641db2ae1f603a6896b6f8a7d52984c8eff3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_colorimeter.webp.b64",
+     "bytes": 110122,
+     "sha256": "03acc6052d5021f0fff8853ce4e7753b2cb96e915d4c65b32a121ef348f7708d"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sunset_memory.webp",
+     "remote": "assets__images__themes__pack__theme_sunset_memory.webp.b64",
+     "bytes": 94246,
+     "sha256": "6daf72bd7f25f517376158437f601be21ea8bfc9b1f60834ca10f6f92d567baa"
+    },
+    {
+     "path": "assets/music/packs/shared/folk_calmo_evening.ogg",
+     "remote": "assets__music__packs__shared__folk_calmo_evening.ogg.b64",
+     "bytes": 674065,
+     "sha256": "d951609d40a60967006607b103d17a1c86dc9ac71f287c436b23f08751ddbeff"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_piano_simple_duet.ogg",
+     "remote": "assets__music__packs__shared__violino_piano_simple_duet.ogg.b64",
+     "bytes": 551460,
+     "sha256": "7aa994978b6c3de87a21f445e7f302f0eae1cdcb7ef6015bd2b3654443b3884b"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_emotivo_touching_moments_one_pulse.ogg",
+     "remote": "assets__music__packs__shared__piano_emotivo_touching_moments_one_pulse.ogg.b64",
+     "bytes": 647045,
+     "sha256": "e529e60d191d8b1dad2bd2148b20c5e5d6bd878fe617bae9d5b414ec53f3171a"
+    },
+    {
+     "path": "assets/music/packs/shared/violoncelo_piano_reawakening.ogg",
+     "remote": "assets__music__packs__shared__violoncelo_piano_reawakening.ogg.b64",
+     "bytes": 466302,
+     "sha256": "c04e91efc4acc68bc3bf816911b9c74fb84f43f0654c875db6503fee144cb1c1"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_suaves_water_lily.ogg",
+     "remote": "assets__music__packs__shared__cordas_suaves_water_lily.ogg.b64",
+     "bytes": 656349,
+     "sha256": "fe5cd21c0ca0c06fa1c60119c13a4129be983314fe1896c8ff94e31c0951b821"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_fresh_air.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
+     "bytes": 482675,
+     "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    }
+   ]
+  },
+  {
+   "id": "theme_nature",
+   "namePt": "Tema Natureza",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_nature.webp",
+     "remote": "assets__images__themes__theme_nature.webp.b64",
+     "bytes": 144026,
+     "sha256": "3421f052cf23813e157a0980e74c84e771e2b4246989b45def2464db97ed5f3c"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_classic.webp",
+     "remote": "assets__images__themes__pack__theme_nature_classic.webp.b64",
+     "bytes": 153086,
+     "sha256": "6dd73b75b897c9c0b2ee1624a28a26940bf12d2c1d088a6fa6420b3d8dadf476"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_nature_chromatography.webp.b64",
+     "bytes": 106526,
+     "sha256": "486dabb8e684b47f6ed5dc285d531fc2753d17123d8621ca3d94634c01075034"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_nature_microscope.webp.b64",
+     "bytes": 109994,
+     "sha256": "165bfed9602009003c151b2c354d5d501081246fce5b0b986843650884dfc153"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_nature_conveyor.webp.b64",
+     "bytes": 140700,
+     "sha256": "8ad03f678173e8477a15a3abaf92df8dbb14aceb3426f37c1c97f3eef9fbceca"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_filters.webp",
+     "remote": "assets__images__themes__pack__theme_nature_filters.webp.b64",
+     "bytes": 106318,
+     "sha256": "7d95c6bf00edbd6d5e90fb234e2aef8326ed3a6dba8901f8b10270920d2db083"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_formula.webp",
+     "remote": "assets__images__themes__pack__theme_nature_formula.webp.b64",
+     "bytes": 141530,
+     "sha256": "d75ccff479df47750bfe99c6044e3bf41f79a7e7839a1993e14fd903305d8945"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_prism.webp",
+     "remote": "assets__images__themes__pack__theme_nature_prism.webp.b64",
+     "bytes": 140312,
+     "sha256": "90746f5057f6e62c04c2651bd887d0ef8993073832be6beac5252dbd0bef9a82"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_nature_colorimeter.webp.b64",
+     "bytes": 132082,
+     "sha256": "276e36634a9c460cf028eab95caca607488f400864ab88d2672405d3b09e4507"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_nature_memory.webp",
+     "remote": "assets__images__themes__pack__theme_nature_memory.webp.b64",
+     "bytes": 143186,
+     "sha256": "da3bb0a26eee0e78a1e8e8e38cd469a6de281b6b9741e8830c14e2c0916637f9"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_zen_healing.ogg",
+     "remote": "assets__music__packs__shared__flauta_zen_healing.ogg.b64",
+     "bytes": 677090,
+     "sha256": "60641788eaefdceccef48e0bfe41d5dde5911c47cf539871d21c405824e6910a"
+    },
+    {
+     "path": "assets/music/packs/shared/oriental_guzheng_guzheng_city.ogg",
+     "remote": "assets__music__packs__shared__oriental_guzheng_guzheng_city.ogg.b64",
+     "bytes": 662356,
+     "sha256": "505a92070f1447591f55af52a6c2ff544b8d785155f77c06476564585700b5df"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_violino_decline.ogg",
+     "remote": "assets__music__packs__shared__harpa_violino_decline.ogg.b64",
+     "bytes": 656037,
+     "sha256": "3ef44b955b799818def4fa540eca2341cbaa012ce94e5bf77f1d4b1431784412"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_rio_river_flute.ogg",
+     "remote": "assets__music__packs__shared__flauta_rio_river_flute.ogg.b64",
+     "bytes": 746823,
+     "sha256": "222c85162d60685db16a6d9f5ff6a1fba89e478442a2c644e78141f8dc8f064a"
+    },
+    {
+     "path": "assets/music/packs/shared/folk_calmo_evening.ogg",
+     "remote": "assets__music__packs__shared__folk_calmo_evening.ogg.b64",
+     "bytes": 674065,
+     "sha256": "d951609d40a60967006607b103d17a1c86dc9ac71f287c436b23f08751ddbeff"
+    }
+   ]
+  },
+  {
+   "id": "theme_crystal",
+   "namePt": "Tema Cristal",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_crystal.webp",
+     "remote": "assets__images__themes__theme_crystal.webp.b64",
+     "bytes": 65746,
+     "sha256": "74a75c3a3bb3901292bc341baebc80a0d7562c064ddaa98135b506ed64516606"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_classic.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_classic.webp.b64",
+     "bytes": 68722,
+     "sha256": "c0e1ce2641e9bb8326c0a6ead04d6ade42880c13621f302c0ea5ba1653a8c386"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_chromatography.webp.b64",
+     "bytes": 76186,
+     "sha256": "23ddd4736f4851426348d7b83be822bd03f6681c0ede72b6e1fd25f53af04ea6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_microscope.webp.b64",
+     "bytes": 118824,
+     "sha256": "5b6efcfa3ecb407ba8957255785e75b9caa5260e1b11302dcc4815742ff33aa5"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_conveyor.webp.b64",
+     "bytes": 103860,
+     "sha256": "21c87d37390e0696dda19531ec75dc8e43a64a8fb2c15760250686c31621113e"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_filters.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_filters.webp.b64",
+     "bytes": 59926,
+     "sha256": "f40b203be329f365cec92be5918229d8c88cf17cb390b60aaad20246c33d76e8"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_formula.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_formula.webp.b64",
+     "bytes": 102216,
+     "sha256": "aeede85fcbae7f39d55b61fd47f6ae8e87c53d131730525182fc2ff026c32563"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_prism.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_prism.webp.b64",
+     "bytes": 108380,
+     "sha256": "7604cb59e2960bf4df93738d6b06b740a39b58a4440fe467d2305b4c685959d4"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_colorimeter.webp.b64",
+     "bytes": 99614,
+     "sha256": "20279ee32a7b326c8b4fb6dd54c58b366bc51eb9f386e3805ec728d910b1328d"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_crystal_memory.webp",
+     "remote": "assets__images__themes__pack__theme_crystal_memory.webp.b64",
+     "bytes": 67974,
+     "sha256": "83b1516a62bfb53d4d31ff90c0b077145843b16286a64d2670e2cedc3b1ea162"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_cristalina_enchanted_journey.ogg",
+     "remote": "assets__music__packs__shared__harpa_cristalina_enchanted_journey.ogg.b64",
+     "bytes": 698212,
+     "sha256": "ceb37befe7da5321545c1483f40f8ad1a6e8ae448bf521eeb6c386cb849a0c98"
+    },
+    {
+     "path": "assets/music/packs/shared/cristal_valsa_frost_waltz.ogg",
+     "remote": "assets__music__packs__shared__cristal_valsa_frost_waltz.ogg.b64",
+     "bytes": 598322,
+     "sha256": "ea36b61d938c151b3696cf30140602444ad70dde36ed05b469c132179f7a312c"
+    },
+    {
+     "path": "assets/music/packs/shared/celesta_magica_dance_of_the_sugar_plum_fairies.ogg",
+     "remote": "assets__music__packs__shared__celesta_magica_dance_of_the_sugar_plum_fairies.ogg.b64",
+     "bytes": 625776,
+     "sha256": "6b6e9289a6db55c6c6548464154e665b2a371743d65b0949126ccab27daba451"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_classica_canon_in_d_for_two_harps.ogg",
+     "remote": "assets__music__packs__shared__harpa_classica_canon_in_d_for_two_harps.ogg.b64",
+     "bytes": 678514,
+     "sha256": "9a281d8594c38b609c539b78127ac28dc3e392d3e77e640b1c999c0ddb95c09d"
+    },
+    {
+     "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
+     "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
+     "bytes": 636752,
+     "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    }
+   ]
+  },
+  {
+   "id": "theme_cyber",
+   "namePt": "Tema Cyber",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_cyber.webp",
+     "remote": "assets__images__themes__theme_cyber.webp.b64",
+     "bytes": 55448,
+     "sha256": "f27f21470d9acd13c3160c97e1b74446685830bfd4e5b35152f74cba0422bdc3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_classic.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_classic.webp.b64",
+     "bytes": 60722,
+     "sha256": "ad4f0af8ce459a85fa8c98de39d77ee165a55472da51b9861dc60b1cf6aad758"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_chromatography.webp.b64",
+     "bytes": 94350,
+     "sha256": "4faee9594d8e3dfb1216d7be6ce256cacd461bf5968ae81d485e5f536bd117a2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_microscope.webp.b64",
+     "bytes": 79812,
+     "sha256": "b4a61df274a84abad1d37422d95e608987a29e96bf4ac735134ffe0f4766e23c"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_conveyor.webp.b64",
+     "bytes": 59992,
+     "sha256": "8053c7441685935e9570d372446b5eb9bc9a34ae895cc5784b6479398a40b3e4"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_filters.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_filters.webp.b64",
+     "bytes": 60012,
+     "sha256": "350dda77a010ffe119c14712c8fce7e8f6d840a958d3103fcd213ae739fde0ca"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_formula.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_formula.webp.b64",
+     "bytes": 91098,
+     "sha256": "0b35abf4735ff43858dd75bc98508f0effff29076ba5b6c7f8f65f1559b80cfa"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_prism.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_prism.webp.b64",
+     "bytes": 115390,
+     "sha256": "665680c9d41c9ddcf3e12302f9ac1db199c554d1b7f843b5a8515df3c723c459"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_colorimeter.webp.b64",
+     "bytes": 94382,
+     "sha256": "0459957824cb93630065ba3ff55e8f54181bd772406b72b8f92857c9eb909c66"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cyber_memory.webp",
+     "remote": "assets__images__themes__pack__theme_cyber_memory.webp.b64",
+     "bytes": 47636,
+     "sha256": "3f59c07104ae3d1a4778107e26dc1fc2ec6f4e2bf7d6c1c5f586d65e2ca39a7b"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_mistico_virtutes_instrumenti.ogg",
+     "remote": "assets__music__packs__shared__ambient_mistico_virtutes_instrumenti.ogg.b64",
+     "bytes": 596447,
+     "sha256": "d1c203727690c540d5c26e39a1e42c143603574efa8897fb2928c33f9d960e7c"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_pensif.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_pensif.ogg.b64",
+     "bytes": 624541,
+     "sha256": "1fed36803dcdf34b71ea8a9085dbb31d74e116dabceeee1fe8448661640667a3"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
+     "remote": "assets__music__packs__shared__ambient_espacial_floating_cities.ogg.b64",
+     "bytes": 643781,
+     "sha256": "b2dd11a4959687829dbc883759cfca789eaa8eed7af7acdbaa7e3b1a4cf97729"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_calmant.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_calmant.ogg.b64",
+     "bytes": 560886,
+     "sha256": "8a73e1a214bea817e49749420845dcfdc4e78b1fc4c641ceb1bfc349918df5de"
+    }
+   ]
+  },
+  {
+   "id": "theme_aurora",
+   "namePt": "Tema Aurora",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_aurora.webp",
+     "remote": "assets__images__themes__theme_aurora.webp.b64",
+     "bytes": 127526,
+     "sha256": "519e9fed750b4cc7637cc668fe826f10c83661db76ede5df91febf7ce93012d5"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_classic.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_classic.webp.b64",
+     "bytes": 156926,
+     "sha256": "a3ba5578e4347397021fc3f3dc6aecea2cd62ddc1dafd8ec6f8879eb17e23a56"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_chromatography.webp.b64",
+     "bytes": 103972,
+     "sha256": "bc38cded5b25be513ceef8060fb9c07b8f89d66134982f25a3133d998d0bf116"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_microscope.webp.b64",
+     "bytes": 178948,
+     "sha256": "83cb9e7677b38a8565d1c9919bab8d4f26a26ee914ab7a9d05a89edc64de3f20"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_conveyor.webp.b64",
+     "bytes": 190488,
+     "sha256": "d065b56ebe5cdcea5906dbcfd7d447fd65b314ac7c7d985c1d362bef907946f6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_filters.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_filters.webp.b64",
+     "bytes": 167572,
+     "sha256": "258fc1e8aba307ec90a3fe8be09e47fdc295cab5c9f1d0517cf32bb7770d6804"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_formula.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_formula.webp.b64",
+     "bytes": 143360,
+     "sha256": "48770dc3533748d0362a404d411abba79ca9a5b971d232dd22ba066b3b1d62fe"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_prism.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_prism.webp.b64",
+     "bytes": 166188,
+     "sha256": "d12a809c47c1830695bb6159600add66ed8a714ba9f12ffe41c73c0b9297d311"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_colorimeter.webp.b64",
+     "bytes": 175826,
+     "sha256": "cc2740f622b91da851d34ad09e3d3af60c36252b838ef4c34d0758856fc4f1de"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_aurora_memory.webp",
+     "remote": "assets__images__themes__pack__theme_aurora_memory.webp.b64",
+     "bytes": 136270,
+     "sha256": "a684d7ea00cc61c11f2bc88e2e04594b8a15404e698dceb7ab90299b65a99d54"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_01.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_01.ogg.b64",
+     "bytes": 574964,
+     "sha256": "d36d78edec82ea903dd41250655fb5e0a569fc5eab2ea591a4295769169486a6"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_classica_canon_in_d_for_two_harps.ogg",
+     "remote": "assets__music__packs__shared__harpa_classica_canon_in_d_for_two_harps.ogg.b64",
+     "bytes": 678514,
+     "sha256": "9a281d8594c38b609c539b78127ac28dc3e392d3e77e640b1c999c0ddb95c09d"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_02.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_02.ogg.b64",
+     "bytes": 525011,
+     "sha256": "40d9f4ebd2d036232dd70370776fdf5de996861e92cbaea976833c68193d6592"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_classicas_canon_in_d_major.ogg",
+     "remote": "assets__music__packs__shared__cordas_classicas_canon_in_d_major.ogg.b64",
+     "bytes": 641799,
+     "sha256": "371461f0e72f692cdff99cced59025a6a64b68cc28d1b382ad38bdbd94f9952c"
+    }
+   ]
+  },
+  {
+   "id": "theme_sakura",
+   "namePt": "Tema Sakura",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_sakura.webp",
+     "remote": "assets__images__themes__theme_sakura.webp.b64",
+     "bytes": 182598,
+     "sha256": "ff1dc424883cfe57c993a86d1a5a6121c5deda7a5c0c753700688fd0e72fba01"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_classic.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_classic.webp.b64",
+     "bytes": 184910,
+     "sha256": "7aa26e017bc3394751edea076df2d843e4703df186e9f151e665e9f4da689eb5"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_chromatography.webp.b64",
+     "bytes": 185492,
+     "sha256": "9aef57464dba9202f11202f1f6fda1b26ca6d7aac1afa30d5872b8c90be5e55c"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_microscope.webp.b64",
+     "bytes": 77076,
+     "sha256": "3d10c6ca0d26cdf5d777c7310fa5845b1e4b7b45fe57908407e9773999b7fc61"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_conveyor.webp.b64",
+     "bytes": 222684,
+     "sha256": "f73bb390cb2689ca6662a88b99ad00749b42ece16c20dbe68bff92d2277aad1b"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_filters.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_filters.webp.b64",
+     "bytes": 170722,
+     "sha256": "4d208d4e4659e51a211496d089b3bcc8d901b56b0006ced4985654e64c55f9f8"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_formula.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_formula.webp.b64",
+     "bytes": 212292,
+     "sha256": "104eb8248da18cb5dd8958c66e2f61918f86804118a5ce47a4cce93391b952c4"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_prism.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_prism.webp.b64",
+     "bytes": 240566,
+     "sha256": "57f3b024abc2430d1bc7876f3ae5f609b7b2d65ecbe838dd2f254188477b7bf3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_colorimeter.webp.b64",
+     "bytes": 232578,
+     "sha256": "8c069d6568a67404b8645cb7c5a7206b5e1d3f1b91dffae9f0ba0d46c89059f2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_sakura_memory.webp",
+     "remote": "assets__images__themes__pack__theme_sakura_memory.webp.b64",
+     "bytes": 212494,
+     "sha256": "d76bbe8e62aca5bd76d4761a8d73c96b4b5ba5eb768dd9712f34bd54af0393e7"
+    },
+    {
+     "path": "assets/music/packs/shared/oriental_guzheng_guzheng_city.ogg",
+     "remote": "assets__music__packs__shared__oriental_guzheng_guzheng_city.ogg.b64",
+     "bytes": 662356,
+     "sha256": "505a92070f1447591f55af52a6c2ff544b8d785155f77c06476564585700b5df"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_classico_gymnopedie_no_1.ogg",
+     "remote": "assets__music__packs__shared__piano_classico_gymnopedie_no_1.ogg.b64",
+     "bytes": 545190,
+     "sha256": "9630360a80816cd67a7f4ed876abea965f02d84f63dfacec445b25d45027ce65"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_zen_healing.ogg",
+     "remote": "assets__music__packs__shared__flauta_zen_healing.ogg.b64",
+     "bytes": 677090,
+     "sha256": "60641788eaefdceccef48e0bfe41d5dde5911c47cf539871d21c405824e6910a"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_violino_decline.ogg",
+     "remote": "assets__music__packs__shared__harpa_violino_decline.ogg.b64",
+     "bytes": 656037,
+     "sha256": "3ef44b955b799818def4fa540eca2341cbaa012ce94e5bf77f1d4b1431784412"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_fresh_air.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
+     "bytes": 482675,
+     "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    }
+   ]
+  },
+  {
+   "id": "theme_volcano",
+   "namePt": "Tema Vulcão",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_volcano.webp",
+     "remote": "assets__images__themes__theme_volcano.webp.b64",
+     "bytes": 98546,
+     "sha256": "18b4da088505861e5bcebe171c0cca8b062fed290e043902ed852f8e56fdfcd2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_classic.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_classic.webp.b64",
+     "bytes": 116602,
+     "sha256": "a5d2a713ca0d5ffe3ef9c08bb5ec7181987f32706c1b01d157d1fcf1c9d13557"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_chromatography.webp.b64",
+     "bytes": 120656,
+     "sha256": "ac94c582006610fae16a88b343c708333f75b879371d4c32e54301424b134c47"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_microscope.webp.b64",
+     "bytes": 171108,
+     "sha256": "e6e8aed69dd07832bf08f5bdab2a1d9cc1e66a60aa934f5655f738b56022e2ea"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_conveyor.webp.b64",
+     "bytes": 146006,
+     "sha256": "827df74e96d637ad46d3254490ecef7f92d670d61668f30dfa61ba75df8c15c3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_filters.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_filters.webp.b64",
+     "bytes": 112844,
+     "sha256": "5e8e49f2140434046c6e4f24a12663f04713742a777b01ecc238955823093485"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_formula.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_formula.webp.b64",
+     "bytes": 98916,
+     "sha256": "775ca0efe914bf4624fe865898b4d3c875bbd6b017aa7bdcae417393ef3b2e46"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_prism.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_prism.webp.b64",
+     "bytes": 200336,
+     "sha256": "0924d23c40a901c60afc86d770a99c39438421b730ffbcab14a04387ade5a5fd"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_colorimeter.webp.b64",
+     "bytes": 143596,
+     "sha256": "a2d3cf24516634fb58fdc35577d0c39f1615c3fb97ff307477b4b90ed97586f6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_volcano_memory.webp",
+     "remote": "assets__images__themes__pack__theme_volcano_memory.webp.b64",
+     "bytes": 140170,
+     "sha256": "bc0f2d61eca058c6ec525332ade36afe430a593e33ab0fd53817e9fdf7863f77"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_emotivo_stages_of_grief.ogg",
+     "remote": "assets__music__packs__shared__violino_emotivo_stages_of_grief.ogg.b64",
+     "bytes": 600763,
+     "sha256": "d115724eead3fba122ef2c9b033e1f68311b63c4960e288f1ca55bc611558d62"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_calmant.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_calmant.ogg.b64",
+     "bytes": 560886,
+     "sha256": "8a73e1a214bea817e49749420845dcfdc4e78b1fc4c641ceb1bfc349918df5de"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_oceanicas_string_impromptu_number_1.ogg",
+     "remote": "assets__music__packs__shared__cordas_oceanicas_string_impromptu_number_1.ogg.b64",
+     "bytes": 622876,
+     "sha256": "86d0de72fe6b7b0b06bfc0f53906932652c26014422a47402280301b0070e150"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_mistico_virtutes_instrumenti.ogg",
+     "remote": "assets__music__packs__shared__ambient_mistico_virtutes_instrumenti.ogg.b64",
+     "bytes": 596447,
+     "sha256": "d1c203727690c540d5c26e39a1e42c143603574efa8897fb2928c33f9d960e7c"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_pensif.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_pensif.ogg.b64",
+     "bytes": 624541,
+     "sha256": "1fed36803dcdf34b71ea8a9085dbb31d74e116dabceeee1fe8448661640667a3"
+    },
+    {
+     "path": "assets/music/packs/shared/violoncelo_piano_reawakening.ogg",
+     "remote": "assets__music__packs__shared__violoncelo_piano_reawakening.ogg.b64",
+     "bytes": 466302,
+     "sha256": "c04e91efc4acc68bc3bf816911b9c74fb84f43f0654c875db6503fee144cb1c1"
+    }
+   ]
+  },
+  {
+   "id": "theme_frost",
+   "namePt": "Tema Geada",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_frost.webp",
+     "remote": "assets__images__themes__theme_frost.webp.b64",
+     "bytes": 149672,
+     "sha256": "6c9d9abd3ddfec995f79ff36149e7decb432abd866bf538c2791b1f27422e462"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_classic.webp",
+     "remote": "assets__images__themes__pack__theme_frost_classic.webp.b64",
+     "bytes": 166710,
+     "sha256": "1c94e1b1c6c952b7758edf32104a156ab71684877dbc7f6724e0092e816f1b79"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_frost_chromatography.webp.b64",
+     "bytes": 149036,
+     "sha256": "e8cd61759a3023ed1f35680d5b15536db85fa264608554b031b4d0bc74e1d219"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_frost_microscope.webp.b64",
+     "bytes": 152196,
+     "sha256": "3c89e4c8fb0121c0941ea9289f09b6da41e7105d6cd6868265229cb3f72924ce"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_frost_conveyor.webp.b64",
+     "bytes": 182746,
+     "sha256": "8307ca5aeff205914eb4bcde58f909cf1937d9f81954acbe547b8c4856f804ae"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_filters.webp",
+     "remote": "assets__images__themes__pack__theme_frost_filters.webp.b64",
+     "bytes": 118062,
+     "sha256": "fc76e472f7cc40324d82422081955fe72dbcdc10e64ee2ab1a8b38e011cd36fe"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_formula.webp",
+     "remote": "assets__images__themes__pack__theme_frost_formula.webp.b64",
+     "bytes": 159482,
+     "sha256": "949f3f2343baeb83b4cc5e01a8b569a241edf3cb6c75fef13253f770bb9626cb"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_prism.webp",
+     "remote": "assets__images__themes__pack__theme_frost_prism.webp.b64",
+     "bytes": 218018,
+     "sha256": "9c17fe377c8081dc732b45b9429a422ce87111d3a28d12ba29d3b15cfc06d5c4"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_frost_colorimeter.webp.b64",
+     "bytes": 178572,
+     "sha256": "da2ced28113394c92dc1e6fbd8f50e734957205de0f2a9bcf965fbbb2a7a8477"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_frost_memory.webp",
+     "remote": "assets__images__themes__pack__theme_frost_memory.webp.b64",
+     "bytes": 117428,
+     "sha256": "4391100dd9ffb34bfed2fbe5568cc4f773ffd65cf1e8e50d099a8ea9cfb7220e"
+    },
+    {
+     "path": "assets/music/packs/shared/cristal_valsa_frost_waltz.ogg",
+     "remote": "assets__music__packs__shared__cristal_valsa_frost_waltz.ogg.b64",
+     "bytes": 598322,
+     "sha256": "ea36b61d938c151b3696cf30140602444ad70dde36ed05b469c132179f7a312c"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_fresh_air.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
+     "bytes": 482675,
+     "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
+     "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
+     "bytes": 636752,
+     "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_cristalina_enchanted_journey.ogg",
+     "remote": "assets__music__packs__shared__harpa_cristalina_enchanted_journey.ogg.b64",
+     "bytes": 698212,
+     "sha256": "ceb37befe7da5321545c1483f40f8ad1a6e8ae448bf521eeb6c386cb849a0c98"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_white.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_white.ogg.b64",
+     "bytes": 598445,
+     "sha256": "d25eacaaec019d1658d274318c482cf4a50e5ac886028b1c8010878e7836c85e"
+    }
+   ]
+  },
+  {
+   "id": "theme_steampunk",
+   "namePt": "Tema Lab Vapor",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_steampunk.webp",
+     "remote": "assets__images__themes__theme_steampunk.webp.b64",
+     "bytes": 154092,
+     "sha256": "348994732b8a89c994fcce10d9a9a2c6222d8b215086befa38ba6a49f7c5b2f2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_classic.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_classic.webp.b64",
+     "bytes": 134482,
+     "sha256": "5d9ba123678a9c89ac490bcccbd061a24c2fb96a9d7a2531a8d182cc76b6b8f0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_chromatography.webp.b64",
+     "bytes": 120242,
+     "sha256": "3ec38644c9f7213f781573f580afac4e9f799a1792d48488f30766446c4f2380"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_microscope.webp.b64",
+     "bytes": 122126,
+     "sha256": "8d953722232ffda83154032dfaaf47656cb44271ac9ee5471f46b82abba59091"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_conveyor.webp.b64",
+     "bytes": 153412,
+     "sha256": "612876bb3ffdf48d1a91381c6e11457b06bb55cc76fc5f670cf218af2df04845"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_filters.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_filters.webp.b64",
+     "bytes": 110752,
+     "sha256": "676c777e73ec00f3bbc1596e531a115f515d1e5fa5b563b3e0c83c0a2dbb2ee0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_formula.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_formula.webp.b64",
+     "bytes": 133976,
+     "sha256": "be7185471c8979af5cd89d7dfe01006e10a603dfa260d0127524257116eca23a"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_prism.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_prism.webp.b64",
+     "bytes": 187806,
+     "sha256": "3b6d9cdcaf3494cd071c474bc8ded7554ed2f1147402e898b2797e6a334375cf"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_colorimeter.webp.b64",
+     "bytes": 151568,
+     "sha256": "9d701fb1078117a6990507c437d82a0065935c96ac300870adbd18cac1b5ec41"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_steampunk_memory.webp",
+     "remote": "assets__images__themes__pack__theme_steampunk_memory.webp.b64",
+     "bytes": 121174,
+     "sha256": "e372abc38ec1d4df914c0a1c09138265e803a27cb2d8c7484ebea198334e6446"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_cordas_crinoline_dreams.ogg",
+     "remote": "assets__music__packs__shared__violino_cordas_crinoline_dreams.ogg.b64",
+     "bytes": 697007,
+     "sha256": "42bcfaa514930cf919792148da6a354ee169c320631e2b0987d68c3cb5c043e4"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_classicas_canon_in_d_major.ogg",
+     "remote": "assets__music__packs__shared__cordas_classicas_canon_in_d_major.ogg.b64",
+     "bytes": 641799,
+     "sha256": "371461f0e72f692cdff99cced59025a6a64b68cc28d1b382ad38bdbd94f9952c"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_classica_canon_in_d_for_two_harps.ogg",
+     "remote": "assets__music__packs__shared__harpa_classica_canon_in_d_for_two_harps.ogg.b64",
+     "bytes": 678514,
+     "sha256": "9a281d8594c38b609c539b78127ac28dc3e392d3e77e640b1c999c0ddb95c09d"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_piano_simple_duet.ogg",
+     "remote": "assets__music__packs__shared__violino_piano_simple_duet.ogg.b64",
+     "bytes": 551460,
+     "sha256": "7aa994978b6c3de87a21f445e7f302f0eae1cdcb7ef6015bd2b3654443b3884b"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_violino_decline.ogg",
+     "remote": "assets__music__packs__shared__harpa_violino_decline.ogg.b64",
+     "bytes": 656037,
+     "sha256": "3ef44b955b799818def4fa540eca2341cbaa012ce94e5bf77f1d4b1431784412"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_alegre_two_together.ogg",
+     "remote": "assets__music__packs__shared__piano_alegre_two_together.ogg.b64",
+     "bytes": 602335,
+     "sha256": "4cdf17c14ef74e6c76fd004f9962666b1a9940e37ce0bcccb5c2ec89519cc05c"
+    }
+   ]
+  },
+  {
+   "id": "theme_abyss",
+   "namePt": "Tema Abismo",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_abyss.webp",
+     "remote": "assets__images__themes__theme_abyss.webp.b64",
+     "bytes": 86336,
+     "sha256": "77733f374baffb8b2c5f28f0a3f6e43c637069c10486c3bcdfd2e849bae9c4cf"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_classic.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_classic.webp.b64",
+     "bytes": 81856,
+     "sha256": "b4f96a9d6ed53479de6a8e1828bce8e6810d7fbb70eac85d5ff474bf44a52be6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_chromatography.webp.b64",
+     "bytes": 75342,
+     "sha256": "38bcd1eb24820f843be571942fb82a5b1029bb72098d0bf8c591a64be0bd2d92"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_microscope.webp.b64",
+     "bytes": 111068,
+     "sha256": "314f4d8846b15f2cff5909049baa6401816cb758bee498b3763bf255e4351a27"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_conveyor.webp.b64",
+     "bytes": 120980,
+     "sha256": "1169d1ff7ac0697b16e6d85e491e69f9d82d1208bbcca3fcba880adae7ce3cfa"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_filters.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_filters.webp.b64",
+     "bytes": 93968,
+     "sha256": "88db4b509e99f1d7e494ad44b09a1018f138492f4017b48de6c63b38083a33a8"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_formula.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_formula.webp.b64",
+     "bytes": 105852,
+     "sha256": "0401ec462705812b3679b1cfa49ae14683e99016984a239056e54f397e4c6399"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_prism.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_prism.webp.b64",
+     "bytes": 121738,
+     "sha256": "df5bfb275d2a715493c902d2d396203559d04c18de114afa5bbb1e6ce03e5b86"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_colorimeter.webp.b64",
+     "bytes": 100062,
+     "sha256": "4811143b8a92446c6f09ef39ccb82ba39afb4c12e639f4a33dc46f1823ff2031"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_abyss_memory.webp",
+     "remote": "assets__images__themes__pack__theme_abyss_memory.webp.b64",
+     "bytes": 35008,
+     "sha256": "f6743ed5b2cecc45cb9f98ef48e3e19230a5532a9c28e236a2793094cdd45085"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_orquestral_peaceful_desolation.ogg",
+     "remote": "assets__music__packs__shared__flauta_orquestral_peaceful_desolation.ogg.b64",
+     "bytes": 649504,
+     "sha256": "4227ebb78f1ecf95fd0c4dd4ffee77b9105a97f40e9d268758ba646fd4f985d2"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
+     "remote": "assets__music__packs__shared__ambient_espacial_floating_cities.ogg.b64",
+     "bytes": 643781,
+     "sha256": "b2dd11a4959687829dbc883759cfca789eaa8eed7af7acdbaa7e3b1a4cf97729"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_mar_on_the_shore.ogg",
+     "remote": "assets__music__packs__shared__flauta_mar_on_the_shore.ogg.b64",
+     "bytes": 643188,
+     "sha256": "0cf612502d3e2fc3f8f5cb9535d444cadd9e86a536611e4c22b2fa95e3814e56"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_suaves_water_lily.ogg",
+     "remote": "assets__music__packs__shared__cordas_suaves_water_lily.ogg.b64",
+     "bytes": 656349,
+     "sha256": "fe5cd21c0ca0c06fa1c60119c13a4129be983314fe1896c8ff94e31c0951b821"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_mistico_virtutes_instrumenti.ogg",
+     "remote": "assets__music__packs__shared__ambient_mistico_virtutes_instrumenti.ogg.b64",
+     "bytes": 596447,
+     "sha256": "d1c203727690c540d5c26e39a1e42c143603574efa8897fb2928c33f9d960e7c"
+    }
+   ]
+  },
+  {
+   "id": "theme_carnival",
+   "namePt": "Tema Festa",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_festival.webp",
+     "remote": "assets__images__themes__theme_festival.webp.b64",
+     "bytes": 126028,
+     "sha256": "0a1b66f405b1a7d156a6a5689c5657833de9a0c10e034dc20c8430a1ecb6c448"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_classic.webp",
+     "remote": "assets__images__themes__pack__theme_festival_classic.webp.b64",
+     "bytes": 140848,
+     "sha256": "4491716d9f0b69bca76af1f2af8d23b12835a125c615fba27e9f76e61c114e72"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_festival_chromatography.webp.b64",
+     "bytes": 118624,
+     "sha256": "a65b87ebddb9586174c27545dd4cb184003c633819735fc14753938882a8ef6f"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_festival_microscope.webp.b64",
+     "bytes": 73746,
+     "sha256": "b5a5d392e11f04ba5ff3059c2123bcff160ab26e642e9bf231e8866bf56197d7"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_festival_conveyor.webp.b64",
+     "bytes": 155490,
+     "sha256": "26fc709050906bdf5e4bbf54b2b6ff4a753dc486964fbedcdbf2df78784b3fca"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_filters.webp",
+     "remote": "assets__images__themes__pack__theme_festival_filters.webp.b64",
+     "bytes": 114730,
+     "sha256": "a031b8c07574d3d2ac2bd183775e17431811b5b83d354205eee6d1e315ebb6a2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_formula.webp",
+     "remote": "assets__images__themes__pack__theme_festival_formula.webp.b64",
+     "bytes": 134190,
+     "sha256": "d38479d6eb1d7213742ecd3a75ef907df6f47367c61fe06f1274cef8b527f809"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_prism.webp",
+     "remote": "assets__images__themes__pack__theme_festival_prism.webp.b64",
+     "bytes": 175884,
+     "sha256": "93e571a438be0f73bda123b0253bbef0081090d1e1696a1cefc5a0a3451060b6"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_festival_colorimeter.webp.b64",
+     "bytes": 159810,
+     "sha256": "a40d1c5e1db209d621f990a3ec932a42b8cf1dce8d618b9b26487a4c3aed0fac"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_festival_memory.webp",
+     "remote": "assets__images__themes__pack__theme_festival_memory.webp.b64",
+     "bytes": 92186,
+     "sha256": "b137ea138354b2e608bbcca181f3ed97815b9a0fa911f84aaefb554ecf35291a"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_alegre_two_together.ogg",
+     "remote": "assets__music__packs__shared__piano_alegre_two_together.ogg.b64",
+     "bytes": 602335,
+     "sha256": "4cdf17c14ef74e6c76fd004f9962666b1a9940e37ce0bcccb5c2ec89519cc05c"
+    },
+    {
+     "path": "assets/music/packs/shared/celesta_magica_dance_of_the_sugar_plum_fairies.ogg",
+     "remote": "assets__music__packs__shared__celesta_magica_dance_of_the_sugar_plum_fairies.ogg.b64",
+     "bytes": 625776,
+     "sha256": "6b6e9289a6db55c6c6548464154e665b2a371743d65b0949126ccab27daba451"
+    },
+    {
+     "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
+     "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
+     "bytes": 636752,
+     "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_cordas_crinoline_dreams.ogg",
+     "remote": "assets__music__packs__shared__violino_cordas_crinoline_dreams.ogg.b64",
+     "bytes": 697007,
+     "sha256": "42bcfaa514930cf919792148da6a354ee169c320631e2b0987d68c3cb5c043e4"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
+     "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
+     "bytes": 502786,
+     "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    }
+   ]
+  },
+  {
+   "id": "theme_observatory",
+   "namePt": "Tema Observatório",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_observatory.webp",
+     "remote": "assets__images__themes__theme_observatory.webp.b64",
+     "bytes": 119032,
+     "sha256": "03caaac5b62a990a0b7b84291cc2d05c8002b8d579b97c63f416957003874eb9"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_classic.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_classic.webp.b64",
+     "bytes": 127512,
+     "sha256": "b3ff4203c9da7449e671a3138800071869a1efc7fd0712eac818f69e7c4ad5e2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_chromatography.webp.b64",
+     "bytes": 87854,
+     "sha256": "c1ddb44df74849bc7960360491e585db26b878be95c039cc9bdb85b96d2bbf77"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_microscope.webp.b64",
+     "bytes": 122082,
+     "sha256": "c12724c0813b571313779ce06787e9df07801e9c1f05817c2a2858fbe165fb21"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_conveyor.webp.b64",
+     "bytes": 145784,
+     "sha256": "66fd8cc4748066e2a10ce7a6cc19efe27582de8cad4acdf84c4f3d9ebed759f2"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_filters.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_filters.webp.b64",
+     "bytes": 89356,
+     "sha256": "a635182d5e8844cedf99da08555dd15775700fb6949d0742d6f211831f42d807"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_formula.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_formula.webp.b64",
+     "bytes": 111114,
+     "sha256": "e0998de7d52d1e06fdd0e10a9543bbdbd5fae28218ff638e8e0b7692d874f48d"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_prism.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_prism.webp.b64",
+     "bytes": 146568,
+     "sha256": "1d7f90af685b13c44058b1d3d1240df11ed58923c942a0339185e1fef551b999"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_colorimeter.webp.b64",
+     "bytes": 143224,
+     "sha256": "5945cd34a70316e6389455afebf073c576c925b7914e01fcc0619fa17f942212"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_observatory_memory.webp",
+     "remote": "assets__images__themes__pack__theme_observatory_memory.webp.b64",
+     "bytes": 112590,
+     "sha256": "03fab290600e3f5f8d026c1796fdd5b5450f8607fcce288024d66945bd638cbb"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_02.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_02.ogg.b64",
+     "bytes": 525011,
+     "sha256": "40d9f4ebd2d036232dd70370776fdf5de996861e92cbaea976833c68193d6592"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_03.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_03.ogg.b64",
+     "bytes": 554130,
+     "sha256": "f3d34fb1590567381c07f9e8113f435a4ff397947460c256727702171e335a77"
+    },
+    {
+     "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
+     "remote": "assets__music__packs__shared__ambient_espacial_floating_cities.ogg.b64",
+     "bytes": 643781,
+     "sha256": "b2dd11a4959687829dbc883759cfca789eaa8eed7af7acdbaa7e3b1a4cf97729"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_white.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_white.ogg.b64",
+     "bytes": 598445,
+     "sha256": "d25eacaaec019d1658d274318c482cf4a50e5ac886028b1c8010878e7836c85e"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_01.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_01.ogg.b64",
+     "bytes": 574964,
+     "sha256": "d36d78edec82ea903dd41250655fb5e0a569fc5eab2ea591a4295769169486a6"
+    }
+   ]
+  },
+  {
+   "id": "city_pack",
+   "namePt": "Cidade Prisma (cenas e moradores)",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/city/scenes/scene_casa.jpg",
+     "remote": "assets__images__city__scenes__scene_casa.jpg.b64",
+     "bytes": 308541,
+     "sha256": "ead23e9d46e5df366f67bd54b58f0d53b9820df02549d912548c79e457b2ac87"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_dentista.jpg",
+     "remote": "assets__images__city__scenes__scene_dentista.jpg.b64",
+     "bytes": 268843,
+     "sha256": "d7e58cb90ad9e8a7e856733e63320bafd39cf889b89e292cb8a2ea2995608f83"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_escola.jpg",
+     "remote": "assets__images__city__scenes__scene_escola.jpg.b64",
+     "bytes": 302475,
+     "sha256": "7620e9b7b3e4d638c4558b7b161cac9328a756167e5fa12df57eefb18250cf95"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_mar.jpg",
+     "remote": "assets__images__city__scenes__scene_mar.jpg.b64",
+     "bytes": 325366,
+     "sha256": "30c6d4eb9e459ef311ea275db903231cc59cb2647f2596d878af756ff91494d9"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_mundo.jpg",
+     "remote": "assets__images__city__scenes__scene_mundo.jpg.b64",
+     "bytes": 265279,
+     "sha256": "efe89202c5d443567a24746b9fe3429e311bdc57a211c58a4321ece2a0c2407c"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_natureza.jpg",
+     "remote": "assets__images__city__scenes__scene_natureza.jpg.b64",
+     "bytes": 350355,
+     "sha256": "a1b055a671f01a734f2ca757bee92b35f89c4b336756fc8238fccc5eb5dad389"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_trabalho.jpg",
+     "remote": "assets__images__city__scenes__scene_trabalho.jpg.b64",
+     "bytes": 295101,
+     "sha256": "cc1768fd60bbceb416e84d64c6d6f4ba4c9062307e0cbc82f0b6367065b7494f"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_vila.jpg",
+     "remote": "assets__images__city__scenes__scene_vila.jpg.b64",
+     "bytes": 342019,
+     "sha256": "584910dff630c916657974e6028719f1235f8d7c003f03ccf2e5fa8302cd3b37"
+    },
+    {
+     "path": "assets/images/city/scenes/scene_zoologico.jpg",
+     "remote": "assets__images__city__scenes__scene_zoologico.jpg.b64",
+     "bytes": 352906,
+     "sha256": "1fbd641f944e65bdc004b6e89464334cf8a74d941d057d28c8e4d50209ae6ada"
+    },
+    {
+     "path": "assets/images/city/districts/district_casinhas.jpg",
+     "remote": "assets__images__city__districts__district_casinhas.jpg.b64",
+     "bytes": 327633,
+     "sha256": "65306446addaff647f99bb5a2f6d4bfb8d9ea863b7ca1aec0f7ad64462fa1245"
+    },
+    {
+     "path": "assets/images/city/districts/district_escola.jpg",
+     "remote": "assets__images__city__districts__district_escola.jpg.b64",
+     "bytes": 331801,
+     "sha256": "5c24c858bc67ce20a82b4b195f8b5c7746a58b4785dddc8a239b262cb0fc6342"
+    },
+    {
+     "path": "assets/images/city/districts/district_estacao.jpg",
+     "remote": "assets__images__city__districts__district_estacao.jpg.b64",
+     "bytes": 340704,
+     "sha256": "ca54cc37ff80a124054a2a66694d4e655183dc75a92ce6542fab4d84529e6ad1"
+    },
+    {
+     "path": "assets/images/city/districts/district_farol.jpg",
+     "remote": "assets__images__city__districts__district_farol.jpg.b64",
+     "bytes": 293054,
+     "sha256": "8ccd584d65908d24530b11363ed92f2f70d707baecb2d6e677e6390a1a678c65"
+    },
+    {
+     "path": "assets/images/city/districts/district_mercado.jpg",
+     "remote": "assets__images__city__districts__district_mercado.jpg.b64",
+     "bytes": 320878,
+     "sha256": "e00f24e794779fbed09a4ac5f53ab2809feb2017031b7176f835cd415e727129"
+    },
+    {
+     "path": "assets/images/city/districts/district_parque.jpg",
+     "remote": "assets__images__city__districts__district_parque.jpg.b64",
+     "bytes": 322564,
+     "sha256": "5addffa41d9875f9c86769d8dde5cebae232d85c03adbfcbdd3f4bbe88e794de"
+    },
+    {
+     "path": "assets/images/city/districts/district_porto.jpg",
+     "remote": "assets__images__city__districts__district_porto.jpg.b64",
+     "bytes": 336633,
+     "sha256": "e5cda94def3ce2b1e96dfc439401f9ff0ef7760e72b595c6f26e4e110d9d717d"
+    },
+    {
+     "path": "assets/images/city/districts/district_praca.jpg",
+     "remote": "assets__images__city__districts__district_praca.jpg.b64",
+     "bytes": 345043,
+     "sha256": "8e8be3f4763c9c9be852ce8ab82352259959ec7016394a59675170a5913641f1"
+    },
+    {
+     "path": "assets/images/city/residents/resident_alice_confeiteira.jpg",
+     "remote": "assets__images__city__residents__resident_alice_confeiteira.jpg.b64",
+     "bytes": 56949,
+     "sha256": "49f0ce79fc07050fa6e2131e5899f5294cbc141cc453ebb877d7f993d4bdbf59"
+    },
+    {
+     "path": "assets/images/city/residents/resident_amara_nigeria.jpg",
+     "remote": "assets__images__city__residents__resident_amara_nigeria.jpg.b64",
+     "bytes": 64527,
+     "sha256": "90c939fdc93fc9c8a2002358964e0f9cdd999f4c3353b1861738f57c79e520cf"
+    },
+    {
+     "path": "assets/images/city/residents/resident_ana_medica.jpg",
+     "remote": "assets__images__city__residents__resident_ana_medica.jpg.b64",
+     "bytes": 43461,
+     "sha256": "4f4497a0d3e04e818965efc2d5e0a4ba28a5689ae8c2ce3d6fbe421d16ace0b5"
+    },
+    {
+     "path": "assets/images/city/residents/resident_beatriz_bibliotecaria.jpg",
+     "remote": "assets__images__city__residents__resident_beatriz_bibliotecaria.jpg.b64",
+     "bytes": 45837,
+     "sha256": "2f06563fb52b3870c1268212117cef152952047ce26fd7b632bb1ca88e50abd9"
+    },
+    {
+     "path": "assets/images/city/residents/resident_bruno_bombeiro.jpg",
+     "remote": "assets__images__city__residents__resident_bruno_bombeiro.jpg.b64",
+     "bytes": 55868,
+     "sha256": "e48bdf47b30cf978189ae3173d97eaa4a2451a6fe87105de4362bcc26249842e"
+    },
+    {
+     "path": "assets/images/city/residents/resident_camila_fotografa.jpg",
+     "remote": "assets__images__city__residents__resident_camila_fotografa.jpg.b64",
+     "bytes": 53799,
+     "sha256": "d230ed79f127c34d29c196a3fc3fc2ad6a30235686f2b22a9811bc6f11d6dd82"
+    },
+    {
+     "path": "assets/images/city/residents/resident_carlos_ferreiro.jpg",
+     "remote": "assets__images__city__residents__resident_carlos_ferreiro.jpg.b64",
+     "bytes": 47358,
+     "sha256": "814c26fa1efd66d6fa8dda400caeae0cd27faaee1477dfde045ce0c47d496aa9"
+    },
+    {
+     "path": "assets/images/city/residents/resident_chen_china.jpg",
+     "remote": "assets__images__city__residents__resident_chen_china.jpg.b64",
+     "bytes": 44542,
+     "sha256": "e63332759876afa7553ae621f315812917ded6a98c349020f1311087eb9dabc1"
+    },
+    {
+     "path": "assets/images/city/residents/resident_clara_florista.jpg",
+     "remote": "assets__images__city__residents__resident_clara_florista.jpg.b64",
+     "bytes": 61115,
+     "sha256": "ef8143c83a45ad48674f963e69dc29da08c27738f050b8e6564a17c36da950b2"
+    },
+    {
+     "path": "assets/images/city/residents/resident_davi_agricultor.jpg",
+     "remote": "assets__images__city__residents__resident_davi_agricultor.jpg.b64",
+     "bytes": 60145,
+     "sha256": "fae1b63acda18e7258d2c15c65243e1a895d1cdfb5d9f2ad331ecc0167b49f46"
+    },
+    {
+     "path": "assets/images/city/residents/resident_diego_mexico.jpg",
+     "remote": "assets__images__city__residents__resident_diego_mexico.jpg.b64",
+     "bytes": 57268,
+     "sha256": "21902f2c6e7716cffc1f4f13a54880af3c161d04210fcf9aee70014bb70a75d0"
+    },
+    {
+     "path": "assets/images/city/residents/resident_elisa_costureira.jpg",
+     "remote": "assets__images__city__residents__resident_elisa_costureira.jpg.b64",
+     "bytes": 54227,
+     "sha256": "683cb1b2579ae75372fd36c7af4c7e60989746ac426937dde9bfa52416f55053"
+    },
+    {
+     "path": "assets/images/city/residents/resident_emma_australia.jpg",
+     "remote": "assets__images__city__residents__resident_emma_australia.jpg.b64",
+     "bytes": 59581,
+     "sha256": "81e31ec3b946ae16b5cf7934cc4a25954f5d519a649420c2a79f4b0506b2c6ec"
+    },
+    {
+     "path": "assets/images/city/residents/resident_fabio_pintor.jpg",
+     "remote": "assets__images__city__residents__resident_fabio_pintor.jpg.b64",
+     "bytes": 61445,
+     "sha256": "7f6ca4b71cb1ec52b918c13e4651a54d121b7e9c592cd5f878bed67e737d8aab"
+    },
+    {
+     "path": "assets/images/city/residents/resident_fatima_marrocos.jpg",
+     "remote": "assets__images__city__residents__resident_fatima_marrocos.jpg.b64",
+     "bytes": 65863,
+     "sha256": "e634aa077eec6aa86fdc1fd93b8454855ace7b3760aedebe50107e0986adb33d"
+    },
+    {
+     "path": "assets/images/city/residents/resident_gabi_veterinaria.jpg",
+     "remote": "assets__images__city__residents__resident_gabi_veterinaria.jpg.b64",
+     "bytes": 48568,
+     "sha256": "e380c85910c923296ffdc8101a717cb374760fd7177801d05acd8bf7d99acf26"
+    },
+    {
+     "path": "assets/images/city/residents/resident_heitor_marinheiro.jpg",
+     "remote": "assets__images__city__residents__resident_heitor_marinheiro.jpg.b64",
+     "bytes": 56915,
+     "sha256": "3ca5d69a1d72e0dc9f15419516d61932ebf1ea455ba779a345a3d95224acacb2"
+    },
+    {
+     "path": "assets/images/city/residents/resident_ines_arquiteta.jpg",
+     "remote": "assets__images__city__residents__resident_ines_arquiteta.jpg.b64",
+     "bytes": 48006,
+     "sha256": "f95ca4300bbd03f6ae0563fd88e5d081fd85688f755354567bc488482dd702c4"
+    },
+    {
+     "path": "assets/images/city/residents/resident_joao_poeta.jpg",
+     "remote": "assets__images__city__residents__resident_joao_poeta.jpg.b64",
+     "bytes": 66033,
+     "sha256": "e3e2ff304393d41509f08dc505ee637ddfd095d58d7201c1a2c80cd7c8c6541b"
+    },
+    {
+     "path": "assets/images/city/residents/resident_jorge_pescador.jpg",
+     "remote": "assets__images__city__residents__resident_jorge_pescador.jpg.b64",
+     "bytes": 60868,
+     "sha256": "40cc661680034d54e9bf63304284f92da12195cddf852cf56c9b87447f931c5d"
+    },
+    {
+     "path": "assets/images/city/residents/resident_karina_atleta.jpg",
+     "remote": "assets__images__city__residents__resident_karina_atleta.jpg.b64",
+     "bytes": 54604,
+     "sha256": "d6574b5f8f53d8daa319c703ef35f124c887490c1cf921e0f345862888fe76cf"
+    },
+    {
+     "path": "assets/images/city/residents/resident_kwame_gana.jpg",
+     "remote": "assets__images__city__residents__resident_kwame_gana.jpg.b64",
+     "bytes": 50860,
+     "sha256": "9776c869b8cadf62f28e17170dfab7d964ebb0d76a67315f909343eed64fb4ff"
+    },
+    {
+     "path": "assets/images/city/residents/resident_lars_noruega.jpg",
+     "remote": "assets__images__city__residents__resident_lars_noruega.jpg.b64",
+     "bytes": 67568,
+     "sha256": "e37b1f0926a4b358b76db09a35113425d5703e98855033a4ce60d7590c1b6b0e"
+    },
+    {
+     "path": "assets/images/city/residents/resident_lia_professora.jpg",
+     "remote": "assets__images__city__residents__resident_lia_professora.jpg.b64",
+     "bytes": 51088,
+     "sha256": "033dd39552e036abcdbe6d3af6bad90e1314286782a724e97f0a536f6676bcde"
+    },
+    {
+     "path": "assets/images/city/residents/resident_maria_jardineira.jpg",
+     "remote": "assets__images__city__residents__resident_maria_jardineira.jpg.b64",
+     "bytes": 61877,
+     "sha256": "ea0df3a3b96f7c79f8cc7eb13da3dac7621ff4e0ab64ffb3c48f3b0026525ecf"
+    },
+    {
+     "path": "assets/images/city/residents/resident_mina_coreia.jpg",
+     "remote": "assets__images__city__residents__resident_mina_coreia.jpg.b64",
+     "bytes": 50157,
+     "sha256": "26a6c5da2ccc89d41025ce6cef1906c80c7a983bb6f8acf5fa248aade8bdfa8d"
+    },
+    {
+     "path": "assets/images/city/residents/resident_otavio_motorista.jpg",
+     "remote": "assets__images__city__residents__resident_otavio_motorista.jpg.b64",
+     "bytes": 53350,
+     "sha256": "e01ade95aaeff35d1a292c6fb6b24bab16a6904f64bbec9a4cf874bb44e38e40"
+    },
+    {
+     "path": "assets/images/city/residents/resident_pedro_musico.jpg",
+     "remote": "assets__images__city__residents__resident_pedro_musico.jpg.b64",
+     "bytes": 57315,
+     "sha256": "85fdf008a18ea7a5397cdcaff81adccad920d666320520d526658c03801e8426"
+    },
+    {
+     "path": "assets/images/city/residents/resident_priya_india.jpg",
+     "remote": "assets__images__city__residents__resident_priya_india.jpg.b64",
+     "bytes": 56802,
+     "sha256": "8afdf0085c8dc592557ef52c158381a461f58f4e1268f09b148d3f0a2b9331b9"
+    },
+    {
+     "path": "assets/images/city/residents/resident_rafael_carteiro.jpg",
+     "remote": "assets__images__city__residents__resident_rafael_carteiro.jpg.b64",
+     "bytes": 51261,
+     "sha256": "8a96045bcb9918188b77b2fbed9ab6f8390475ead25e3e68ec3bc2d738bb5f24"
+    },
+    {
+     "path": "assets/images/city/residents/resident_rosa_padaria.jpg",
+     "remote": "assets__images__city__residents__resident_rosa_padaria.jpg.b64",
+     "bytes": 58746,
+     "sha256": "4db209dfbd6c73b1bfcd2b385b4fad9f6cd208326be27476942921b836bc822e"
+    },
+    {
+     "path": "assets/images/city/residents/resident_sofia_portugal.jpg",
+     "remote": "assets__images__city__residents__resident_sofia_portugal.jpg.b64",
+     "bytes": 60793,
+     "sha256": "a93465b44b26ede830586f6b281bf7202c1f5c938b60ffe7a6265f4afba4701b"
+    },
+    {
+     "path": "assets/images/city/residents/resident_theo_menino.jpg",
+     "remote": "assets__images__city__residents__resident_theo_menino.jpg.b64",
+     "bytes": 56998,
+     "sha256": "2ecf48f67d2c85672fbf687398f930e5342a77d71349729c45ed728358ba5304"
+    },
+    {
+     "path": "assets/images/city/residents/resident_yuki_japao.jpg",
+     "remote": "assets__images__city__residents__resident_yuki_japao.jpg.b64",
+     "bytes": 60261,
+     "sha256": "dc60ea0c24c4e3eee8a85d7ffa7f8983975479d4dcc77991e3317ee5107cf7d7"
+    },
+    {
+     "path": "assets/images/city/residents/resident_ze_barbeiro.jpg",
+     "remote": "assets__images__city__residents__resident_ze_barbeiro.jpg.b64",
+     "bytes": 48558,
+     "sha256": "e66417d55f48bd814d35a3735e056d1061453ebe5d2deec3f547814fda7efc96"
+    },
+    {
+     "path": "assets/images/city/residents/resident_zoe_franca.jpg",
+     "remote": "assets__images__city__residents__resident_zoe_franca.jpg.b64",
+     "bytes": 52574,
+     "sha256": "5c123339aa4a66eaaef8817cae93134bffedf0048da2d6be7122b10f89f49679"
+    },
+    {
+     "path": "assets/images/world/animais_parque.jpg",
+     "remote": "assets__images__world__animais_parque.jpg.b64",
+     "bytes": 333022,
+     "sha256": "c5771cb16e1ac55ae5fb879c789b388219ef8d273594629850ee28492545781d"
+    },
+    {
+     "path": "assets/images/world/animais_praca.jpg",
+     "remote": "assets__images__world__animais_praca.jpg.b64",
+     "bytes": 332830,
+     "sha256": "c5827e2f7f5693bd0c794453123e56a82e0dc12906ed6ec90afcbf7c8965a401"
+    },
+    {
+     "path": "assets/images/world/animais_rua.jpg",
+     "remote": "assets__images__world__animais_rua.jpg.b64",
+     "bytes": 307190,
+     "sha256": "2d6bf03bf0f03a4de18a41d3c25213859b930440379091b611b280399bb3b163"
+    }
+   ]
+  }
+ ]
+}
