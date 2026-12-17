@@ -1651,6 +1651,1152 @@
    ]
   },
   {
+   "id": "avatar_chemist_kai_pack",
+   "namePt": "Pupilo Químico",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/chemist_kai.webp",
+     "remote": "assets__images__avatars__chemist_kai.webp.b64",
+     "bytes": 14538,
+     "sha256": "5de8f960cd4f0a147892e4c6a21236b3b930ee9719835491186147103cb575e7"
+    },
+    {
+     "path": "assets/images/avatars/full/chemist_kai.webp",
+     "remote": "assets__images__avatars__full__chemist_kai.webp.b64",
+     "bytes": 56998,
+     "sha256": "ccf67542bfe7503dced0b9ab96c89b7d375944bb04af2591d26bd438d694e1a4"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/chemist_kai.webp",
+     "remote": "assets__images__avatars__labcoat__chemist_kai.webp.b64",
+     "bytes": 60410,
+     "sha256": "7c080edbb0d602f7adca47e3aafe6e1ac1762f836d9bcc2130648b1f081dc06e"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chemist_kai_e2.webp",
+     "remote": "assets__images__avatars__evolution__chemist_kai_e2.webp.b64",
+     "bytes": 70562,
+     "sha256": "6350b24cfaa34598f0d36925445052070595f9ca7f3308e072dde4a21f0625e2"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chemist_kai_e3.webp",
+     "remote": "assets__images__avatars__evolution__chemist_kai_e3.webp.b64",
+     "bytes": 81274,
+     "sha256": "2e3a92f6f04e4d8924976525d0cb446db88dde0d002505cd4400cc5361735e4b"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chemist_kai_e4.webp",
+     "remote": "assets__images__avatars__evolution__chemist_kai_e4.webp.b64",
+     "bytes": 124000,
+     "sha256": "480533feec49841076f3aae9e29b5512c888de09625f6bfd4f2bbd2ace549b94"
+    },
+    {
+     "path": "assets/images/avatars/age/chemist_kai_teen.webp",
+     "remote": "assets__images__avatars__age__chemist_kai_teen.webp.b64",
+     "bytes": 58012,
+     "sha256": "d95bc4a52ab2d6abb70c8ccfb4f2e1b6fd4a4f04dc426c569fb852894faf5ed7"
+    },
+    {
+     "path": "assets/images/avatars/age/chemist_kai_young.webp",
+     "remote": "assets__images__avatars__age__chemist_kai_young.webp.b64",
+     "bytes": 54118,
+     "sha256": "dd8ba8482531091cf8b292b1d5962891b2bc7bac82712fd91dc7fe2c0f3df124"
+    },
+    {
+     "path": "assets/images/avatars/age/chemist_kai_adult.webp",
+     "remote": "assets__images__avatars__age__chemist_kai_adult.webp.b64",
+     "bytes": 56250,
+     "sha256": "6b7214cff072a845691a2261c974a75633a3d0584b1ed03955143c4a29723342"
+    }
+   ]
+  },
+  {
+   "id": "avatar_botanist_luna_pack",
+   "namePt": "Pupila Botânica",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/botanist_luna.webp",
+     "remote": "assets__images__avatars__botanist_luna.webp.b64",
+     "bytes": 17466,
+     "sha256": "39dcb4c060d7155e7413b8ff80c424037bfa7b84374623546bdc97faab8bc128"
+    },
+    {
+     "path": "assets/images/avatars/full/botanist_luna.webp",
+     "remote": "assets__images__avatars__full__botanist_luna.webp.b64",
+     "bytes": 75428,
+     "sha256": "831355895fa17003212adc602a2d709dc3be064a5b934f18638f4371de9acb89"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/botanist_luna.webp",
+     "remote": "assets__images__avatars__labcoat__botanist_luna.webp.b64",
+     "bytes": 61624,
+     "sha256": "e63dab68f38e4673a1d3ee93fc4af16e3659a3542dd35b562b69a2cc989eb832"
+    },
+    {
+     "path": "assets/images/avatars/evolution/botanist_luna_e2.webp",
+     "remote": "assets__images__avatars__evolution__botanist_luna_e2.webp.b64",
+     "bytes": 78784,
+     "sha256": "ef5f898c09c361f53e41d8bba55656734d954339ce168fb4102a81e445f343dc"
+    },
+    {
+     "path": "assets/images/avatars/evolution/botanist_luna_e3.webp",
+     "remote": "assets__images__avatars__evolution__botanist_luna_e3.webp.b64",
+     "bytes": 84358,
+     "sha256": "71203e117457ed0a9c56af9ddd1547694e6ba288ac87f7b9a5db1daa9220e9c7"
+    },
+    {
+     "path": "assets/images/avatars/evolution/botanist_luna_e4.webp",
+     "remote": "assets__images__avatars__evolution__botanist_luna_e4.webp.b64",
+     "bytes": 134508,
+     "sha256": "231658f78daf9c3950e13d65130ea035a1b55ddda9f430083f93ed8687d29028"
+    },
+    {
+     "path": "assets/images/avatars/age/botanist_luna_teen.webp",
+     "remote": "assets__images__avatars__age__botanist_luna_teen.webp.b64",
+     "bytes": 61054,
+     "sha256": "a8e04dcebf0a736e16bb3fda4dea706baf4040aceea3632ff08165a08e6a4f73"
+    },
+    {
+     "path": "assets/images/avatars/age/botanist_luna_young.webp",
+     "remote": "assets__images__avatars__age__botanist_luna_young.webp.b64",
+     "bytes": 59000,
+     "sha256": "7dbf7df0da85f22e1c9e19c5a5ef55173872c8c956eee3878eba307cb42c1fe7"
+    },
+    {
+     "path": "assets/images/avatars/age/botanist_luna_adult.webp",
+     "remote": "assets__images__avatars__age__botanist_luna_adult.webp.b64",
+     "bytes": 58006,
+     "sha256": "6943de677e466400b3ea638b5fdcedb1d32726e98c6237731b7c56b349c7f79c"
+    }
+   ]
+  },
+  {
+   "id": "avatar_alchemist_theo_pack",
+   "namePt": "Pupilo Alquimista",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/alchemist_theo.webp",
+     "remote": "assets__images__avatars__alchemist_theo.webp.b64",
+     "bytes": 20220,
+     "sha256": "5be97c62af3f724f98c85af7b791c2bdfc90dda622ec612e0df4b763f8e6fe6b"
+    },
+    {
+     "path": "assets/images/avatars/full/alchemist_theo.webp",
+     "remote": "assets__images__avatars__full__alchemist_theo.webp.b64",
+     "bytes": 80684,
+     "sha256": "ec0877a0c1889258a40a7badfd60d126b7366639cccc0f1b703c91c154c5a33e"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/alchemist_theo.webp",
+     "remote": "assets__images__avatars__labcoat__alchemist_theo.webp.b64",
+     "bytes": 78292,
+     "sha256": "bfbead41f2ddd8d0dd3ad2a736b082bc0e5b1850d6b59b9fb0656891ce2e265d"
+    },
+    {
+     "path": "assets/images/avatars/evolution/alchemist_theo_e2.webp",
+     "remote": "assets__images__avatars__evolution__alchemist_theo_e2.webp.b64",
+     "bytes": 81952,
+     "sha256": "7cca16cce67cb79e506dd046efdf352f1902fcfd6c4d1a370476b19079ff8a71"
+    },
+    {
+     "path": "assets/images/avatars/evolution/alchemist_theo_e3.webp",
+     "remote": "assets__images__avatars__evolution__alchemist_theo_e3.webp.b64",
+     "bytes": 96726,
+     "sha256": "f91f7b02a578c12ebd24b676e51f7a2e5edd07c062b88de39b1d41a83168db1f"
+    },
+    {
+     "path": "assets/images/avatars/evolution/alchemist_theo_e4.webp",
+     "remote": "assets__images__avatars__evolution__alchemist_theo_e4.webp.b64",
+     "bytes": 124966,
+     "sha256": "906e4ab46c27a4bbf05f2f939dee997b2bdb2e188f47ff9bdf12189c12698960"
+    },
+    {
+     "path": "assets/images/avatars/age/alchemist_theo_teen.webp",
+     "remote": "assets__images__avatars__age__alchemist_theo_teen.webp.b64",
+     "bytes": 77308,
+     "sha256": "e5c3945f1cb8526baad0ecef2ec656fc938b9e289a5456c68c70bd562ecab3f1"
+    },
+    {
+     "path": "assets/images/avatars/age/alchemist_theo_young.webp",
+     "remote": "assets__images__avatars__age__alchemist_theo_young.webp.b64",
+     "bytes": 80340,
+     "sha256": "96a1efc43afb76faab2518c1576ca157dd94e99cb5cdc86448bc5fef41e6e7ac"
+    },
+    {
+     "path": "assets/images/avatars/age/alchemist_theo_adult.webp",
+     "remote": "assets__images__avatars__age__alchemist_theo_adult.webp.b64",
+     "bytes": 79822,
+     "sha256": "fe4105d084dac018337bd53ba61acd590892bd7a08230b029dd2c994286692bc"
+    }
+   ]
+  },
+  {
+   "id": "avatar_prism_aria_pack",
+   "namePt": "Pupila Prisma",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/prism_aria.webp",
+     "remote": "assets__images__avatars__prism_aria.webp.b64",
+     "bytes": 19118,
+     "sha256": "62f2e5b61a92d33b672fbb17077c750e641c7ecb18fd66bed4e736c6eb554e73"
+    },
+    {
+     "path": "assets/images/avatars/full/prism_aria.webp",
+     "remote": "assets__images__avatars__full__prism_aria.webp.b64",
+     "bytes": 75322,
+     "sha256": "3deec125a03e75c23e3574e45880aaa7aa5c92cc379aa1a9c938d24c4bfcd17a"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/prism_aria.webp",
+     "remote": "assets__images__avatars__labcoat__prism_aria.webp.b64",
+     "bytes": 67776,
+     "sha256": "e76efe865196be1dd22b668bf08bcf6c79af1bc8963b32a561ec6ce220ddc09c"
+    },
+    {
+     "path": "assets/images/avatars/evolution/prism_aria_e2.webp",
+     "remote": "assets__images__avatars__evolution__prism_aria_e2.webp.b64",
+     "bytes": 83762,
+     "sha256": "044b6635799dfd2128b2b98b13f089c37b5096c809bc8ab15bd9a9eda1853108"
+    },
+    {
+     "path": "assets/images/avatars/evolution/prism_aria_e3.webp",
+     "remote": "assets__images__avatars__evolution__prism_aria_e3.webp.b64",
+     "bytes": 110556,
+     "sha256": "19555239490d4dd1dc2d2fa2acb1188b4455f2366fde98101e2ae0516cfb06a9"
+    },
+    {
+     "path": "assets/images/avatars/evolution/prism_aria_e4.webp",
+     "remote": "assets__images__avatars__evolution__prism_aria_e4.webp.b64",
+     "bytes": 149994,
+     "sha256": "d84c440425ce4d8e2e446bc3ba79f1c20b5314cb2ec6ccb5b7306301b9272817"
+    },
+    {
+     "path": "assets/images/avatars/age/prism_aria_teen.webp",
+     "remote": "assets__images__avatars__age__prism_aria_teen.webp.b64",
+     "bytes": 63842,
+     "sha256": "d6bc1c155b1e008a59da581fdac8bf3b9888f4f232b66907b4075f97b1429b31"
+    },
+    {
+     "path": "assets/images/avatars/age/prism_aria_young.webp",
+     "remote": "assets__images__avatars__age__prism_aria_young.webp.b64",
+     "bytes": 62942,
+     "sha256": "18d02b2ed82ba757e5fe997936bfd80ba7c45dd76ec81a585ea519a63f66d1b0"
+    },
+    {
+     "path": "assets/images/avatars/age/prism_aria_adult.webp",
+     "remote": "assets__images__avatars__age__prism_aria_adult.webp.b64",
+     "bytes": 59012,
+     "sha256": "5f8afb0668eebb39c29212299340933a6aa869c1e49654b7d7c092bb7b0bbf39"
+    }
+   ]
+  },
+  {
+   "id": "avatar_cyber_zack_pack",
+   "namePt": "Pupilo Cyber",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/cyber_zack.webp",
+     "remote": "assets__images__avatars__cyber_zack.webp.b64",
+     "bytes": 13238,
+     "sha256": "bc07fa34a63178d09450c900857812fcc42a2a50ce53b4e7d9b701824f5d6687"
+    },
+    {
+     "path": "assets/images/avatars/full/cyber_zack.webp",
+     "remote": "assets__images__avatars__full__cyber_zack.webp.b64",
+     "bytes": 60002,
+     "sha256": "ea5fa7175bc484d7299f21c0ad4d640caf98f024eb19e1afd6a4b57617fcaca2"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/cyber_zack.webp",
+     "remote": "assets__images__avatars__labcoat__cyber_zack.webp.b64",
+     "bytes": 61820,
+     "sha256": "361db21efb90264ef21ff360b5d869e3a163fea41d0a0af587361fb89d3258e5"
+    },
+    {
+     "path": "assets/images/avatars/evolution/cyber_zack_e2.webp",
+     "remote": "assets__images__avatars__evolution__cyber_zack_e2.webp.b64",
+     "bytes": 71334,
+     "sha256": "8b41d653a64d675c356a6aeb9c32cc4c6089ac960af6686b3e129249d98b0a62"
+    },
+    {
+     "path": "assets/images/avatars/evolution/cyber_zack_e3.webp",
+     "remote": "assets__images__avatars__evolution__cyber_zack_e3.webp.b64",
+     "bytes": 84330,
+     "sha256": "cb3fd879ee2cb373ec4019bd5333ed6cba7d31d4cea2c4ae8a5510408b6e32b3"
+    },
+    {
+     "path": "assets/images/avatars/evolution/cyber_zack_e4.webp",
+     "remote": "assets__images__avatars__evolution__cyber_zack_e4.webp.b64",
+     "bytes": 152736,
+     "sha256": "5dab6941cf48ae637f4b7b1995dee03c2a40e388b5269301efb5733ed8ec11ba"
+    },
+    {
+     "path": "assets/images/avatars/age/cyber_zack_teen.webp",
+     "remote": "assets__images__avatars__age__cyber_zack_teen.webp.b64",
+     "bytes": 54014,
+     "sha256": "feed6de91eac116688e8928cd07e0d5121a8c4b2ba841ab7b4302b96cc43ca36"
+    },
+    {
+     "path": "assets/images/avatars/age/cyber_zack_young.webp",
+     "remote": "assets__images__avatars__age__cyber_zack_young.webp.b64",
+     "bytes": 56932,
+     "sha256": "3daa040d022e0f799659795207e01ccb10ec87a69eef9293f52e9110cf2a16ba"
+    },
+    {
+     "path": "assets/images/avatars/age/cyber_zack_adult.webp",
+     "remote": "assets__images__avatars__age__cyber_zack_adult.webp.b64",
+     "bytes": 52748,
+     "sha256": "e89cc4b518fb13210f6d24ef807757204d3c89063d95979e859e790e140acfdd"
+    }
+   ]
+  },
+  {
+   "id": "avatar_nova_elena_pack",
+   "namePt": "Pupila Nova",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/nova_elena.webp",
+     "remote": "assets__images__avatars__nova_elena.webp.b64",
+     "bytes": 18364,
+     "sha256": "77adcbb0613fe90fc64e5f39d70635c6598a592fd4581ac09edc7c3b0358ab82"
+    },
+    {
+     "path": "assets/images/avatars/full/nova_elena.webp",
+     "remote": "assets__images__avatars__full__nova_elena.webp.b64",
+     "bytes": 70408,
+     "sha256": "5c65caeb0eaf6f9a3c12e840b5e3de52c6206e059c1fa1296be55340ec6e7643"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/nova_elena.webp",
+     "remote": "assets__images__avatars__labcoat__nova_elena.webp.b64",
+     "bytes": 66494,
+     "sha256": "7ec1fc91ed0f89108a2e5dd1b53b79663c22da96604aa606df4481592f287e46"
+    },
+    {
+     "path": "assets/images/avatars/evolution/nova_elena_e2.webp",
+     "remote": "assets__images__avatars__evolution__nova_elena_e2.webp.b64",
+     "bytes": 78396,
+     "sha256": "8b90eef10d0aa2b859d029e89d1b560361d69277187533960189e6a5d019ebf7"
+    },
+    {
+     "path": "assets/images/avatars/evolution/nova_elena_e3.webp",
+     "remote": "assets__images__avatars__evolution__nova_elena_e3.webp.b64",
+     "bytes": 89724,
+     "sha256": "cd6927110d48ad8528c52ccccbe094e10bf96b305b2528eca2ac6dda0720b956"
+    },
+    {
+     "path": "assets/images/avatars/evolution/nova_elena_e4.webp",
+     "remote": "assets__images__avatars__evolution__nova_elena_e4.webp.b64",
+     "bytes": 162376,
+     "sha256": "11c2f6c83bc73ad0c01eafd72754bad5b299c313edc5b325de6f0696f68f6f95"
+    },
+    {
+     "path": "assets/images/avatars/age/nova_elena_teen.webp",
+     "remote": "assets__images__avatars__age__nova_elena_teen.webp.b64",
+     "bytes": 64168,
+     "sha256": "c6e54dbcfbe8472f358b94bba944e3d8ee5a829ff859c7ab1dddb15fcfa76f31"
+    },
+    {
+     "path": "assets/images/avatars/age/nova_elena_young.webp",
+     "remote": "assets__images__avatars__age__nova_elena_young.webp.b64",
+     "bytes": 61126,
+     "sha256": "7c2e9cc8e4f6daf7533205a75df22733ba0bfd9d941086a80169dc26689e59e4"
+    },
+    {
+     "path": "assets/images/avatars/age/nova_elena_adult.webp",
+     "remote": "assets__images__avatars__age__nova_elena_adult.webp.b64",
+     "bytes": 60776,
+     "sha256": "e0777a8dae936433273c384e7005ed21dc8d730885f7df7af4f0cf9b39d5aad7"
+    }
+   ]
+  },
+  {
+   "id": "avatar_quantum_drake_pack",
+   "namePt": "Pupilo Quantum",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/quantum_drake.webp",
+     "remote": "assets__images__avatars__quantum_drake.webp.b64",
+     "bytes": 12272,
+     "sha256": "70999bf96e4d1e059ba8b836ba481215146e9795dd1f53b170595279d64064ad"
+    },
+    {
+     "path": "assets/images/avatars/full/quantum_drake.webp",
+     "remote": "assets__images__avatars__full__quantum_drake.webp.b64",
+     "bytes": 59730,
+     "sha256": "21375bd9c3bdb40c62a0da6679d846992de6588656e1acc518bd7743e7848834"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/quantum_drake.webp",
+     "remote": "assets__images__avatars__labcoat__quantum_drake.webp.b64",
+     "bytes": 55866,
+     "sha256": "56f1b36c38238cbef208c8f24cdd61efb764ce55433721efb0c1d84a367d4c98"
+    },
+    {
+     "path": "assets/images/avatars/evolution/quantum_drake_e2.webp",
+     "remote": "assets__images__avatars__evolution__quantum_drake_e2.webp.b64",
+     "bytes": 74958,
+     "sha256": "f14a95bb654a7c1f336a92d9f80c7baa99836562220cf606c2ee2bb3a2f0cafd"
+    },
+    {
+     "path": "assets/images/avatars/evolution/quantum_drake_e3.webp",
+     "remote": "assets__images__avatars__evolution__quantum_drake_e3.webp.b64",
+     "bytes": 70332,
+     "sha256": "8cb5b45d4fcb59784e13d11f35d2fb34b6eb95c7159fef965c19a81f6b1e627d"
+    },
+    {
+     "path": "assets/images/avatars/evolution/quantum_drake_e4.webp",
+     "remote": "assets__images__avatars__evolution__quantum_drake_e4.webp.b64",
+     "bytes": 100848,
+     "sha256": "fe087adeaac872f9839c46268b3007ebb02dd605e41be5adc86e24cf0fb69ab6"
+    },
+    {
+     "path": "assets/images/avatars/age/quantum_drake_teen.webp",
+     "remote": "assets__images__avatars__age__quantum_drake_teen.webp.b64",
+     "bytes": 47632,
+     "sha256": "07630cf1e4375561660293eeba517441b25970d842c1d782ae53ddd77e64656b"
+    },
+    {
+     "path": "assets/images/avatars/age/quantum_drake_young.webp",
+     "remote": "assets__images__avatars__age__quantum_drake_young.webp.b64",
+     "bytes": 47252,
+     "sha256": "24b792a3339a2fc6cb6b8e480e456bd167ee18716b5d5da638b6d572130ce070"
+    },
+    {
+     "path": "assets/images/avatars/age/quantum_drake_adult.webp",
+     "remote": "assets__images__avatars__age__quantum_drake_adult.webp.b64",
+     "bytes": 44710,
+     "sha256": "8a873f937d54141055c7e82170ce4a10e3cea26db106848876c24ff6ccafe6e6"
+    }
+   ]
+  },
+  {
+   "id": "avatar_crystal_seraph_pack",
+   "namePt": "Pupila Cristal",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/crystal_seraph.webp",
+     "remote": "assets__images__avatars__crystal_seraph.webp.b64",
+     "bytes": 17162,
+     "sha256": "4d741acad2e30fb4d3ad4d8dbab156585efc6811ff9240e4342b8e8b6c73978c"
+    },
+    {
+     "path": "assets/images/avatars/full/crystal_seraph.webp",
+     "remote": "assets__images__avatars__full__crystal_seraph.webp.b64",
+     "bytes": 74844,
+     "sha256": "27e8bf170696bf8710c77b4f4173e2be464b98b3f1f1bcdf8720cfde58eca7f8"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/crystal_seraph.webp",
+     "remote": "assets__images__avatars__labcoat__crystal_seraph.webp.b64",
+     "bytes": 68174,
+     "sha256": "e1205501b178d1afe44e571ebc478d547a33930b4c83899b5979b3037c9407cc"
+    },
+    {
+     "path": "assets/images/avatars/evolution/crystal_seraph_e2.webp",
+     "remote": "assets__images__avatars__evolution__crystal_seraph_e2.webp.b64",
+     "bytes": 84104,
+     "sha256": "d5448dd897927fa302aa5f129c5af5490508764f703d65ea10ac2804176b4829"
+    },
+    {
+     "path": "assets/images/avatars/evolution/crystal_seraph_e3.webp",
+     "remote": "assets__images__avatars__evolution__crystal_seraph_e3.webp.b64",
+     "bytes": 102086,
+     "sha256": "081f11e3e21cc774facf65bfb144ce0785b6bde38eef75b4f8d7b4a95d3aa2d1"
+    },
+    {
+     "path": "assets/images/avatars/evolution/crystal_seraph_e4.webp",
+     "remote": "assets__images__avatars__evolution__crystal_seraph_e4.webp.b64",
+     "bytes": 162426,
+     "sha256": "6bda20ca5bdece10e3ee29e90b05ecefac3b68a7f7c30b0c53cf231ccd26628e"
+    },
+    {
+     "path": "assets/images/avatars/age/crystal_seraph_teen.webp",
+     "remote": "assets__images__avatars__age__crystal_seraph_teen.webp.b64",
+     "bytes": 65614,
+     "sha256": "b5f98233b6e719eb4541f1ce03cba92231a436af1213bdec37caea247ba7abe0"
+    },
+    {
+     "path": "assets/images/avatars/age/crystal_seraph_young.webp",
+     "remote": "assets__images__avatars__age__crystal_seraph_young.webp.b64",
+     "bytes": 66436,
+     "sha256": "65d986d01dc5aaa03f94eea7e18f4f275bd4634e8c340b5e4fde1003de97587d"
+    },
+    {
+     "path": "assets/images/avatars/age/crystal_seraph_adult.webp",
+     "remote": "assets__images__avatars__age__crystal_seraph_adult.webp.b64",
+     "bytes": 61288,
+     "sha256": "5ce0db47e503fc6d8092383b069e524c2e120e3c8587fa95208c923e5dbefed5"
+    }
+   ]
+  },
+  {
+   "id": "avatar_solar_archmage_pack",
+   "namePt": "Pupilo Solar",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/solar_archmage.webp",
+     "remote": "assets__images__avatars__solar_archmage.webp.b64",
+     "bytes": 17696,
+     "sha256": "cf2ec76890f1d25bf909989a24d634e5f0568b5baed38a659b26bc833d73256c"
+    },
+    {
+     "path": "assets/images/avatars/full/solar_archmage.webp",
+     "remote": "assets__images__avatars__full__solar_archmage.webp.b64",
+     "bytes": 78842,
+     "sha256": "b77e06a3500578c1ca57822f07fa783ab02580b9aefe79680f69e8f78ef96f9d"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/solar_archmage.webp",
+     "remote": "assets__images__avatars__labcoat__solar_archmage.webp.b64",
+     "bytes": 70764,
+     "sha256": "d0f7f081acf1c348f03f6fd03c3668155c0233f57416db4f1296dff9519b8d95"
+    },
+    {
+     "path": "assets/images/avatars/evolution/solar_archmage_e2.webp",
+     "remote": "assets__images__avatars__evolution__solar_archmage_e2.webp.b64",
+     "bytes": 73398,
+     "sha256": "ae8eaba9b3ee6b2d788014f909ea6b26bc142dfece386fafe111d8cb24fe729b"
+    },
+    {
+     "path": "assets/images/avatars/evolution/solar_archmage_e3.webp",
+     "remote": "assets__images__avatars__evolution__solar_archmage_e3.webp.b64",
+     "bytes": 79174,
+     "sha256": "637d7c66e545b4699de4b3f584c365d8dd2e407befcccd2966db6f2979f0467f"
+    },
+    {
+     "path": "assets/images/avatars/evolution/solar_archmage_e4.webp",
+     "remote": "assets__images__avatars__evolution__solar_archmage_e4.webp.b64",
+     "bytes": 114556,
+     "sha256": "484d1647ae0d0606389a75ca37c47e14671ad9bb22f71c954ec95e17334a1bb2"
+    },
+    {
+     "path": "assets/images/avatars/age/solar_archmage_teen.webp",
+     "remote": "assets__images__avatars__age__solar_archmage_teen.webp.b64",
+     "bytes": 79480,
+     "sha256": "e9f0af166cfaf3fb84cd275c020e8c66f5b76bec7b37486ffdfb9c3d4e805523"
+    },
+    {
+     "path": "assets/images/avatars/age/solar_archmage_young.webp",
+     "remote": "assets__images__avatars__age__solar_archmage_young.webp.b64",
+     "bytes": 74998,
+     "sha256": "054a60f75061387e5fb4144a897ffc718b7ff5e29c8f474df6c4b611e2553e0e"
+    },
+    {
+     "path": "assets/images/avatars/age/solar_archmage_adult.webp",
+     "remote": "assets__images__avatars__age__solar_archmage_adult.webp.b64",
+     "bytes": 73874,
+     "sha256": "17b2e2fb9bd75711a1441df6f7796c7de1f986034eb9ab1b32066de14b563e41"
+    }
+   ]
+  },
+  {
+   "id": "avatar_orion_heir_pack",
+   "namePt": "Pupilo Herdeiro Prisma",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/orion_heir.webp",
+     "remote": "assets__images__avatars__orion_heir.webp.b64",
+     "bytes": 22638,
+     "sha256": "99c82286a8faecbce0e87ba11012e055a74356fbf4c2549a181de2da1da2f9df"
+    },
+    {
+     "path": "assets/images/avatars/full/orion_heir.webp",
+     "remote": "assets__images__avatars__full__orion_heir.webp.b64",
+     "bytes": 84178,
+     "sha256": "f82dc0d007dcca68a4ac67281eab8acfb2c7f584e784a76d6ee0039dbf9e8e2d"
+    },
+    {
+     "path": "assets/images/avatars/labcoat/orion_heir.webp",
+     "remote": "assets__images__avatars__labcoat__orion_heir.webp.b64",
+     "bytes": 81040,
+     "sha256": "6b99efaa5eea7505d54223e601721f8a94e104e1ca9bd1229d05dffcec6b4963"
+    },
+    {
+     "path": "assets/images/avatars/evolution/orion_heir_e2.webp",
+     "remote": "assets__images__avatars__evolution__orion_heir_e2.webp.b64",
+     "bytes": 95450,
+     "sha256": "257c70825bb1622fdbed4c6d08c2021611b9ba643604bfe16c700c863e362baa"
+    },
+    {
+     "path": "assets/images/avatars/evolution/orion_heir_e3.webp",
+     "remote": "assets__images__avatars__evolution__orion_heir_e3.webp.b64",
+     "bytes": 108262,
+     "sha256": "addc72237326bf5d75c19cec7fbfcdfd031ef89f0f997d3472afa0578bfc95c4"
+    },
+    {
+     "path": "assets/images/avatars/evolution/orion_heir_e4.webp",
+     "remote": "assets__images__avatars__evolution__orion_heir_e4.webp.b64",
+     "bytes": 141446,
+     "sha256": "57ab67bf68ad406cd2e66fd3c4d39eac0aa9b00df93b2184c5d93e43f5ffb44a"
+    },
+    {
+     "path": "assets/images/avatars/age/orion_heir_teen.webp",
+     "remote": "assets__images__avatars__age__orion_heir_teen.webp.b64",
+     "bytes": 71696,
+     "sha256": "302f0283d53d0d66cea0d140243688cc24960bc6aabd274227ab0a73933bedf5"
+    },
+    {
+     "path": "assets/images/avatars/age/orion_heir_young.webp",
+     "remote": "assets__images__avatars__age__orion_heir_young.webp.b64",
+     "bytes": 70186,
+     "sha256": "1fd8c4cf53db30a8178ff8eeed93e7409489cd2742be09bc4b713e4e504a780e"
+    },
+    {
+     "path": "assets/images/avatars/age/orion_heir_adult.webp",
+     "remote": "assets__images__avatars__age__orion_heir_adult.webp.b64",
+     "bytes": 63428,
+     "sha256": "c9259c3ac15727a496834775302674a1afb5734e251c26432d960b29020e3415"
+    }
+   ]
+  },
+  {
+   "id": "avatar_balloon_pilot_finn_pack",
+   "namePt": "Pupilo Piloto de Balão",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__balloon_pilot_finn.webp.b64",
+     "bytes": 22926,
+     "sha256": "68c284e71649d4fc87a46b7893f8ac9c9ec9fd27f34b622b0d6d1b3af483466f"
+    },
+    {
+     "path": "assets/images/avatars/full/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__full__balloon_pilot_finn.webp.b64",
+     "bytes": 65548,
+     "sha256": "02886954b89e11692781b5de8ca8032cdfbb43a6876bede0a373453e7c272a0e"
+    },
+    {
+     "path": "assets/images/avatars/wave/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__wave__balloon_pilot_finn.webp.b64",
+     "bytes": 69578,
+     "sha256": "0ae767d3008b805b2851e31179fc3055a06bb389fc574d1d38e69c696fe5118a"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__celebrate__balloon_pilot_finn.webp.b64",
+     "bytes": 74508,
+     "sha256": "f77276892a23ac3a8acdb68219bf6c743c76bc020b0e997a97a78c3887365b95"
+    },
+    {
+     "path": "assets/images/avatars/evolution/balloon_pilot_finn_e2.webp",
+     "remote": "assets__images__avatars__evolution__balloon_pilot_finn_e2.webp.b64",
+     "bytes": 71882,
+     "sha256": "9f46020836afde26560bd31bcbfaa95e3dcbe683c8aa6811c17d3d2be698fe0b"
+    },
+    {
+     "path": "assets/images/avatars/evolution/balloon_pilot_finn_e3.webp",
+     "remote": "assets__images__avatars__evolution__balloon_pilot_finn_e3.webp.b64",
+     "bytes": 72552,
+     "sha256": "cb92bac7b8e2bb1b5d86ab67440d008bcdfd1bd3622afc905b1c8e22f508183e"
+    },
+    {
+     "path": "assets/images/avatars/evolution/balloon_pilot_finn_e4.webp",
+     "remote": "assets__images__avatars__evolution__balloon_pilot_finn_e4.webp.b64",
+     "bytes": 112742,
+     "sha256": "c00f51558e98fd62ae9a101e9dce171d6d08dbac3221dcb9aba5e2de1f4dce7c"
+    },
+    {
+     "path": "assets/images/avatars/age/balloon_pilot_finn_teen.webp",
+     "remote": "assets__images__avatars__age__balloon_pilot_finn_teen.webp.b64",
+     "bytes": 57306,
+     "sha256": "060c9a3c15a00b7d380ab9460b56dac480559079b4258549b9a9a97452b5aa90"
+    },
+    {
+     "path": "assets/images/avatars/age/balloon_pilot_finn_young.webp",
+     "remote": "assets__images__avatars__age__balloon_pilot_finn_young.webp.b64",
+     "bytes": 62388,
+     "sha256": "a0109e0cfdd00b12e2b9e5a5109482f4cce30752be8a539e27cedc46964ab123"
+    },
+    {
+     "path": "assets/images/avatars/age/balloon_pilot_finn_adult.webp",
+     "remote": "assets__images__avatars__age__balloon_pilot_finn_adult.webp.b64",
+     "bytes": 57786,
+     "sha256": "45ed37e495b9acd5e328afc079de89e82ca8026e2e822fa6683ff9bfe9eaabb4"
+    }
+   ]
+  },
+  {
+   "id": "avatar_chef_amara_pack",
+   "namePt": "Pupila Chef",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/chef_amara.webp",
+     "remote": "assets__images__avatars__chef_amara.webp.b64",
+     "bytes": 17178,
+     "sha256": "08a101a29be08e2352c19e13aaff8dd138a10f45fa4b5fb4df5fab0f3e65efca"
+    },
+    {
+     "path": "assets/images/avatars/full/chef_amara.webp",
+     "remote": "assets__images__avatars__full__chef_amara.webp.b64",
+     "bytes": 47442,
+     "sha256": "14c0a5fd63f1b7f274ec88833d67279b592c1f99d54a063f9ab99eaee029be75"
+    },
+    {
+     "path": "assets/images/avatars/wave/chef_amara.webp",
+     "remote": "assets__images__avatars__wave__chef_amara.webp.b64",
+     "bytes": 59030,
+     "sha256": "d45df9d0ba0027799a500796e68d93f8d185f6f6cdf8dfc6bdae879b3481aac2"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/chef_amara.webp",
+     "remote": "assets__images__avatars__celebrate__chef_amara.webp.b64",
+     "bytes": 55250,
+     "sha256": "7f8870d50bf23eb3c391dedcc4499856af976321d58bc5fe6e321fdcaa0ca36f"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chef_amara_e2.webp",
+     "remote": "assets__images__avatars__evolution__chef_amara_e2.webp.b64",
+     "bytes": 66664,
+     "sha256": "886aafa67025d59832a09b94b1efb6e84505a0825db172ca12ed0bd4144c0dbe"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chef_amara_e3.webp",
+     "remote": "assets__images__avatars__evolution__chef_amara_e3.webp.b64",
+     "bytes": 68228,
+     "sha256": "81a8ee7d5abeb2087d9197c42dff949f5cb7c4a758b787bcb933ae2e85106d63"
+    },
+    {
+     "path": "assets/images/avatars/evolution/chef_amara_e4.webp",
+     "remote": "assets__images__avatars__evolution__chef_amara_e4.webp.b64",
+     "bytes": 108922,
+     "sha256": "dcfb237f531e9a248c1c9214c3e57cb51931718cb0d9b951fd06574f2dce0828"
+    },
+    {
+     "path": "assets/images/avatars/age/chef_amara_teen.webp",
+     "remote": "assets__images__avatars__age__chef_amara_teen.webp.b64",
+     "bytes": 49516,
+     "sha256": "90b6332d784a147e36abf9cbbe73494da6f1c0e838387c44a6661b20f1381c62"
+    },
+    {
+     "path": "assets/images/avatars/age/chef_amara_young.webp",
+     "remote": "assets__images__avatars__age__chef_amara_young.webp.b64",
+     "bytes": 50154,
+     "sha256": "a4eb59c748d98e06bfd1bd2cc5e2d271b23bb9a3a028e5d16a4a6dc9151d6b79"
+    },
+    {
+     "path": "assets/images/avatars/age/chef_amara_adult.webp",
+     "remote": "assets__images__avatars__age__chef_amara_adult.webp.b64",
+     "bytes": 50498,
+     "sha256": "a85c36f2f1dd18f5c8e98d3622dcaa81ab27f6079e99bd037bb72a12ae427305"
+    }
+   ]
+  },
+  {
+   "id": "avatar_athlete_kenji_pack",
+   "namePt": "Pupilo Atleta",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/athlete_kenji.webp",
+     "remote": "assets__images__avatars__athlete_kenji.webp.b64",
+     "bytes": 22602,
+     "sha256": "ed8ff21c665354afe326ec17c5bc01387f94cc697f72d51d00f6d643cd3c348d"
+    },
+    {
+     "path": "assets/images/avatars/full/athlete_kenji.webp",
+     "remote": "assets__images__avatars__full__athlete_kenji.webp.b64",
+     "bytes": 62232,
+     "sha256": "0386575cc3ebefaa984d8ca032fb69e209ad4c2d0a9423de8e65ea83205bf9d6"
+    },
+    {
+     "path": "assets/images/avatars/wave/athlete_kenji.webp",
+     "remote": "assets__images__avatars__wave__athlete_kenji.webp.b64",
+     "bytes": 63502,
+     "sha256": "84dc4d0724b7669b60c2a15c877360df779db6d992955079635483ba45776751"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/athlete_kenji.webp",
+     "remote": "assets__images__avatars__celebrate__athlete_kenji.webp.b64",
+     "bytes": 69348,
+     "sha256": "51256bd5bfabecab4146db7d6527d5af0c5d970402b4aacbf881e8f177e19f7e"
+    },
+    {
+     "path": "assets/images/avatars/evolution/athlete_kenji_e2.webp",
+     "remote": "assets__images__avatars__evolution__athlete_kenji_e2.webp.b64",
+     "bytes": 67102,
+     "sha256": "f0239f47c443fe3454d376c2c6af80a6445a4ab4938503e18787290bb4caa9a7"
+    },
+    {
+     "path": "assets/images/avatars/evolution/athlete_kenji_e3.webp",
+     "remote": "assets__images__avatars__evolution__athlete_kenji_e3.webp.b64",
+     "bytes": 67336,
+     "sha256": "cc4592ab96e97ed75c65144bdcc6d5c1a99436e890cb713bc3ca0d65cfcd7396"
+    },
+    {
+     "path": "assets/images/avatars/evolution/athlete_kenji_e4.webp",
+     "remote": "assets__images__avatars__evolution__athlete_kenji_e4.webp.b64",
+     "bytes": 92016,
+     "sha256": "779369e2140671ec4a4c026a4768febe95e68f23b495649555643149df1ba180"
+    },
+    {
+     "path": "assets/images/avatars/age/athlete_kenji_teen.webp",
+     "remote": "assets__images__avatars__age__athlete_kenji_teen.webp.b64",
+     "bytes": 61460,
+     "sha256": "0f95fce5f474e4e5fc79be5a1121e2b10b7a9451717bfd585cc7244e7e9cbff3"
+    },
+    {
+     "path": "assets/images/avatars/age/athlete_kenji_young.webp",
+     "remote": "assets__images__avatars__age__athlete_kenji_young.webp.b64",
+     "bytes": 60522,
+     "sha256": "46ef648b7ffd67956286d15be8914ce253de6ff54441366ae133a3e1ad483a17"
+    },
+    {
+     "path": "assets/images/avatars/age/athlete_kenji_adult.webp",
+     "remote": "assets__images__avatars__age__athlete_kenji_adult.webp.b64",
+     "bytes": 58702,
+     "sha256": "8469d0a8426b748d84e91cf21872b4a960dff268dac68ecae981c8079edbb6dd"
+    }
+   ]
+  },
+  {
+   "id": "avatar_festival_dancer_lia_pack",
+   "namePt": "Pupila Dançarina do Festival",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__festival_dancer_lia.webp.b64",
+     "bytes": 38152,
+     "sha256": "0bc918e09e656223560536814350a012d2c17bcdaeef969973af933e1f6ae226"
+    },
+    {
+     "path": "assets/images/avatars/full/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__full__festival_dancer_lia.webp.b64",
+     "bytes": 128794,
+     "sha256": "b24811c069370b18622df23fd940b8ce5181c4fcd1e8815e701e6b5dbf132eb1"
+    },
+    {
+     "path": "assets/images/avatars/wave/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__wave__festival_dancer_lia.webp.b64",
+     "bytes": 122908,
+     "sha256": "73c1e01a0b57681c3a59f634269b19e83e1a03dd03d131613256e93ca3069512"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__celebrate__festival_dancer_lia.webp.b64",
+     "bytes": 128112,
+     "sha256": "78ec3a1e4849817ffa093baa347772277441544cb5688ba891e40d7c9a846693"
+    },
+    {
+     "path": "assets/images/avatars/evolution/festival_dancer_lia_e2.webp",
+     "remote": "assets__images__avatars__evolution__festival_dancer_lia_e2.webp.b64",
+     "bytes": 128930,
+     "sha256": "66e31279ff2e98913badd1fcbd481401b25e1071e844cd08eb26dc1d6b023992"
+    },
+    {
+     "path": "assets/images/avatars/evolution/festival_dancer_lia_e3.webp",
+     "remote": "assets__images__avatars__evolution__festival_dancer_lia_e3.webp.b64",
+     "bytes": 146040,
+     "sha256": "38ce47f772813a3c8341d5240840ef33044aa155f7ff20739708380a01cab0c0"
+    },
+    {
+     "path": "assets/images/avatars/evolution/festival_dancer_lia_e4.webp",
+     "remote": "assets__images__avatars__evolution__festival_dancer_lia_e4.webp.b64",
+     "bytes": 125878,
+     "sha256": "b41bf0b13990d7d3ebdad5afc82cb0ae07b4c0f265a0e5e0ebf930d25aa9a253"
+    },
+    {
+     "path": "assets/images/avatars/age/festival_dancer_lia_teen.webp",
+     "remote": "assets__images__avatars__age__festival_dancer_lia_teen.webp.b64",
+     "bytes": 98158,
+     "sha256": "c221ba9f389428bd6a61227a557ddd5b08587e466cee67ca999ee54ccab3a194"
+    },
+    {
+     "path": "assets/images/avatars/age/festival_dancer_lia_young.webp",
+     "remote": "assets__images__avatars__age__festival_dancer_lia_young.webp.b64",
+     "bytes": 98766,
+     "sha256": "6e4e4832067c2d574fd52dc9f9ea3b0dd8b8fde68d449b882634e5ce336ab74d"
+    },
+    {
+     "path": "assets/images/avatars/age/festival_dancer_lia_adult.webp",
+     "remote": "assets__images__avatars__age__festival_dancer_lia_adult.webp.b64",
+     "bytes": 93502,
+     "sha256": "b8210d90e19bb0b24f41dfcf245e1e01a9dedf9bec8d53195a79643c6f38d4da"
+    }
+   ]
+  },
+  {
+   "id": "avatar_harbor_captain_marina_pack",
+   "namePt": "Pupila Capitã do Porto",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__harbor_captain_marina.webp.b64",
+     "bytes": 24844,
+     "sha256": "89ea5b9be6c2a2c384f7181e714e24f1c946334becc3730068e2cc75f67e1d88"
+    },
+    {
+     "path": "assets/images/avatars/full/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__full__harbor_captain_marina.webp.b64",
+     "bytes": 70112,
+     "sha256": "3f57fea318d164b4ce38646a5ed5b06936497878f62e9128ccad327303f3e8ef"
+    },
+    {
+     "path": "assets/images/avatars/wave/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__wave__harbor_captain_marina.webp.b64",
+     "bytes": 77590,
+     "sha256": "ca46ed7b463d170e527ca903f9246b537c170d65eca41e07da8d2b0f2676bcef"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__celebrate__harbor_captain_marina.webp.b64",
+     "bytes": 82268,
+     "sha256": "1e7bc2b937642c915fd6f2677707aff9db48ee8923da4f27656a0b96a9342135"
+    },
+    {
+     "path": "assets/images/avatars/evolution/harbor_captain_marina_e2.webp",
+     "remote": "assets__images__avatars__evolution__harbor_captain_marina_e2.webp.b64",
+     "bytes": 75024,
+     "sha256": "eca47bcd3aebc6e100e764e717a9c5618682ea0531fccd2c402bd0dc94e28ee2"
+    },
+    {
+     "path": "assets/images/avatars/evolution/harbor_captain_marina_e3.webp",
+     "remote": "assets__images__avatars__evolution__harbor_captain_marina_e3.webp.b64",
+     "bytes": 81766,
+     "sha256": "c0e9a0eb6fe701890d1cd2e33b952bbefbaad2a042e19b23e4727f2f6981baf5"
+    },
+    {
+     "path": "assets/images/avatars/evolution/harbor_captain_marina_e4.webp",
+     "remote": "assets__images__avatars__evolution__harbor_captain_marina_e4.webp.b64",
+     "bytes": 127954,
+     "sha256": "3c0fbdc6b60e4b7515e5ebfb7b1579acfac15143f330a96255ddeb90cc9e13c2"
+    },
+    {
+     "path": "assets/images/avatars/age/harbor_captain_marina_teen.webp",
+     "remote": "assets__images__avatars__age__harbor_captain_marina_teen.webp.b64",
+     "bytes": 64146,
+     "sha256": "523357fca2820801f483826bae40ad1c49e8cb489e59d519b69e01334f5b01f8"
+    },
+    {
+     "path": "assets/images/avatars/age/harbor_captain_marina_young.webp",
+     "remote": "assets__images__avatars__age__harbor_captain_marina_young.webp.b64",
+     "bytes": 63608,
+     "sha256": "51c9b0dc9399618a1d45c326a8702d9070d1c7daaecf06b3163719d0081d6203"
+    },
+    {
+     "path": "assets/images/avatars/age/harbor_captain_marina_adult.webp",
+     "remote": "assets__images__avatars__age__harbor_captain_marina_adult.webp.b64",
+     "bytes": 62468,
+     "sha256": "85c13b972ccabe966e2544e8b2842aaa5a40a67a56f6fa62773ae9ac6deb4a11"
+    }
+   ]
+  },
+  {
+   "id": "avatar_forest_guardian_kaia_pack",
+   "namePt": "Pupila Guardiã da Floresta",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__forest_guardian_kaia.webp.b64",
+     "bytes": 32524,
+     "sha256": "9e30bdb55673c3252652c471313288127156a44dbe334995712282fa4f1d00d8"
+    },
+    {
+     "path": "assets/images/avatars/full/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__full__forest_guardian_kaia.webp.b64",
+     "bytes": 119978,
+     "sha256": "01a358ab191d332c0cd7dcdc7a5507c341c9edb94e7d2ece2c0e2582973aaccb"
+    },
+    {
+     "path": "assets/images/avatars/wave/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__wave__forest_guardian_kaia.webp.b64",
+     "bytes": 128620,
+     "sha256": "b2135c146357b2f4a95f2df795d712abeaf51cdb17a60657764c56e26017e3dd"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__celebrate__forest_guardian_kaia.webp.b64",
+     "bytes": 118462,
+     "sha256": "987b4d3ce4c7691ace9b475e9fbb43949897e0682d539555bb691acf6359f960"
+    },
+    {
+     "path": "assets/images/avatars/evolution/forest_guardian_kaia_e2.webp",
+     "remote": "assets__images__avatars__evolution__forest_guardian_kaia_e2.webp.b64",
+     "bytes": 101514,
+     "sha256": "5cbf72526f2bb56ab9e0cceebedc0f769afee77a3313c9e5882c5bd81105342e"
+    },
+    {
+     "path": "assets/images/avatars/evolution/forest_guardian_kaia_e3.webp",
+     "remote": "assets__images__avatars__evolution__forest_guardian_kaia_e3.webp.b64",
+     "bytes": 122750,
+     "sha256": "eab8c6bca588b9aec63edc55bee14fcc285b8d3fd3c126bc38b4beb1719af041"
+    },
+    {
+     "path": "assets/images/avatars/evolution/forest_guardian_kaia_e4.webp",
+     "remote": "assets__images__avatars__evolution__forest_guardian_kaia_e4.webp.b64",
+     "bytes": 139722,
+     "sha256": "f5f578e79ca7b6066f9f8aad208440436a05e5bfd6006ea7af6e3c6664a0f9d0"
+    },
+    {
+     "path": "assets/images/avatars/age/forest_guardian_kaia_teen.webp",
+     "remote": "assets__images__avatars__age__forest_guardian_kaia_teen.webp.b64",
+     "bytes": 102200,
+     "sha256": "de1f07eb5e28a48fc3cd28fe303af872885a803589d326b9aa528b88e5e775e0"
+    },
+    {
+     "path": "assets/images/avatars/age/forest_guardian_kaia_young.webp",
+     "remote": "assets__images__avatars__age__forest_guardian_kaia_young.webp.b64",
+     "bytes": 87824,
+     "sha256": "f8c9c089a1ca87777de2d466530230edfcfd7d5153fe7baec975198630a2251c"
+    },
+    {
+     "path": "assets/images/avatars/age/forest_guardian_kaia_adult.webp",
+     "remote": "assets__images__avatars__age__forest_guardian_kaia_adult.webp.b64",
+     "bytes": 111940,
+     "sha256": "8850a1e6fb1f3ef1f94c336ee26ee82bcc68abb170def2843fed559ed8e2af50"
+    }
+   ]
+  },
+  {
+   "id": "avatar_inventor_elder_otto_pack",
+   "namePt": "Pupilo Inventor",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__inventor_elder_otto.webp.b64",
+     "bytes": 27870,
+     "sha256": "111de543d3ba1cbbe192b64a4ec3743a49ec6997543a866b395d8b4b84a81bf0"
+    },
+    {
+     "path": "assets/images/avatars/full/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__full__inventor_elder_otto.webp.b64",
+     "bytes": 89594,
+     "sha256": "2406c16cde1119733f91c0dcd7fbf5a708aee615603b2a7f846882ec7dd3323d"
+    },
+    {
+     "path": "assets/images/avatars/wave/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__wave__inventor_elder_otto.webp.b64",
+     "bytes": 93216,
+     "sha256": "0acb715c3f86a1f8b11903afb633a123d9fc4a3b5cd53ef14bf69f1e017e8518"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__celebrate__inventor_elder_otto.webp.b64",
+     "bytes": 94926,
+     "sha256": "fea909a4d043eaaba35e258c75fe7f4d483a2b68d8ffc0843e9f6f8422fa86ef"
+    },
+    {
+     "path": "assets/images/avatars/evolution/inventor_elder_otto_e2.webp",
+     "remote": "assets__images__avatars__evolution__inventor_elder_otto_e2.webp.b64",
+     "bytes": 79716,
+     "sha256": "c7b102f572dc05f6c11d731b94f27de9c067a560adaf06e2f32ef8e0d85542f1"
+    },
+    {
+     "path": "assets/images/avatars/evolution/inventor_elder_otto_e3.webp",
+     "remote": "assets__images__avatars__evolution__inventor_elder_otto_e3.webp.b64",
+     "bytes": 107774,
+     "sha256": "7fd0879b0cfa3dc1a13e555c0523ac762ac47c3511c0621b1d3319e7ae767eec"
+    },
+    {
+     "path": "assets/images/avatars/evolution/inventor_elder_otto_e4.webp",
+     "remote": "assets__images__avatars__evolution__inventor_elder_otto_e4.webp.b64",
+     "bytes": 143522,
+     "sha256": "811cd996d03c1882e0298cb259577a84e2bec424740a5e8b7eba3028f46c34a8"
+    },
+    {
+     "path": "assets/images/avatars/age/inventor_elder_otto_teen.webp",
+     "remote": "assets__images__avatars__age__inventor_elder_otto_teen.webp.b64",
+     "bytes": 73038,
+     "sha256": "1d33d9d531e207a385b709cc1395e58f76c372e7b6e8b92ddf9bf3efe4b883ea"
+    },
+    {
+     "path": "assets/images/avatars/age/inventor_elder_otto_young.webp",
+     "remote": "assets__images__avatars__age__inventor_elder_otto_young.webp.b64",
+     "bytes": 74372,
+     "sha256": "8c28f7adcac1c661e4286c8c2c8e42a71fd5a765826276d8bc81953e0386e155"
+    },
+    {
+     "path": "assets/images/avatars/age/inventor_elder_otto_adult.webp",
+     "remote": "assets__images__avatars__age__inventor_elder_otto_adult.webp.b64",
+     "bytes": 81466,
+     "sha256": "106f2aa9eafc0b9a183331767b4e818753976f0fe9dc48606d0c32876957c080"
+    }
+   ]
+  },
+  {
+   "id": "avatar_astronomer_zara_pack",
+   "namePt": "Pupila Astrônoma",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/avatars/astronomer_zara.webp",
+     "remote": "assets__images__avatars__astronomer_zara.webp.b64",
+     "bytes": 25272,
+     "sha256": "d3f7a0af05698c0b62dc080f447f7e42453441361050159974d64b456e5035c3"
+    },
+    {
+     "path": "assets/images/avatars/full/astronomer_zara.webp",
+     "remote": "assets__images__avatars__full__astronomer_zara.webp.b64",
+     "bytes": 74992,
+     "sha256": "105a8671a71d547740800f56c506766abc8ff33e558565c3dde302c284a6de39"
+    },
+    {
+     "path": "assets/images/avatars/wave/astronomer_zara.webp",
+     "remote": "assets__images__avatars__wave__astronomer_zara.webp.b64",
+     "bytes": 76252,
+     "sha256": "0d5dcd94dc6b4e7389b08f86e89348a6e33c9f32f033a4a02996860747ddbfd7"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/astronomer_zara.webp",
+     "remote": "assets__images__avatars__celebrate__astronomer_zara.webp.b64",
+     "bytes": 72698,
+     "sha256": "f1caeecd095713e3fce89fbbdc1f124764364dbb2cd8171c140fc71a1360bcc0"
+    },
+    {
+     "path": "assets/images/avatars/evolution/astronomer_zara_e2.webp",
+     "remote": "assets__images__avatars__evolution__astronomer_zara_e2.webp.b64",
+     "bytes": 74526,
+     "sha256": "cc39ad8fe763faa9f3290d17143d5eddce154e659112e32dc8db42b1bf608de4"
+    },
+    {
+     "path": "assets/images/avatars/evolution/astronomer_zara_e3.webp",
+     "remote": "assets__images__avatars__evolution__astronomer_zara_e3.webp.b64",
+     "bytes": 74732,
+     "sha256": "3aba80e1c3d7fc932c83cffc61bb001ba1a7a54366aa7c1845c7e6836bd58d81"
+    },
+    {
+     "path": "assets/images/avatars/evolution/astronomer_zara_e4.webp",
+     "remote": "assets__images__avatars__evolution__astronomer_zara_e4.webp.b64",
+     "bytes": 119496,
+     "sha256": "ad6002eeaaa1ec392db97cc6a38a02335cc70cae6f7ddb77f13dc47fde3e9434"
+    },
+    {
+     "path": "assets/images/avatars/age/astronomer_zara_teen.webp",
+     "remote": "assets__images__avatars__age__astronomer_zara_teen.webp.b64",
+     "bytes": 60716,
+     "sha256": "af67d0f952d9a662cb4d1136a585b182984fe393b23d4217213c60a283cdfbbe"
+    },
+    {
+     "path": "assets/images/avatars/age/astronomer_zara_young.webp",
+     "remote": "assets__images__avatars__age__astronomer_zara_young.webp.b64",
+     "bytes": 59970,
+     "sha256": "0e8ce8152b3c4a17dfff544930e8099c48a56fb6cdbedc3524f13130ecf507d4"
+    },
+    {
+     "path": "assets/images/avatars/age/astronomer_zara_adult.webp",
+     "remote": "assets__images__avatars__age__astronomer_zara_adult.webp.b64",
+     "bytes": 54810,
+     "sha256": "6b66abc1cfcd9eff58170368f743b9340cf73ac5042a077cdb82da968420f94f"
+    }
+   ]
+  },
+  {
    "id": "city_pack",
    "namePt": "Cidade Prisma (cenas e moradores)",
    "embedded": false,
