@@ -1998,6 +1998,12 @@
      "sha256": "8daff98cc9c1694bc36d31ad9fd82649e02ebeaadf6cf3a2eb5962bd6d5b55ae"
     },
     {
+     "path": "assets/images/story/mapa_cidade_gigante_v231.jpg",
+     "remote": "assets__images__story__mapa_cidade_gigante_v231.jpg.b64",
+     "bytes": 2570956,
+     "sha256": "12df594d4f3e863c0a61d042351c8d7299ff664dd31bc91d87de07c310cb7df9"
+    },
+    {
      "path": "assets/images/story/mapa_pais.jpg",
      "remote": "assets__images__story__mapa_pais.jpg.b64",
      "bytes": 1708708,
