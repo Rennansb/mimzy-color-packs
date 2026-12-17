@@ -2797,6 +2797,151 @@
    ]
   },
   {
+   "id": "story_pack",
+   "namePt": "História Prisma (capítulos e celebrações)",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/story/chapter_1.jpg",
+     "remote": "assets__images__story__chapter_1.jpg.b64",
+     "bytes": 259901,
+     "sha256": "bc6aab0811dd865856057ef2d20a9445df997bd55118c4d8196761252a94f159"
+    },
+    {
+     "path": "assets/images/story/chapter_2.jpg",
+     "remote": "assets__images__story__chapter_2.jpg.b64",
+     "bytes": 311600,
+     "sha256": "48b7461be11bd0d7e5ffe641a09156d11ac459b72fb0880db62ef10db045c3ae"
+    },
+    {
+     "path": "assets/images/story/chapter_3.jpg",
+     "remote": "assets__images__story__chapter_3.jpg.b64",
+     "bytes": 342668,
+     "sha256": "6645e09aa711f541b96c1123323825b8d9c47a4186d2c08cc43d049e0938d116"
+    },
+    {
+     "path": "assets/images/story/chapter_4.jpg",
+     "remote": "assets__images__story__chapter_4.jpg.b64",
+     "bytes": 250957,
+     "sha256": "9ac07938c53fc6a645248d157fa39ceca4251baf8c20d0923e44966dd346ffac"
+    },
+    {
+     "path": "assets/images/story/cidade_contraste.jpg",
+     "remote": "assets__images__story__cidade_contraste.jpg.b64",
+     "bytes": 320350,
+     "sha256": "0a5a823b09aebb07a0965b4bc44c5756074c5fe777772db021b20116e49e6fe6"
+    },
+    {
+     "path": "assets/images/story/intro2_explosao.jpg",
+     "remote": "assets__images__story__intro2_explosao.jpg.b64",
+     "bytes": 222786,
+     "sha256": "c352a10d97fe7b67aa97e818b2755a73d464688536f7094b739ba5517bd061e8"
+    },
+    {
+     "path": "assets/images/story/intro2_lab_misturado.jpg",
+     "remote": "assets__images__story__intro2_lab_misturado.jpg.b64",
+     "bytes": 370171,
+     "sha256": "1a1e6323013ced9550b8f6f245e8ac4e03978e41864dbe11bb12b25a70b2a7bf"
+    },
+    {
+     "path": "assets/images/story/intro2_lugares_cinza.jpg",
+     "remote": "assets__images__story__intro2_lugares_cinza.jpg.b64",
+     "bytes": 348772,
+     "sha256": "a9b35b23ceee0ba06e1f62ff70e59b6d506c9a47cf1b3bd1e17463307d02d51c"
+    },
+    {
+     "path": "assets/images/story/intro2_orion_chama.jpg",
+     "remote": "assets__images__story__intro2_orion_chama.jpg.b64",
+     "bytes": 253988,
+     "sha256": "38e00868c96366f2535a1d3e6ceb47bc5f95cdb3a9e21a9f353758bbdae79ab1"
+    },
+    {
+     "path": "assets/images/story/intro2_orion_formula.jpg",
+     "remote": "assets__images__story__intro2_orion_formula.jpg.b64",
+     "bytes": 320265,
+     "sha256": "c28d477434eca503a0d533cfe81b1aae0f086f689f43e49d8f051ad9c407e30a"
+    },
+    {
+     "path": "assets/images/story/intro2_primeira_cura.jpg",
+     "remote": "assets__images__story__intro2_primeira_cura.jpg.b64",
+     "bytes": 302679,
+     "sha256": "35f53168cbdf561339d30bc97bc27469f4e4c827f1f61e818b6572d21dfe727a"
+    },
+    {
+     "path": "assets/images/story/intro2_terra_colorida.jpg",
+     "remote": "assets__images__story__intro2_terra_colorida.jpg.b64",
+     "bytes": 269965,
+     "sha256": "59373c1b49d2ac3420a775dd2cb0b318d66fbf465bf2ac77a5094210c71e5a45"
+    },
+    {
+     "path": "assets/images/story/intro_cidade_panico.jpg",
+     "remote": "assets__images__story__intro_cidade_panico.jpg.b64",
+     "bytes": 292173,
+     "sha256": "fd1c0c0bf6fb8f6ccdf89606150901d4f30a1266befac65c5665926b81fe698b"
+    },
+    {
+     "path": "assets/images/story/intro_lab_colorido.jpg",
+     "remote": "assets__images__story__intro_lab_colorido.jpg.b64",
+     "bytes": 276094,
+     "sha256": "ad44297154cd3de737d015024b8322fcd197b62c97b90e339a697a23ff591f94"
+    },
+    {
+     "path": "assets/images/story/intro_lab_cristal.jpg",
+     "remote": "assets__images__story__intro_lab_cristal.jpg.b64",
+     "bytes": 454676,
+     "sha256": "754857bdc9d8f14a8260950ad07c87b3bbd746ab7070de33c5e71a3a597b8722"
+    },
+    {
+     "path": "assets/images/story/intro_orion_cura.jpg",
+     "remote": "assets__images__story__intro_orion_cura.jpg.b64",
+     "bytes": 244804,
+     "sha256": "90150018b60a126110870291a15bfe5084fbe09642a4425d728dbb034e41af6e"
+    },
+    {
+     "path": "assets/images/story/lab_hub.jpg",
+     "remote": "assets__images__story__lab_hub.jpg.b64",
+     "bytes": 267303,
+     "sha256": "63c80378ae8a46dd4878a4aea7aaf02e82d4a3f2e7ed758999847d4dbd654cce"
+    },
+    {
+     "path": "assets/images/story/luma_telejornal.jpg",
+     "remote": "assets__images__story__luma_telejornal.jpg.b64",
+     "bytes": 246592,
+     "sha256": "5230f86c95653a74db96d5cd9789976a19c732e194082d925a7d35f51d227225"
+    },
+    {
+     "path": "assets/images/story/luma_testemunha.jpg",
+     "remote": "assets__images__story__luma_testemunha.jpg.b64",
+     "bytes": 290780,
+     "sha256": "b0998535b6f9a2c2db0379f7cd702cf5e955693a01ef3937f627751f754615d4"
+    },
+    {
+     "path": "assets/images/story/prisma_lab_bg.jpg",
+     "remote": "assets__images__story__prisma_lab_bg.jpg.b64",
+     "bytes": 211788,
+     "sha256": "46c6ffc0a684897842c709d6d6b627bf11c91e258e99642bdccd2e13022c4b01"
+    },
+    {
+     "path": "assets/images/city/intro/intro_formula.jpg",
+     "remote": "assets__images__city__intro__intro_formula.jpg.b64",
+     "bytes": 191749,
+     "sha256": "3c612560f751040275d3686c725ad22364c73bf4236691edaee3da68943bd1b4"
+    },
+    {
+     "path": "assets/images/city/intro/intro_mundo_colorido.jpg",
+     "remote": "assets__images__city__intro__intro_mundo_colorido.jpg.b64",
+     "bytes": 335371,
+     "sha256": "86ddd04f04d2db1bd3d98f515d03acff3ce22e1296db8660bf3cf027f0738fd3"
+    },
+    {
+     "path": "assets/images/city/intro/intro_nevoa.jpg",
+     "remote": "assets__images__city__intro__intro_nevoa.jpg.b64",
+     "bytes": 257332,
+     "sha256": "089d5914b739e01fc6dbb90413c85538b6e98f24d34e6748a254081a5fbbddaf"
+    }
+   ]
+  },
+  {
    "id": "city_pack",
    "namePt": "Cidade Prisma (cenas e moradores)",
    "embedded": false,
@@ -3136,6 +3281,12 @@
      "remote": "assets__images__world__animais_rua.jpg.b64",
      "bytes": 307190,
      "sha256": "2d6bf03bf0f03a4de18a41d3c25213859b930440379091b611b280399bb3b163"
+    },
+    {
+     "path": "assets/images/story/mapa_cidade_orion.jpg",
+     "remote": "assets__images__story__mapa_cidade_orion.jpg.b64",
+     "bytes": 2087075,
+     "sha256": "ae1c229413addaa7494aed95e5b733fde3630fb1b852bc5c5b46f777c5693f6c"
     },
     {
      "path": "assets/images/story/mapa_feliz_v232.jpg",
