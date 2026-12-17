@@ -10,62 +10,62 @@
     {
      "path": "assets/images/themes/theme_galaxy.webp",
      "remote": "assets__images__themes__theme_galaxy.webp.b64",
-     "bytes": 30810,
-     "sha256": "ca202a340ae145229a800d8c4b1129044c551faa8d99af3c67608e1d73f76e89"
+     "bytes": 131854,
+     "sha256": "ac31ba49fe4c8376af99852aeb3ced739aed5fd2a7d0049c1a6c153041f4b7ac"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_classic.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_classic.webp.b64",
-     "bytes": 33604,
-     "sha256": "5ad19a24b5dc5261a53d6e597e656a2e1f774d8cc2eb788dccd5387978db808f"
+     "bytes": 110702,
+     "sha256": "d4a4bf10948d4463ffda9495bdf589939c5aed2cd3f3ea12e2a137b0df14444c"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_chromatography.webp.b64",
-     "bytes": 56774,
-     "sha256": "470d526043087d70f9da51fd0ad8dc4c15b4da30dc24df8b76414aa7fe230fd4"
+     "bytes": 317480,
+     "sha256": "b9dea961e3b8ed21e68b14db2f4107bb5d53efb6c918369528e4a93dc470216c"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_microscope.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_microscope.webp.b64",
-     "bytes": 113496,
-     "sha256": "73e94bdef844114c05fdbbaf1677e9aabf70fff289fe0236a42b49e8cf24dea5"
+     "bytes": 266278,
+     "sha256": "ad25e02fd2aa6f542f28bd22d210a04def3d6cd4ffdec0d3408ff5b6a0ea9451"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_conveyor.webp.b64",
-     "bytes": 79360,
-     "sha256": "f9e61944422ed65a09ce02e8d6f884bf4673fd79c0664dfd0a831cc241016e75"
+     "bytes": 112552,
+     "sha256": "03bc4b225c4a6b4b6171a360cbe0c2fcabea65a78e6558be44249420449ec298"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_filters.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_filters.webp.b64",
-     "bytes": 45608,
-     "sha256": "520ec5bc79e7796117703d7046322025475849c2dddb9090e963d5b1b610efb9"
+     "bytes": 79822,
+     "sha256": "d78f41ce24c7aae06f096948121f18c0cf4354a5863704bdf3525a4bb5b25d67"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_formula.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_formula.webp.b64",
-     "bytes": 75632,
-     "sha256": "6a66f24a524d8691312f993918a17520a2542365d9f2d1abb215b4e4f4daee87"
+     "bytes": 289254,
+     "sha256": "273d8cea583ba934a24549c902077da2b28ae9854008eef25b08bde70082d8a5"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_prism.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_prism.webp.b64",
-     "bytes": 56146,
-     "sha256": "e68b157e5b854871af64b36e565f0d0b166f6ef552c520627c0148996adc5796"
+     "bytes": 88692,
+     "sha256": "36a9c1672c450dbad20a53bde63446bd3c3ae5532f5d2efcc15bcd8ed60fe106"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_colorimeter.webp.b64",
-     "bytes": 82342,
-     "sha256": "d608278fd7c35dbe3205c387c60c0fdf0517c268f05544616baf91113c379fdc"
+     "bytes": 254834,
+     "sha256": "57d53ec98c8fb0b118e92ab0b48690e17a7f3ab9c5954656b4e7fa4ae15e85e0"
     },
     {
      "path": "assets/images/themes/pack/theme_galaxy_memory.webp",
      "remote": "assets__images__themes__pack__theme_galaxy_memory.webp.b64",
-     "bytes": 36536,
-     "sha256": "9f03b56621c122b0c2be701347b68c0ff241929a3d093e923b309fe53cd38e4a"
+     "bytes": 61200,
+     "sha256": "052403119efc950b2992a5433f531b1206afe0ca5796695e70d18e729de604e9"
     },
     {
      "path": "assets/music/packs/shared/ambient_espacial_floating_cities.ogg",
@@ -113,62 +113,62 @@
     {
      "path": "assets/images/themes/theme_ocean.webp",
      "remote": "assets__images__themes__theme_ocean.webp.b64",
-     "bytes": 54376,
-     "sha256": "e4ef28a4a36a3938962511a65eef4eee57279635247e4a11f61a87106cee1e05"
+     "bytes": 185076,
+     "sha256": "ca2b187652e9f67c4e997fafa865e1cee20a604a2130349b52b53c4626166dec"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_classic.webp",
      "remote": "assets__images__themes__pack__theme_ocean_classic.webp.b64",
-     "bytes": 55274,
-     "sha256": "0d85875a3e98b6c6d63412f64d423601751b52f36c5999be38005875fc63c95a"
+     "bytes": 157812,
+     "sha256": "598c9c1213eda7025f7783e56796589300be9053e50740622249917d4b25f0a8"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_ocean_chromatography.webp.b64",
-     "bytes": 79976,
-     "sha256": "1fd4206691028c1e202bb7558976765f4a3f3cbefbe5bd71d1a91440a1c25859"
+     "bytes": 200490,
+     "sha256": "ec7132635ea0cfcc4c555c5168cd7a9316c622e003f5a01b4de2f33f7ad4405f"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_microscope.webp",
      "remote": "assets__images__themes__pack__theme_ocean_microscope.webp.b64",
-     "bytes": 132652,
-     "sha256": "ad347a37379f2f6d99c3705931ee7ec0c3d387968e1206da96e424724ddf039b"
+     "bytes": 150638,
+     "sha256": "4076b2c4ad05d34b4fdc4c72d32e6050fcd57e69c9497b6fd15dd2ad48e48552"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_ocean_conveyor.webp.b64",
-     "bytes": 84876,
-     "sha256": "f473146da5657c27a6eded522bd04491465ac868b28ab36d3452273267f3facd"
+     "bytes": 143746,
+     "sha256": "a21d38f6088681b91eec82d9f90ec7b4c24e4457d5b027394eba90751d03263a"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_filters.webp",
      "remote": "assets__images__themes__pack__theme_ocean_filters.webp.b64",
-     "bytes": 65484,
-     "sha256": "16a2385945320ed516d16535b5c1f65e33ee07f903b2516c57ecb1473e79c8df"
+     "bytes": 114544,
+     "sha256": "cc57e76bd8ab113678d74022807fc6ec2c235b8fa4593fb96814733697a3c642"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_formula.webp",
      "remote": "assets__images__themes__pack__theme_ocean_formula.webp.b64",
-     "bytes": 87954,
-     "sha256": "d2af29105ac49ddff46d7b873a4601ed162baaa40d1a446856b0993555f5615f"
+     "bytes": 152402,
+     "sha256": "9507f544d8774098849e6df69c332e7e942f51e79bb44009235fdf6b120f8778"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_prism.webp",
      "remote": "assets__images__themes__pack__theme_ocean_prism.webp.b64",
-     "bytes": 102802,
-     "sha256": "385145fa70e5980345c77e44b7909dc6d7c50b7dd3abda21420c4103bed8425b"
+     "bytes": 99958,
+     "sha256": "f81e5607f1c2bf738bc41cd96ed7c380a2ecba07abf0094dae37b99db6c031dd"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_ocean_colorimeter.webp.b64",
-     "bytes": 82376,
-     "sha256": "f8082105cdaf4e9b4d6edd9e31fbb874722fc763ba63fa3077670677ffe87f7c"
+     "bytes": 179542,
+     "sha256": "b0e0b49f5a6eaf6f4686aa11d662f7fa6370381d2689fb76346cc2e0c8781d51"
     },
     {
      "path": "assets/images/themes/pack/theme_ocean_memory.webp",
      "remote": "assets__images__themes__pack__theme_ocean_memory.webp.b64",
-     "bytes": 54938,
-     "sha256": "9b165d841161f3d600903fa10b00be8e69284942ded511288905f7116dcf6cb3"
+     "bytes": 90266,
+     "sha256": "12bb047285f24d3ddc6d8f23206642a83d9f92f4bd736d14bed1a97b72f3fbce"
     },
     {
      "path": "assets/music/packs/shared/cordas_oceanicas_string_impromptu_number_1.ogg",
@@ -216,62 +216,62 @@
     {
      "path": "assets/images/themes/theme_neon.webp",
      "remote": "assets__images__themes__theme_neon.webp.b64",
-     "bytes": 103316,
-     "sha256": "12cc2065f8e4c589f76740a10ee419903ca9765231ecb42f35f202460813c74d"
+     "bytes": 221294,
+     "sha256": "8e560a63878aa89b73613e8f3f0fac8f90550c4f4dbfc37c798102a3e7fb8e45"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_classic.webp",
      "remote": "assets__images__themes__pack__theme_neon_classic.webp.b64",
-     "bytes": 95640,
-     "sha256": "0acd518a159a45eaa0c17543daa191121325b6d6f93cfbf073b74fd9c81dcc3a"
+     "bytes": 197452,
+     "sha256": "1996932feeeb1809bb4db88789ad56f894f8d52ac5151f9e242932c47483e7cc"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_neon_chromatography.webp.b64",
-     "bytes": 92376,
-     "sha256": "ea2bf4da86174f1299095287a8290f8a99baeb6ee0afc8bdde78125bbb24bb08"
+     "bytes": 388732,
+     "sha256": "7b34036b59972e8a8f98205f90aa2656b7edce3777ac949ee77f66017025a61c"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_microscope.webp",
      "remote": "assets__images__themes__pack__theme_neon_microscope.webp.b64",
-     "bytes": 113758,
-     "sha256": "11a01330fced235134e35f898c7d88bb1650562b7684249a4906cb76a4cdc830"
+     "bytes": 362996,
+     "sha256": "084760a92fc1f29bdbddd4774a00de031baf12b2e4a139f5e32aa0828b15a84c"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_neon_conveyor.webp.b64",
-     "bytes": 68944,
-     "sha256": "039187350dd3a5fb74e377156d829b771e65c6b1ef65e52ec2ebd2b4e5e0ccb3"
+     "bytes": 213248,
+     "sha256": "8b7ca060dc9cf9de0751326e8e3121eaacd5e5fa10b993943545263841907da1"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_filters.webp",
      "remote": "assets__images__themes__pack__theme_neon_filters.webp.b64",
-     "bytes": 79426,
-     "sha256": "3400101d65680eafb6392d987d68364ee0de90c8979c60f1f80c15f711ed2f97"
+     "bytes": 186944,
+     "sha256": "52ff82643a529888c290dfb8986a30be96e5da0d58e8bbfe181c1c18e7de9e97"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_formula.webp",
      "remote": "assets__images__themes__pack__theme_neon_formula.webp.b64",
-     "bytes": 110894,
-     "sha256": "a484a3543857db0a4915dd4646c1d2ab52440424882d66e4aa25899745d91532"
+     "bytes": 392870,
+     "sha256": "ae5e55645577e97e6a21135ead5f520b3c03c29b3fac8e522c18e5c42246090b"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_prism.webp",
      "remote": "assets__images__themes__pack__theme_neon_prism.webp.b64",
-     "bytes": 100828,
-     "sha256": "63afacda9a612c24abe413884542d1ce3ea63e78f96893a8ab02d3042b807b5d"
+     "bytes": 217198,
+     "sha256": "d3b577fd74722ded29d31a99092c6fbb7dcf9cd68fe9440e9aa1e45e42f85732"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_neon_colorimeter.webp.b64",
-     "bytes": 111506,
-     "sha256": "fa721132240d8e6db8f680f1058a0a957469de58fdf6a23446297304bd39e8bc"
+     "bytes": 274606,
+     "sha256": "6dde85a69c9fdeae054d02a8c430a10037c88f7841adcc1fabfee350f1e941cd"
     },
     {
      "path": "assets/images/themes/pack/theme_neon_memory.webp",
      "remote": "assets__images__themes__pack__theme_neon_memory.webp.b64",
-     "bytes": 58180,
-     "sha256": "5ae65573bab9b482dd705f96af98e3b026d1b79dcc8abb3a912c1449432ec2a7"
+     "bytes": 178504,
+     "sha256": "20bfe86347d5befd5a32a1dd4aa74a27ee09f28753bb2e62a86004a10b22a3a0"
     },
     {
      "path": "assets/music/packs/shared/piano_cristal_winter_chimes.ogg",
@@ -319,62 +319,62 @@
     {
      "path": "assets/images/themes/theme_candy.webp",
      "remote": "assets__images__themes__theme_candy.webp.b64",
-     "bytes": 52272,
-     "sha256": "2f116278fbdbe48eab6325904874e8d2e9d4716f6c6ed59a73d2ef3e48599999"
+     "bytes": 141310,
+     "sha256": "a9358c3ef396bf40ddce11209b94775d05f31f8ab4ecaeeca227cd67aa42cfc0"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_classic.webp",
      "remote": "assets__images__themes__pack__theme_candy_classic.webp.b64",
-     "bytes": 55224,
-     "sha256": "63eb69d8510a3edd94af5c6822b1f1ab20be5e7f64773bfb5ab17ddee76e5477"
+     "bytes": 91300,
+     "sha256": "451bef1c891168617d518ea4036e5e3c923c5f6a1409866d1a521ecca4932090"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_candy_chromatography.webp.b64",
-     "bytes": 66102,
-     "sha256": "66bb2d8a1605c76991bbce83ffb9b0305e1ca1f2d29a20181283028869d3be7f"
+     "bytes": 211194,
+     "sha256": "3f9357606c427df25c5fca74bda6d8564343d831c71f6d4646949695c09e7590"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_microscope.webp",
      "remote": "assets__images__themes__pack__theme_candy_microscope.webp.b64",
-     "bytes": 90760,
-     "sha256": "b34c566c1e5bc2768af4089bd07405764eaf92744b60573d8623bc028dad7731"
+     "bytes": 215046,
+     "sha256": "b2e74ff8a0ddac5f15455ff2b503bf91b7f550e16520e6960660f7fabd32a0cd"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_candy_conveyor.webp.b64",
-     "bytes": 86428,
-     "sha256": "a410e996e1f8059988cdec3bf573592a0479aadc627a486da4e7c7af0e8d1fa0"
+     "bytes": 90276,
+     "sha256": "81cf2b6a7b78fba07be75ed690909906f0c772add8c87ed56680956c92b6643c"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_filters.webp",
      "remote": "assets__images__themes__pack__theme_candy_filters.webp.b64",
-     "bytes": 64806,
-     "sha256": "1373961551d945137afb0d5eae5e0bd613f2a074cb1e1d97d2ea7a09981bcc8e"
+     "bytes": 117890,
+     "sha256": "37227ac6a6337fbc243e434e951dfe69b73c60f71a2fde96953dad848c8c5fca"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_formula.webp",
      "remote": "assets__images__themes__pack__theme_candy_formula.webp.b64",
-     "bytes": 105352,
-     "sha256": "e65aa795b8da3f760a3114bcd5187c3ce33ebcebb72a2521463baeeff42ee314"
+     "bytes": 231838,
+     "sha256": "f94fb05ebd58e649aab543ee7067f737eba3c3c998ca4881ea427e261d7514aa"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_prism.webp",
      "remote": "assets__images__themes__pack__theme_candy_prism.webp.b64",
-     "bytes": 100622,
-     "sha256": "5d4fed01163b544af0d796ac17ca4ada6dc01e215cb264ee0ce09a82bb8140f0"
+     "bytes": 93914,
+     "sha256": "74ba0367659e330e4b162dae6131b83e0ef21bb25e19a2ec28160e04b768701a"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_candy_colorimeter.webp.b64",
-     "bytes": 97354,
-     "sha256": "90163b015c8bbe694d2de874f2f42f5a7e625f4803a8987bcbb2ac212543ec21"
+     "bytes": 200530,
+     "sha256": "36d590ace57646ae0dcdd536e4db825d658a40adb350272fd8c7da56d9b4a288"
     },
     {
      "path": "assets/images/themes/pack/theme_candy_memory.webp",
      "remote": "assets__images__themes__pack__theme_candy_memory.webp.b64",
-     "bytes": 82406,
-     "sha256": "03a72fb8322aa5e60393b9845164205a8a35f7f238f18f0ecdd7750561f84fe3"
+     "bytes": 116248,
+     "sha256": "cbda64f745e7a21e6a41537cbc4811a181ee81841776d8b0a0a8d3eb099dafd8"
     },
     {
      "path": "assets/music/packs/shared/caixinha_musica_melodie_victoria.ogg",
@@ -422,62 +422,62 @@
     {
      "path": "assets/images/themes/theme_sunset.webp",
      "remote": "assets__images__themes__theme_sunset.webp.b64",
-     "bytes": 113672,
-     "sha256": "ddad84e308514feed2d8a4e5950d678435ce988c80be2265e50bb5c35e6080c3"
+     "bytes": 370166,
+     "sha256": "62fab672fe648f041c45669197aeed4e0409386f11a2e0fabfab3f0f35a9f31b"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_classic.webp",
      "remote": "assets__images__themes__pack__theme_sunset_classic.webp.b64",
-     "bytes": 107888,
-     "sha256": "5360cd002a7cc91849305643a8d678915684ce3a474f0be485e03680f5204778"
+     "bytes": 319626,
+     "sha256": "36dda9fba94a272585069fc19cd6077c3d44466ca552f6adf3451223f16b5dec"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_sunset_chromatography.webp.b64",
-     "bytes": 91316,
-     "sha256": "6f4110096721851ce85ed091d1c48c88ccf5ccc8fb4175acca882ec0c0210e19"
+     "bytes": 358626,
+     "sha256": "41bc2739bca62ede68b0f663192173aefc422dca66cac2dff4572f140dbbd378"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_microscope.webp",
      "remote": "assets__images__themes__pack__theme_sunset_microscope.webp.b64",
-     "bytes": 101960,
-     "sha256": "a17ab4a541d3e52c2f977e567b225588f0ea13e0dad8d24815e4d41e24e85ed3"
+     "bytes": 317188,
+     "sha256": "84820a93989c0d05652edaf1c82f34a26a6d39fe68eecad343008d10a1a9a4e8"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_sunset_conveyor.webp.b64",
-     "bytes": 147638,
-     "sha256": "8fc0358c515ed60efbb60f36aeffb267189e4ad4df335db8163f43e353c2c28b"
+     "bytes": 317428,
+     "sha256": "c58674625e02ee829c2500fcfe45ef340b73b1ff5b026edc6669674fa0e0721e"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_filters.webp",
      "remote": "assets__images__themes__pack__theme_sunset_filters.webp.b64",
-     "bytes": 72336,
-     "sha256": "1288200a39192156f847f4dbff23a4e822c36a009c280fb025c911150a41ecf6"
+     "bytes": 273270,
+     "sha256": "65245768926deeca43e97e305d2f72b5053fdc15bed817b5d4a2f8e73eb679d2"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_formula.webp",
      "remote": "assets__images__themes__pack__theme_sunset_formula.webp.b64",
-     "bytes": 128392,
-     "sha256": "d148ae165ce365436d2b4cb98baace2c106ee6d8ad299104f1d6de8208db5b29"
+     "bytes": 322238,
+     "sha256": "092afec17473381a373bbf55e5d15edfa74671ef9ca7d67d0208c99db2501ad3"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_prism.webp",
      "remote": "assets__images__themes__pack__theme_sunset_prism.webp.b64",
-     "bytes": 143666,
-     "sha256": "f57f047ec3287c7987dd43b58236641db2ae1f603a6896b6f8a7d52984c8eff3"
+     "bytes": 294754,
+     "sha256": "403ef297c9d1295d9bc00e0faa81a31a6022db12586e28d3207908ca0f5931ba"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_sunset_colorimeter.webp.b64",
-     "bytes": 110122,
-     "sha256": "03acc6052d5021f0fff8853ce4e7753b2cb96e915d4c65b32a121ef348f7708d"
+     "bytes": 297578,
+     "sha256": "73e0637ef148167ca5f70c02353ddcf576e09dbb19ad12b46fc3cf562e180b54"
     },
     {
      "path": "assets/images/themes/pack/theme_sunset_memory.webp",
      "remote": "assets__images__themes__pack__theme_sunset_memory.webp.b64",
-     "bytes": 94246,
-     "sha256": "6daf72bd7f25f517376158437f601be21ea8bfc9b1f60834ca10f6f92d567baa"
+     "bytes": 253446,
+     "sha256": "4b95b63a07c411ef44e19ca0b03c2052954348812f040ace73366749c2474682"
     },
     {
      "path": "assets/music/packs/shared/folk_calmo_evening.ogg",
@@ -525,62 +525,62 @@
     {
      "path": "assets/images/themes/theme_nature.webp",
      "remote": "assets__images__themes__theme_nature.webp.b64",
-     "bytes": 144026,
-     "sha256": "3421f052cf23813e157a0980e74c84e771e2b4246989b45def2464db97ed5f3c"
+     "bytes": 375668,
+     "sha256": "4ed4c1fdc0102ae950221cddb9b2fe32545f24cc5d25fdfb558334e56af9f02f"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_classic.webp",
      "remote": "assets__images__themes__pack__theme_nature_classic.webp.b64",
-     "bytes": 153086,
-     "sha256": "6dd73b75b897c9c0b2ee1624a28a26940bf12d2c1d088a6fa6420b3d8dadf476"
+     "bytes": 294164,
+     "sha256": "1383320353de52d329aa2e7f548f4ca09f1783be41edc3b08970673f2c022b2c"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_nature_chromatography.webp.b64",
-     "bytes": 106526,
-     "sha256": "486dabb8e684b47f6ed5dc285d531fc2753d17123d8621ca3d94634c01075034"
+     "bytes": 359892,
+     "sha256": "69b53e5f4ad3bcb4964d6b09219bf3ba97cc8cb69417691d4c437b056780e855"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_microscope.webp",
      "remote": "assets__images__themes__pack__theme_nature_microscope.webp.b64",
-     "bytes": 109994,
-     "sha256": "165bfed9602009003c151b2c354d5d501081246fce5b0b986843650884dfc153"
+     "bytes": 369280,
+     "sha256": "306c09938331ca613dea8542aa0dc0728896fdeec2c9a69c0fb062cc87524bfc"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_nature_conveyor.webp.b64",
-     "bytes": 140700,
-     "sha256": "8ad03f678173e8477a15a3abaf92df8dbb14aceb3426f37c1c97f3eef9fbceca"
+     "bytes": 287080,
+     "sha256": "3970b7f4c59935139d21ce7ff5054fcf766095b659bfedf5b06140093ba2a3e1"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_filters.webp",
      "remote": "assets__images__themes__pack__theme_nature_filters.webp.b64",
-     "bytes": 106318,
-     "sha256": "7d95c6bf00edbd6d5e90fb234e2aef8326ed3a6dba8901f8b10270920d2db083"
+     "bytes": 303164,
+     "sha256": "b216165610212c4fe99e8bffc4517e5831c9a1b3e1024de229fbf90cd6035e1d"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_formula.webp",
      "remote": "assets__images__themes__pack__theme_nature_formula.webp.b64",
-     "bytes": 141530,
-     "sha256": "d75ccff479df47750bfe99c6044e3bf41f79a7e7839a1993e14fd903305d8945"
+     "bytes": 372834,
+     "sha256": "63d5847b95bf491628e6786e7437513e1c3299fdc86e2aa2a6715c2c09d42408"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_prism.webp",
      "remote": "assets__images__themes__pack__theme_nature_prism.webp.b64",
-     "bytes": 140312,
-     "sha256": "90746f5057f6e62c04c2651bd887d0ef8993073832be6beac5252dbd0bef9a82"
+     "bytes": 268526,
+     "sha256": "8ca8db75c7524c29103554d474483ab92359c10274e911c92d9aa18160556d50"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_nature_colorimeter.webp.b64",
-     "bytes": 132082,
-     "sha256": "276e36634a9c460cf028eab95caca607488f400864ab88d2672405d3b09e4507"
+     "bytes": 360048,
+     "sha256": "d582f748f4b052686b2a4f62340ff978d77001503a0cb2f8c06588a7ebb7634d"
     },
     {
      "path": "assets/images/themes/pack/theme_nature_memory.webp",
      "remote": "assets__images__themes__pack__theme_nature_memory.webp.b64",
-     "bytes": 143186,
-     "sha256": "da3bb0a26eee0e78a1e8e8e38cd469a6de281b6b9741e8830c14e2c0916637f9"
+     "bytes": 283370,
+     "sha256": "1ecca1a3843a8e3e3389b0d1c938285ee527c6a4fb991e55423ea5d74700a5e6"
     },
     {
      "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
@@ -628,62 +628,62 @@
     {
      "path": "assets/images/themes/theme_crystal.webp",
      "remote": "assets__images__themes__theme_crystal.webp.b64",
-     "bytes": 65746,
-     "sha256": "74a75c3a3bb3901292bc341baebc80a0d7562c064ddaa98135b506ed64516606"
+     "bytes": 164062,
+     "sha256": "09738a498cdc6f9f7b03ddac428c00e67ccfceabbbb1d30000080fc7221bcd2e"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_classic.webp",
      "remote": "assets__images__themes__pack__theme_crystal_classic.webp.b64",
-     "bytes": 68722,
-     "sha256": "c0e1ce2641e9bb8326c0a6ead04d6ade42880c13621f302c0ea5ba1653a8c386"
+     "bytes": 73352,
+     "sha256": "6a2a8ef77c55a17f439b21f28b318c4e3f3b7fbf64f1f716b82ff76f1bc4b0dc"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_crystal_chromatography.webp.b64",
-     "bytes": 76186,
-     "sha256": "23ddd4736f4851426348d7b83be822bd03f6681c0ede72b6e1fd25f53af04ea6"
+     "bytes": 233802,
+     "sha256": "4fdeb630d9bf4f2daf72e33342979eff1a429ffe904de4da958cd4ce0e133e42"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_microscope.webp",
      "remote": "assets__images__themes__pack__theme_crystal_microscope.webp.b64",
-     "bytes": 118824,
-     "sha256": "5b6efcfa3ecb407ba8957255785e75b9caa5260e1b11302dcc4815742ff33aa5"
+     "bytes": 197952,
+     "sha256": "8cbdc09f2f5ea13610e3dd3b796e7fdcc79a0ec6d5d6e4faaf846782bc2d767e"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_crystal_conveyor.webp.b64",
-     "bytes": 103860,
-     "sha256": "21c87d37390e0696dda19531ec75dc8e43a64a8fb2c15760250686c31621113e"
+     "bytes": 98560,
+     "sha256": "55f87e156c23a3a189325004334530d0317090dab450d413298db94ad4878f35"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_filters.webp",
      "remote": "assets__images__themes__pack__theme_crystal_filters.webp.b64",
-     "bytes": 59926,
-     "sha256": "f40b203be329f365cec92be5918229d8c88cf17cb390b60aaad20246c33d76e8"
+     "bytes": 91818,
+     "sha256": "0d63a671889dd71135ba2a9fe7f663717932c4acd7bb0b344a0453161d9d07a6"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_formula.webp",
      "remote": "assets__images__themes__pack__theme_crystal_formula.webp.b64",
-     "bytes": 102216,
-     "sha256": "aeede85fcbae7f39d55b61fd47f6ae8e87c53d131730525182fc2ff026c32563"
+     "bytes": 133500,
+     "sha256": "80f92f17a5ae7990b1b4113f43590c590bfff37c1f1ce7c854c68b4333af15a6"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_prism.webp",
      "remote": "assets__images__themes__pack__theme_crystal_prism.webp.b64",
-     "bytes": 108380,
-     "sha256": "7604cb59e2960bf4df93738d6b06b740a39b58a4440fe467d2305b4c685959d4"
+     "bytes": 104732,
+     "sha256": "adb39f0cb60ae9fb13b7978e4ed74b81f5d77f8a809ffdd5d1770d6a30d44048"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_crystal_colorimeter.webp.b64",
-     "bytes": 99614,
-     "sha256": "20279ee32a7b326c8b4fb6dd54c58b366bc51eb9f386e3805ec728d910b1328d"
+     "bytes": 177056,
+     "sha256": "b803910a5017f183ca849efd495848c23d05debbf91fdcbb5d8af562bee08bfb"
     },
     {
      "path": "assets/images/themes/pack/theme_crystal_memory.webp",
      "remote": "assets__images__themes__pack__theme_crystal_memory.webp.b64",
-     "bytes": 67974,
-     "sha256": "83b1516a62bfb53d4d31ff90c0b077145843b16286a64d2670e2cedc3b1ea162"
+     "bytes": 89654,
+     "sha256": "73679e541dc1704b73ff98b8bb0e3cefbfb3b0e9b0a67b7d70b2c048c1b4bf84"
     },
     {
      "path": "assets/music/packs/shared/harpa_cristalina_enchanted_journey.ogg",
@@ -731,62 +731,62 @@
     {
      "path": "assets/images/themes/theme_cyber.webp",
      "remote": "assets__images__themes__theme_cyber.webp.b64",
-     "bytes": 55448,
-     "sha256": "f27f21470d9acd13c3160c97e1b74446685830bfd4e5b35152f74cba0422bdc3"
+     "bytes": 129326,
+     "sha256": "b1cb748d3d63ce729ec107ed8dd8eb39f15eb7e6d49a9eeebee1c1ec09942943"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_classic.webp",
      "remote": "assets__images__themes__pack__theme_cyber_classic.webp.b64",
-     "bytes": 60722,
-     "sha256": "ad4f0af8ce459a85fa8c98de39d77ee165a55472da51b9861dc60b1cf6aad758"
+     "bytes": 79418,
+     "sha256": "b1d03723d8b615ed83fd186e9e67b9e92abfe04f58c477e437978c74d4947146"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_cyber_chromatography.webp.b64",
-     "bytes": 94350,
-     "sha256": "4faee9594d8e3dfb1216d7be6ce256cacd461bf5968ae81d485e5f536bd117a2"
+     "bytes": 224802,
+     "sha256": "271882712f6b17fe505ce937b32ba6ac825b6f0aeb27ea5ad021d0c7029ecab2"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_microscope.webp",
      "remote": "assets__images__themes__pack__theme_cyber_microscope.webp.b64",
-     "bytes": 79812,
-     "sha256": "b4a61df274a84abad1d37422d95e608987a29e96bf4ac735134ffe0f4766e23c"
+     "bytes": 216552,
+     "sha256": "2e8e22d197ac82a0c3f6d8bc69eafa23b05aaa1f71bfbc3687aa31ecbf1e66d1"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_cyber_conveyor.webp.b64",
-     "bytes": 59992,
-     "sha256": "8053c7441685935e9570d372446b5eb9bc9a34ae895cc5784b6479398a40b3e4"
+     "bytes": 94474,
+     "sha256": "4ea4db62302cc18ef494461df0e671671840384bb2f32b18b2938f8857531cef"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_filters.webp",
      "remote": "assets__images__themes__pack__theme_cyber_filters.webp.b64",
-     "bytes": 60012,
-     "sha256": "350dda77a010ffe119c14712c8fce7e8f6d840a958d3103fcd213ae739fde0ca"
+     "bytes": 79546,
+     "sha256": "52d21f099fda54f57b37e217b7ee0ebabb0826afab6a795cf48de2a7f29ca56d"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_formula.webp",
      "remote": "assets__images__themes__pack__theme_cyber_formula.webp.b64",
-     "bytes": 91098,
-     "sha256": "0b35abf4735ff43858dd75bc98508f0effff29076ba5b6c7f8f65f1559b80cfa"
+     "bytes": 194194,
+     "sha256": "47fafb9bd9c2b90e9ccbc7db13daeed77883d87e24dc3959b37eecdeef69d534"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_prism.webp",
      "remote": "assets__images__themes__pack__theme_cyber_prism.webp.b64",
-     "bytes": 115390,
-     "sha256": "665680c9d41c9ddcf3e12302f9ac1db199c554d1b7f843b5a8515df3c723c459"
+     "bytes": 98050,
+     "sha256": "57a77d4b4f0335a542961326dc7ba5a02106e9fc717529388f1c890257f16f7d"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_cyber_colorimeter.webp.b64",
-     "bytes": 94382,
-     "sha256": "0459957824cb93630065ba3ff55e8f54181bd772406b72b8f92857c9eb909c66"
+     "bytes": 215890,
+     "sha256": "1b9b9d9bee27dadf94a862f8848ca630ffac365b8597a342f4265dbbb8da69da"
     },
     {
      "path": "assets/images/themes/pack/theme_cyber_memory.webp",
      "remote": "assets__images__themes__pack__theme_cyber_memory.webp.b64",
-     "bytes": 47636,
-     "sha256": "3f59c07104ae3d1a4778107e26dc1fc2ec6f4e2bf7d6c1c5f586d65e2ca39a7b"
+     "bytes": 78324,
+     "sha256": "03e9e7efa88ee6683fbadf916861529406d80d3c1f2f26ceb14820b249c48acb"
     },
     {
      "path": "assets/music/packs/shared/ambient_mistico_virtutes_instrumenti.ogg",
@@ -834,62 +834,62 @@
     {
      "path": "assets/images/themes/theme_aurora.webp",
      "remote": "assets__images__themes__theme_aurora.webp.b64",
-     "bytes": 127526,
-     "sha256": "519e9fed750b4cc7637cc668fe826f10c83661db76ede5df91febf7ce93012d5"
+     "bytes": 282730,
+     "sha256": "f8af78ee5417a2ed575313a7fd1e752f46f7592fac6667a54acaaa061866c8dd"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_classic.webp",
      "remote": "assets__images__themes__pack__theme_aurora_classic.webp.b64",
-     "bytes": 156926,
-     "sha256": "a3ba5578e4347397021fc3f3dc6aecea2cd62ddc1dafd8ec6f8879eb17e23a56"
+     "bytes": 266446,
+     "sha256": "c60b2b160260553297b05d8ca2caa43882b3ee04d3a21c0ea95794a766cb6f18"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_aurora_chromatography.webp.b64",
-     "bytes": 103972,
-     "sha256": "bc38cded5b25be513ceef8060fb9c07b8f89d66134982f25a3133d998d0bf116"
+     "bytes": 295596,
+     "sha256": "8aec3073d239950bb60006720bee171c5f771905d4032339fbf32affc537cc5d"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_microscope.webp",
      "remote": "assets__images__themes__pack__theme_aurora_microscope.webp.b64",
-     "bytes": 178948,
-     "sha256": "83cb9e7677b38a8565d1c9919bab8d4f26a26ee914ab7a9d05a89edc64de3f20"
+     "bytes": 444770,
+     "sha256": "564d299d5eac51dc28a17e09653024655a20a5c64b34639ddf8fc54004a4e25f"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_aurora_conveyor.webp.b64",
-     "bytes": 190488,
-     "sha256": "d065b56ebe5cdcea5906dbcfd7d447fd65b314ac7c7d985c1d362bef907946f6"
+     "bytes": 411860,
+     "sha256": "c9c12a2e2471c25e4a1cb0c4c28caa25b9cb67af7c38dced162c94077f07ec90"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_filters.webp",
      "remote": "assets__images__themes__pack__theme_aurora_filters.webp.b64",
-     "bytes": 167572,
-     "sha256": "258fc1e8aba307ec90a3fe8be09e47fdc295cab5c9f1d0517cf32bb7770d6804"
+     "bytes": 281306,
+     "sha256": "4355036b01b97305c18e688e5d3957094fb1c417ebf737e4e1e311ee7e1dd607"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_formula.webp",
      "remote": "assets__images__themes__pack__theme_aurora_formula.webp.b64",
-     "bytes": 143360,
-     "sha256": "48770dc3533748d0362a404d411abba79ca9a5b971d232dd22ba066b3b1d62fe"
+     "bytes": 298724,
+     "sha256": "d67f420f0d926159c5a5f9e761da2e131a469655209589f4e502bf8acf6ce402"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_prism.webp",
      "remote": "assets__images__themes__pack__theme_aurora_prism.webp.b64",
-     "bytes": 166188,
-     "sha256": "d12a809c47c1830695bb6159600add66ed8a714ba9f12ffe41c73c0b9297d311"
+     "bytes": 303146,
+     "sha256": "02b601176d04d9d07044bf7e9e497a86d285271a79645962182273adc24e3879"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_aurora_colorimeter.webp.b64",
-     "bytes": 175826,
-     "sha256": "cc2740f622b91da851d34ad09e3d3af60c36252b838ef4c34d0758856fc4f1de"
+     "bytes": 455472,
+     "sha256": "2577b1a14945ea465b79a674646f0938e64e139eda85ebe1ee0bd2d86ba68cd1"
     },
     {
      "path": "assets/images/themes/pack/theme_aurora_memory.webp",
      "remote": "assets__images__themes__pack__theme_aurora_memory.webp.b64",
-     "bytes": 136270,
-     "sha256": "a684d7ea00cc61c11f2bc88e2e04594b8a15404e698dceb7ab90299b65a99d54"
+     "bytes": 451396,
+     "sha256": "a9d3368d12ced0875e5aeba873a619d0b00dda39e19358f34d1d72145fd04d25"
     },
     {
      "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_01.ogg",
@@ -937,62 +937,62 @@
     {
      "path": "assets/images/themes/theme_sakura.webp",
      "remote": "assets__images__themes__theme_sakura.webp.b64",
-     "bytes": 182598,
-     "sha256": "ff1dc424883cfe57c993a86d1a5a6121c5deda7a5c0c753700688fd0e72fba01"
+     "bytes": 546598,
+     "sha256": "a60a4b93e790ace3997908cf8b9ca74522306ee1c48c4203caec540d138dda2f"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_classic.webp",
      "remote": "assets__images__themes__pack__theme_sakura_classic.webp.b64",
-     "bytes": 184910,
-     "sha256": "7aa26e017bc3394751edea076df2d843e4703df186e9f151e665e9f4da689eb5"
+     "bytes": 530524,
+     "sha256": "33f02f7e0b961281c96c8be28c0a93d3aeaf5f2e2a8545cc9be8ad8bfaaca151"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_sakura_chromatography.webp.b64",
-     "bytes": 185492,
-     "sha256": "9aef57464dba9202f11202f1f6fda1b26ca6d7aac1afa30d5872b8c90be5e55c"
+     "bytes": 546660,
+     "sha256": "6eb36011a607071e6bc7b8a518bc5c1caa51476c8dd12b7aa00288a5e124ca96"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_microscope.webp",
      "remote": "assets__images__themes__pack__theme_sakura_microscope.webp.b64",
-     "bytes": 77076,
-     "sha256": "3d10c6ca0d26cdf5d777c7310fa5845b1e4b7b45fe57908407e9773999b7fc61"
+     "bytes": 503448,
+     "sha256": "c5ccb7a788365ba7e49e1df3ef4c25c122f96448fcee19d8b2bc3b837559071e"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_sakura_conveyor.webp.b64",
-     "bytes": 222684,
-     "sha256": "f73bb390cb2689ca6662a88b99ad00749b42ece16c20dbe68bff92d2277aad1b"
+     "bytes": 501864,
+     "sha256": "23a150eb9f18deab9aaa598183ba27d4d7617235891e56f438b580aa6884b261"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_filters.webp",
      "remote": "assets__images__themes__pack__theme_sakura_filters.webp.b64",
-     "bytes": 170722,
-     "sha256": "4d208d4e4659e51a211496d089b3bcc8d901b56b0006ced4985654e64c55f9f8"
+     "bytes": 553090,
+     "sha256": "16724a0ce406b9bcad5de173ea61d8f186fe2d7871f1de1e717d7dfa9b92f275"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_formula.webp",
      "remote": "assets__images__themes__pack__theme_sakura_formula.webp.b64",
-     "bytes": 212292,
-     "sha256": "104eb8248da18cb5dd8958c66e2f61918f86804118a5ce47a4cce93391b952c4"
+     "bytes": 508604,
+     "sha256": "fbb9edf3cbbce8cf1c191ac0a699a263a546941b82557ea197844ae8a46c3f66"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_prism.webp",
      "remote": "assets__images__themes__pack__theme_sakura_prism.webp.b64",
-     "bytes": 240566,
-     "sha256": "57f3b024abc2430d1bc7876f3ae5f609b7b2d65ecbe838dd2f254188477b7bf3"
+     "bytes": 534224,
+     "sha256": "846dd4516581ff6b43a896d5f47f2ffc96bb7bea02a6106a831979e45be8a3e3"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_sakura_colorimeter.webp.b64",
-     "bytes": 232578,
-     "sha256": "8c069d6568a67404b8645cb7c5a7206b5e1d3f1b91dffae9f0ba0d46c89059f2"
+     "bytes": 492500,
+     "sha256": "53e50490fa820f79964d81d6e6b08c1dff076eadcf1e6852077cc2364718c581"
     },
     {
      "path": "assets/images/themes/pack/theme_sakura_memory.webp",
      "remote": "assets__images__themes__pack__theme_sakura_memory.webp.b64",
-     "bytes": 212494,
-     "sha256": "d76bbe8e62aca5bd76d4761a8d73c96b4b5ba5eb768dd9712f34bd54af0393e7"
+     "bytes": 517308,
+     "sha256": "6b54cad668c7186841c7c8670ca05fcd82ab3d91387572995335e06ced3f57ca"
     },
     {
      "path": "assets/music/packs/shared/oriental_guzheng_guzheng_city.ogg",
@@ -1040,62 +1040,62 @@
     {
      "path": "assets/images/themes/theme_volcano.webp",
      "remote": "assets__images__themes__theme_volcano.webp.b64",
-     "bytes": 98546,
-     "sha256": "18b4da088505861e5bcebe171c0cca8b062fed290e043902ed852f8e56fdfcd2"
+     "bytes": 331022,
+     "sha256": "fef8f32bf13a96bfb13e34335cd3ef2cf0c396b674bfb673c77b017355133e4a"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_classic.webp",
      "remote": "assets__images__themes__pack__theme_volcano_classic.webp.b64",
-     "bytes": 116602,
-     "sha256": "a5d2a713ca0d5ffe3ef9c08bb5ec7181987f32706c1b01d157d1fcf1c9d13557"
+     "bytes": 256898,
+     "sha256": "c2598acd0eb00c8589339a8e8af4a65ca60eacb25dc2ef371b6a26f5b3f810cc"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_volcano_chromatography.webp.b64",
-     "bytes": 120656,
-     "sha256": "ac94c582006610fae16a88b343c708333f75b879371d4c32e54301424b134c47"
+     "bytes": 260416,
+     "sha256": "4b2c10eb7bbff10428ea532fc3095d9a780e61d0b84c8283e67373f6157a52dc"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_microscope.webp",
      "remote": "assets__images__themes__pack__theme_volcano_microscope.webp.b64",
-     "bytes": 171108,
-     "sha256": "e6e8aed69dd07832bf08f5bdab2a1d9cc1e66a60aa934f5655f738b56022e2ea"
+     "bytes": 316392,
+     "sha256": "354444f23e35782361c5833934af2269509bd4f158b47e9de042a546a4d97f66"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_volcano_conveyor.webp.b64",
-     "bytes": 146006,
-     "sha256": "827df74e96d637ad46d3254490ecef7f92d670d61668f30dfa61ba75df8c15c3"
+     "bytes": 349474,
+     "sha256": "6ddd924c5b5a495395a9b621fbc64801a30118b5015160c2c3b8f3c03a5ca0da"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_filters.webp",
      "remote": "assets__images__themes__pack__theme_volcano_filters.webp.b64",
-     "bytes": 112844,
-     "sha256": "5e8e49f2140434046c6e4f24a12663f04713742a777b01ecc238955823093485"
+     "bytes": 217176,
+     "sha256": "699b4c2d79d366b18feb99df1d9476400292b6167c1306688dcc4dbfac81b8aa"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_formula.webp",
      "remote": "assets__images__themes__pack__theme_volcano_formula.webp.b64",
-     "bytes": 98916,
-     "sha256": "775ca0efe914bf4624fe865898b4d3c875bbd6b017aa7bdcae417393ef3b2e46"
+     "bytes": 325802,
+     "sha256": "3ff697a76add73412244f661babc2e7c022744caf8a3493757a84df27987eaac"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_prism.webp",
      "remote": "assets__images__themes__pack__theme_volcano_prism.webp.b64",
-     "bytes": 200336,
-     "sha256": "0924d23c40a901c60afc86d770a99c39438421b730ffbcab14a04387ade5a5fd"
+     "bytes": 309184,
+     "sha256": "a4430081e1e2012b34a93ace2edc586da1ff70509a860230010c13a2574be2ee"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_volcano_colorimeter.webp.b64",
-     "bytes": 143596,
-     "sha256": "a2d3cf24516634fb58fdc35577d0c39f1615c3fb97ff307477b4b90ed97586f6"
+     "bytes": 229648,
+     "sha256": "3949ee391b5cf4b0ed81878765f1dbd95ec58e2fdca40372467766ba13231878"
     },
     {
      "path": "assets/images/themes/pack/theme_volcano_memory.webp",
      "remote": "assets__images__themes__pack__theme_volcano_memory.webp.b64",
-     "bytes": 140170,
-     "sha256": "bc0f2d61eca058c6ec525332ade36afe430a593e33ab0fd53817e9fdf7863f77"
+     "bytes": 315854,
+     "sha256": "de11f312dec0d1f4703fe822418fa17386e1cd8487543a059c24df11e8711e35"
     },
     {
      "path": "assets/music/packs/shared/violino_emotivo_stages_of_grief.ogg",
@@ -1143,62 +1143,62 @@
     {
      "path": "assets/images/themes/theme_frost.webp",
      "remote": "assets__images__themes__theme_frost.webp.b64",
-     "bytes": 149672,
-     "sha256": "6c9d9abd3ddfec995f79ff36149e7decb432abd866bf538c2791b1f27422e462"
+     "bytes": 339556,
+     "sha256": "763ba13a7196ad98c9a0a7a3d3fc5b5889293885c5fd2df0f3ecc108cfa89d72"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_classic.webp",
      "remote": "assets__images__themes__pack__theme_frost_classic.webp.b64",
-     "bytes": 166710,
-     "sha256": "1c94e1b1c6c952b7758edf32104a156ab71684877dbc7f6724e0092e816f1b79"
+     "bytes": 344456,
+     "sha256": "144d4bb8b565f7f31c1dd31518c895e7c4c326227db210bddb547108407ac7ad"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_frost_chromatography.webp.b64",
-     "bytes": 149036,
-     "sha256": "e8cd61759a3023ed1f35680d5b15536db85fa264608554b031b4d0bc74e1d219"
+     "bytes": 352268,
+     "sha256": "5c3039a051b5e6317bad2a9dc0643dfb33a68248cb50aeb92280b3fb19aab2d5"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_microscope.webp",
      "remote": "assets__images__themes__pack__theme_frost_microscope.webp.b64",
-     "bytes": 152196,
-     "sha256": "3c89e4c8fb0121c0941ea9289f09b6da41e7105d6cd6868265229cb3f72924ce"
+     "bytes": 387458,
+     "sha256": "5334b06800f4f477ef163aa709b61349181b79b6ca5d61f6bb91a96f721f30cc"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_frost_conveyor.webp.b64",
-     "bytes": 182746,
-     "sha256": "8307ca5aeff205914eb4bcde58f909cf1937d9f81954acbe547b8c4856f804ae"
+     "bytes": 397934,
+     "sha256": "99f624709f359d7ed25eff6887f9b09f65390b7b3eb6410df9207405adb64c04"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_filters.webp",
      "remote": "assets__images__themes__pack__theme_frost_filters.webp.b64",
-     "bytes": 118062,
-     "sha256": "fc76e472f7cc40324d82422081955fe72dbcdc10e64ee2ab1a8b38e011cd36fe"
+     "bytes": 345654,
+     "sha256": "3313935eb203cc3668a501f187b58ad95438d8e45e1594e6eb0d5de5a5aabbda"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_formula.webp",
      "remote": "assets__images__themes__pack__theme_frost_formula.webp.b64",
-     "bytes": 159482,
-     "sha256": "949f3f2343baeb83b4cc5e01a8b569a241edf3cb6c75fef13253f770bb9626cb"
+     "bytes": 338282,
+     "sha256": "99c25bc2914108878419f42f6d2f15807bec6da4aa4b7c40a1de4dabb75a0045"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_prism.webp",
      "remote": "assets__images__themes__pack__theme_frost_prism.webp.b64",
-     "bytes": 218018,
-     "sha256": "9c17fe377c8081dc732b45b9429a422ce87111d3a28d12ba29d3b15cfc06d5c4"
+     "bytes": 359968,
+     "sha256": "1e794856014303d252e0fe7c60b9c260ceb321f9cfddab694875720bbdc6c5f3"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_frost_colorimeter.webp.b64",
-     "bytes": 178572,
-     "sha256": "da2ced28113394c92dc1e6fbd8f50e734957205de0f2a9bcf965fbbb2a7a8477"
+     "bytes": 416558,
+     "sha256": "44821200e608e647e8b21f09c5d97333d6d2b1abec64a2f9ac796f0a0e5057f2"
     },
     {
      "path": "assets/images/themes/pack/theme_frost_memory.webp",
      "remote": "assets__images__themes__pack__theme_frost_memory.webp.b64",
-     "bytes": 117428,
-     "sha256": "4391100dd9ffb34bfed2fbe5568cc4f773ffd65cf1e8e50d099a8ea9cfb7220e"
+     "bytes": 432654,
+     "sha256": "cf3a33950c4804a3547cc28206fff97af03d87f32b5d1b5df050403411aea976"
     },
     {
      "path": "assets/music/packs/shared/cristal_valsa_frost_waltz.ogg",
@@ -1246,62 +1246,62 @@
     {
      "path": "assets/images/themes/theme_steampunk.webp",
      "remote": "assets__images__themes__theme_steampunk.webp.b64",
-     "bytes": 154092,
-     "sha256": "348994732b8a89c994fcce10d9a9a2c6222d8b215086befa38ba6a49f7c5b2f2"
+     "bytes": 421190,
+     "sha256": "06fb8b8e1539e51774a4ffef770e1433ce85157770028e474e75ff15fcfd19fc"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_classic.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_classic.webp.b64",
-     "bytes": 134482,
-     "sha256": "5d9ba123678a9c89ac490bcccbd061a24c2fb96a9d7a2531a8d182cc76b6b8f0"
+     "bytes": 408926,
+     "sha256": "89719eaf6f1befe488c4b7c0dcbd9cfae9b9b4c1f399246ca9769714827eda72"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_chromatography.webp.b64",
-     "bytes": 120242,
-     "sha256": "3ec38644c9f7213f781573f580afac4e9f799a1792d48488f30766446c4f2380"
+     "bytes": 333396,
+     "sha256": "e0c95a4683e4c9fd1e37e49867f0d84b5ae65527729145bf290d8409cad7763a"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_microscope.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_microscope.webp.b64",
-     "bytes": 122126,
-     "sha256": "8d953722232ffda83154032dfaaf47656cb44271ac9ee5471f46b82abba59091"
+     "bytes": 392194,
+     "sha256": "c77dba4d2d481a3e6ab79fe2ad78a49cd47a84b310773294c7b623924755f863"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_conveyor.webp.b64",
-     "bytes": 153412,
-     "sha256": "612876bb3ffdf48d1a91381c6e11457b06bb55cc76fc5f670cf218af2df04845"
+     "bytes": 400848,
+     "sha256": "e0f01dbd4d3055b477ef5ee938895067311b0bf2b037fd2a383f0be5191343d1"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_filters.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_filters.webp.b64",
-     "bytes": 110752,
-     "sha256": "676c777e73ec00f3bbc1596e531a115f515d1e5fa5b563b3e0c83c0a2dbb2ee0"
+     "bytes": 405218,
+     "sha256": "6a4bae53bc07f3569fd5e62dbfcaae73d962d5a783056337994aef05b927b0fd"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_formula.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_formula.webp.b64",
-     "bytes": 133976,
-     "sha256": "be7185471c8979af5cd89d7dfe01006e10a603dfa260d0127524257116eca23a"
+     "bytes": 385622,
+     "sha256": "0e661ae4f3e5db229d8c4ac7619d8dcd8c5b1adcd82773efddd22f338c4ff1e8"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_prism.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_prism.webp.b64",
-     "bytes": 187806,
-     "sha256": "3b6d9cdcaf3494cd071c474bc8ded7554ed2f1147402e898b2797e6a334375cf"
+     "bytes": 390878,
+     "sha256": "5216fb3ddfe726f2a6026323242c04c97e67461afd3d163ff6322a9594b77edc"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_colorimeter.webp.b64",
-     "bytes": 151568,
-     "sha256": "9d701fb1078117a6990507c437d82a0065935c96ac300870adbd18cac1b5ec41"
+     "bytes": 352252,
+     "sha256": "b11ee742d7596ea6841b9bcbf721403863ea3fca2934e1ea5320268de8845e0a"
     },
     {
      "path": "assets/images/themes/pack/theme_steampunk_memory.webp",
      "remote": "assets__images__themes__pack__theme_steampunk_memory.webp.b64",
-     "bytes": 121174,
-     "sha256": "e372abc38ec1d4df914c0a1c09138265e803a27cb2d8c7484ebea198334e6446"
+     "bytes": 396584,
+     "sha256": "a4afcca40a51eab357b2c89b5ee64b6cf6fc08bb0b0bd9dbfb7b024f060f1f6c"
     },
     {
      "path": "assets/music/packs/shared/violino_cordas_crinoline_dreams.ogg",
@@ -1349,62 +1349,62 @@
     {
      "path": "assets/images/themes/theme_abyss.webp",
      "remote": "assets__images__themes__theme_abyss.webp.b64",
-     "bytes": 86336,
-     "sha256": "77733f374baffb8b2c5f28f0a3f6e43c637069c10486c3bcdfd2e849bae9c4cf"
+     "bytes": 225016,
+     "sha256": "95e0660b1e93e6aeb659f009abcb6a460256b18c3dc8de2b52113fd8ad779fc8"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_classic.webp",
      "remote": "assets__images__themes__pack__theme_abyss_classic.webp.b64",
-     "bytes": 81856,
-     "sha256": "b4f96a9d6ed53479de6a8e1828bce8e6810d7fbb70eac85d5ff474bf44a52be6"
+     "bytes": 190770,
+     "sha256": "9103f718f7d6471a9450c7004ed0fc00646bd6830d07eea70e47d2511fab6576"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_abyss_chromatography.webp.b64",
-     "bytes": 75342,
-     "sha256": "38bcd1eb24820f843be571942fb82a5b1029bb72098d0bf8c591a64be0bd2d92"
+     "bytes": 237298,
+     "sha256": "657356e18a78295af99e673c6f182e8168b2a7f90b69b5959ce82cb63d89f38c"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_microscope.webp",
      "remote": "assets__images__themes__pack__theme_abyss_microscope.webp.b64",
-     "bytes": 111068,
-     "sha256": "314f4d8846b15f2cff5909049baa6401816cb758bee498b3763bf255e4351a27"
+     "bytes": 138070,
+     "sha256": "6ac8f0965168271785fe5d48d701e3b1f590c2f9debf74497f50dff58d347e4e"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_abyss_conveyor.webp.b64",
-     "bytes": 120980,
-     "sha256": "1169d1ff7ac0697b16e6d85e491e69f9d82d1208bbcca3fcba880adae7ce3cfa"
+     "bytes": 209310,
+     "sha256": "5c7ca23922b108ffdea8d45d2d23d9c22a33514a99f7009f232b3d72db2a6ec0"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_filters.webp",
      "remote": "assets__images__themes__pack__theme_abyss_filters.webp.b64",
-     "bytes": 93968,
-     "sha256": "88db4b509e99f1d7e494ad44b09a1018f138492f4017b48de6c63b38083a33a8"
+     "bytes": 278660,
+     "sha256": "accb5d445535ee1028e154002700e273e1665a0a95771b4598df76e77d246a0d"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_formula.webp",
      "remote": "assets__images__themes__pack__theme_abyss_formula.webp.b64",
-     "bytes": 105852,
-     "sha256": "0401ec462705812b3679b1cfa49ae14683e99016984a239056e54f397e4c6399"
+     "bytes": 202100,
+     "sha256": "86df221109fa12a5220e3896910cf255bf3b1f973d8d0c973e0b449914e4597f"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_prism.webp",
      "remote": "assets__images__themes__pack__theme_abyss_prism.webp.b64",
-     "bytes": 121738,
-     "sha256": "df5bfb275d2a715493c902d2d396203559d04c18de114afa5bbb1e6ce03e5b86"
+     "bytes": 315466,
+     "sha256": "4387b9b9a96de3f19fa05535cff19d390afa4601bb370b5fe81f66decc81d942"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_abyss_colorimeter.webp.b64",
-     "bytes": 100062,
-     "sha256": "4811143b8a92446c6f09ef39ccb82ba39afb4c12e639f4a33dc46f1823ff2031"
+     "bytes": 241888,
+     "sha256": "ab616de889d90bfc9bae3bc5c9ead332e12a514f59658f872a95d74dcd6d7f53"
     },
     {
      "path": "assets/images/themes/pack/theme_abyss_memory.webp",
      "remote": "assets__images__themes__pack__theme_abyss_memory.webp.b64",
-     "bytes": 35008,
-     "sha256": "f6743ed5b2cecc45cb9f98ef48e3e19230a5532a9c28e236a2793094cdd45085"
+     "bytes": 296014,
+     "sha256": "0cb30cc4cfdaa19d781fb85433ce950c310dd8d00233d16ae3fccaf623fd529d"
     },
     {
      "path": "assets/music/packs/shared/flauta_orquestral_peaceful_desolation.ogg",
@@ -1452,62 +1452,62 @@
     {
      "path": "assets/images/themes/theme_festival.webp",
      "remote": "assets__images__themes__theme_festival.webp.b64",
-     "bytes": 126028,
-     "sha256": "0a1b66f405b1a7d156a6a5689c5657833de9a0c10e034dc20c8430a1ecb6c448"
+     "bytes": 334626,
+     "sha256": "4f70fb6f6e798b7db18d0802a1a2ca16023d23d5df54c21cebc10340e794aa03"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_classic.webp",
      "remote": "assets__images__themes__pack__theme_festival_classic.webp.b64",
-     "bytes": 140848,
-     "sha256": "4491716d9f0b69bca76af1f2af8d23b12835a125c615fba27e9f76e61c114e72"
+     "bytes": 308528,
+     "sha256": "aee6b202f0c562a8fa4e90835860516e7b40fe1116163e6a01508c14a355f6cd"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_festival_chromatography.webp.b64",
-     "bytes": 118624,
-     "sha256": "a65b87ebddb9586174c27545dd4cb184003c633819735fc14753938882a8ef6f"
+     "bytes": 489304,
+     "sha256": "83c8c02da43886972573cf53495ecf83a26176ed271583a953e1ddf2f044f56c"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_microscope.webp",
      "remote": "assets__images__themes__pack__theme_festival_microscope.webp.b64",
-     "bytes": 73746,
-     "sha256": "b5a5d392e11f04ba5ff3059c2123bcff160ab26e642e9bf231e8866bf56197d7"
+     "bytes": 272108,
+     "sha256": "324117cd09165ed35539d1f432eb7d40d79b2b469cd721ffdc191e09d09e8bb9"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_festival_conveyor.webp.b64",
-     "bytes": 155490,
-     "sha256": "26fc709050906bdf5e4bbf54b2b6ff4a753dc486964fbedcdbf2df78784b3fca"
+     "bytes": 306600,
+     "sha256": "48905d786e445281b8aa40193cc342a3a4d306aa27fb1e5cb462869926e1844b"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_filters.webp",
      "remote": "assets__images__themes__pack__theme_festival_filters.webp.b64",
-     "bytes": 114730,
-     "sha256": "a031b8c07574d3d2ac2bd183775e17431811b5b83d354205eee6d1e315ebb6a2"
+     "bytes": 566718,
+     "sha256": "6ffdf8885e0515c466d1ca2a3908df4e1f3d73068a8c95a24ede2cd781eb0efa"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_formula.webp",
      "remote": "assets__images__themes__pack__theme_festival_formula.webp.b64",
-     "bytes": 134190,
-     "sha256": "d38479d6eb1d7213742ecd3a75ef907df6f47367c61fe06f1274cef8b527f809"
+     "bytes": 280578,
+     "sha256": "db7d464ccbcf29641d5634a8733e05e37f73c9300b3700ff085f87a9f343c34a"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_prism.webp",
      "remote": "assets__images__themes__pack__theme_festival_prism.webp.b64",
-     "bytes": 175884,
-     "sha256": "93e571a438be0f73bda123b0253bbef0081090d1e1696a1cefc5a0a3451060b6"
+     "bytes": 572288,
+     "sha256": "d36fb2d39678a8232bc0526a464bd69b9ab7c0bfbd2983cb6d6563988b64aede"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_festival_colorimeter.webp.b64",
-     "bytes": 159810,
-     "sha256": "a40d1c5e1db209d621f990a3ec932a42b8cf1dce8d618b9b26487a4c3aed0fac"
+     "bytes": 502400,
+     "sha256": "a356d9d250bb21defa2d56e81222be29361a92d06d2f1f2644a588f078480b71"
     },
     {
      "path": "assets/images/themes/pack/theme_festival_memory.webp",
      "remote": "assets__images__themes__pack__theme_festival_memory.webp.b64",
-     "bytes": 92186,
-     "sha256": "b137ea138354b2e608bbcca181f3ed97815b9a0fa911f84aaefb554ecf35291a"
+     "bytes": 562390,
+     "sha256": "aac99ee615b3f3a15cf827a1c8523aa03a6d68cd30769726a25c743eeee52fd7"
     },
     {
      "path": "assets/music/packs/shared/piano_alegre_two_together.ogg",
@@ -1555,62 +1555,62 @@
     {
      "path": "assets/images/themes/theme_observatory.webp",
      "remote": "assets__images__themes__theme_observatory.webp.b64",
-     "bytes": 119032,
-     "sha256": "03caaac5b62a990a0b7b84291cc2d05c8002b8d579b97c63f416957003874eb9"
+     "bytes": 398110,
+     "sha256": "b4f7578a608ea40f84fa63e81e2596c4c38251ca908e7df1b00a58cc4a916d96"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_classic.webp",
      "remote": "assets__images__themes__pack__theme_observatory_classic.webp.b64",
-     "bytes": 127512,
-     "sha256": "b3ff4203c9da7449e671a3138800071869a1efc7fd0712eac818f69e7c4ad5e2"
+     "bytes": 423024,
+     "sha256": "ad1d8fe4e880348625f516387b21ab4a0271ea8ef11b9b8bd62b22c9ad7c0466"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_chromatography.webp",
      "remote": "assets__images__themes__pack__theme_observatory_chromatography.webp.b64",
-     "bytes": 87854,
-     "sha256": "c1ddb44df74849bc7960360491e585db26b878be95c039cc9bdb85b96d2bbf77"
+     "bytes": 460762,
+     "sha256": "9bf03c09bc02b3f5c88c162af39ade886d2160132ff946cf30d3997117a40512"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_microscope.webp",
      "remote": "assets__images__themes__pack__theme_observatory_microscope.webp.b64",
-     "bytes": 122082,
-     "sha256": "c12724c0813b571313779ce06787e9df07801e9c1f05817c2a2858fbe165fb21"
+     "bytes": 457540,
+     "sha256": "f5643f27fb69aeb925e6e4c5cc85a9aeb1b57577817dc809d180c94638323ff4"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_conveyor.webp",
      "remote": "assets__images__themes__pack__theme_observatory_conveyor.webp.b64",
-     "bytes": 145784,
-     "sha256": "66fd8cc4748066e2a10ce7a6cc19efe27582de8cad4acdf84c4f3d9ebed759f2"
+     "bytes": 416676,
+     "sha256": "2b6a7374a54bd80c91125b578a8b0020cc576afe22edec5639f7b723f1e19682"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_filters.webp",
      "remote": "assets__images__themes__pack__theme_observatory_filters.webp.b64",
-     "bytes": 89356,
-     "sha256": "a635182d5e8844cedf99da08555dd15775700fb6949d0742d6f211831f42d807"
+     "bytes": 515674,
+     "sha256": "a1f7de4828e9348dea6e721cc5a8b9bd97bcefc13d5c9362138660d4d9ac4270"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_formula.webp",
      "remote": "assets__images__themes__pack__theme_observatory_formula.webp.b64",
-     "bytes": 111114,
-     "sha256": "e0998de7d52d1e06fdd0e10a9543bbdbd5fae28218ff638e8e0b7692d874f48d"
+     "bytes": 400386,
+     "sha256": "5710cf8fb1284450a2b31f22e51e7572438df60b8747d429a0c097b3cd2c42c6"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_prism.webp",
      "remote": "assets__images__themes__pack__theme_observatory_prism.webp.b64",
-     "bytes": 146568,
-     "sha256": "1d7f90af685b13c44058b1d3d1240df11ed58923c942a0339185e1fef551b999"
+     "bytes": 502790,
+     "sha256": "46bf06c79752c0c5334c932d8952b49733715442e56f6be534095eb09cbd8d5e"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_colorimeter.webp",
      "remote": "assets__images__themes__pack__theme_observatory_colorimeter.webp.b64",
-     "bytes": 143224,
-     "sha256": "5945cd34a70316e6389455afebf073c576c925b7914e01fcc0619fa17f942212"
+     "bytes": 468232,
+     "sha256": "29a1ea9157c8535406b5a86733a22bd876652c99e8937b37b104db9fa6fd30e6"
     },
     {
      "path": "assets/images/themes/pack/theme_observatory_memory.webp",
      "remote": "assets__images__themes__pack__theme_observatory_memory.webp.b64",
-     "bytes": 112590,
-     "sha256": "03fab290600e3f5f8d026c1796fdd5b5450f8607fcce288024d66945bd638cbb"
+     "bytes": 495158,
+     "sha256": "ae48f24538094aeb34f0c35966fe1cd0829b3d240f06a9ed916b2e1f6d6901d2"
     },
     {
      "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_02.ogg",
@@ -1990,6 +1990,24 @@
      "remote": "assets__images__world__animais_rua.jpg.b64",
      "bytes": 307190,
      "sha256": "2d6bf03bf0f03a4de18a41d3c25213859b930440379091b611b280399bb3b163"
+    },
+    {
+     "path": "assets/images/story/mapa_cidade_gigante.jpg",
+     "remote": "assets__images__story__mapa_cidade_gigante.jpg.b64",
+     "bytes": 1903120,
+     "sha256": "8daff98cc9c1694bc36d31ad9fd82649e02ebeaadf6cf3a2eb5962bd6d5b55ae"
+    },
+    {
+     "path": "assets/images/story/mapa_pais.jpg",
+     "remote": "assets__images__story__mapa_pais.jpg.b64",
+     "bytes": 1708708,
+     "sha256": "d4243de0445aeb7a4f46e200add81ce914e5614c65135b74d65e11fd4853352b"
+    },
+    {
+     "path": "assets/images/story/mapa_terra.jpg",
+     "remote": "assets__images__story__mapa_terra.jpg.b64",
+     "bytes": 1183715,
+     "sha256": "dec8c24afbfb3da7424d9cf89b816b37a1110f08494c0f40722557093b7196a6"
     }
    ]
   }
