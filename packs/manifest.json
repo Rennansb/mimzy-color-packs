@@ -3289,16 +3289,28 @@
      "sha256": "ae1c229413addaa7494aed95e5b733fde3630fb1b852bc5c5b46f777c5693f6c"
     },
     {
-     "path": "assets/images/story/mapa_feliz_v232.jpg",
-     "remote": "assets__images__story__mapa_feliz_v232.jpg.b64",
-     "bytes": 3152707,
-     "sha256": "b90cd9b7260c19aa84725d3f550a8272197bdd668274e58a8ec2cc57304f0ae7"
+     "path": "assets/images/story/mapa_feliz_v235.jpg",
+     "remote": "assets__images__story__mapa_feliz_v235.jpg.b64",
+     "bytes": 2174495,
+     "sha256": "bfbbf8584bc152d8f33e96662a4d711985eb28f39a51a48f38689f9e356c5d01"
     },
     {
-     "path": "assets/images/story/mapa_triste_v232.jpg",
-     "remote": "assets__images__story__mapa_triste_v232.jpg.b64",
-     "bytes": 2029280,
-     "sha256": "3a8fcadbfceb15406009db3c60c11e6b10c1d1e5ad7092e7664a3730f4886e50"
+     "path": "assets/images/story/mapa_feliz_v235_medio.jpg",
+     "remote": "assets__images__story__mapa_feliz_v235_medio.jpg.b64",
+     "bytes": 1965453,
+     "sha256": "5871dda6742134bb8ef763524df7a34fe8029c925dad6e3a582141f8b7877bbd"
+    },
+    {
+     "path": "assets/images/story/mapa_feliz_v235_grande.jpg",
+     "remote": "assets__images__story__mapa_feliz_v235_grande.jpg.b64",
+     "bytes": 2010158,
+     "sha256": "5dedf6b25644ab0409537175ce5dd0adeacc719059e677b6e1b4bc9f42ab1fd7"
+    },
+    {
+     "path": "assets/images/story/mapa_triste_v235.jpg",
+     "remote": "assets__images__story__mapa_triste_v235.jpg.b64",
+     "bytes": 1594077,
+     "sha256": "499e336a00a833a1be2805eaae3f6e8084aebb9289ad217b6aed0a7bb9a495e2"
     },
     {
      "path": "assets/images/story/mapa_pais.jpg",
