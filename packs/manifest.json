@@ -7488,16 +7488,16 @@
      "sha256": "63c80378ae8a46dd4878a4aea7aaf02e82d4a3f2e7ed758999847d4dbd654cce"
     },
     {
-     "path": "assets/images/story/luma_telejornal.jpg",
-     "remote": "assets__images__story__luma_telejornal.jpg.b64",
-     "bytes": 246592,
-     "sha256": "5230f86c95653a74db96d5cd9789976a19c732e194082d925a7d35f51d227225"
+     "path": "assets/images/story/miliis_telejornal.jpg",
+     "remote": "assets__images__story__miliis_telejornal.jpg.b64",
+     "bytes": 224021,
+     "sha256": "f0c613708b8b2314579c549ea7febad543e2d1234ba5591c835de8af9152b207"
     },
     {
-     "path": "assets/images/story/luma_testemunha.jpg",
-     "remote": "assets__images__story__luma_testemunha.jpg.b64",
-     "bytes": 290780,
-     "sha256": "b0998535b6f9a2c2db0379f7cd702cf5e955693a01ef3937f627751f754615d4"
+     "path": "assets/images/story/miliis_testemunha.jpg",
+     "remote": "assets__images__story__miliis_testemunha.jpg.b64",
+     "bytes": 267658,
+     "sha256": "5cd90db6f0c7b7585a0d852c7cc9d9434c9043b2b48ee1c662f4c59f81866a02"
     },
     {
      "path": "assets/images/story/prisma_lab_bg.jpg",
