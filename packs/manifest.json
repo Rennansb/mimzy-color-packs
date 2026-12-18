@@ -1708,6 +1708,186 @@
      "remote": "assets__images__avatars__age__chemist_kai_adult.webp.b64",
      "bytes": 56250,
      "sha256": "6b7214cff072a845691a2261c974a75633a3d0584b1ed03955143c4a29723342"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_joy.webp.b64",
+     "bytes": 57612,
+     "sha256": "ae2c6e80a39bfa15288e3b0f141184a3ecd7b314b878df994190aa589d629d04"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_pride.webp.b64",
+     "bytes": 50534,
+     "sha256": "e2afa1d83d18410603c6a58ed6b2f7f12d129752e810e85dc1536b32d1afeece"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_surprise.webp.b64",
+     "bytes": 54580,
+     "sha256": "5cd175a1c7171070f48daee4fa05e36326ababb87bf7cb23cca1b5225e66c7f3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_fear.webp.b64",
+     "bytes": 64314,
+     "sha256": "0823bfa9692a19c320052765f43f05e0ba045a463446142c6f3e3f21322bd6d4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_anger.webp.b64",
+     "bytes": 61240,
+     "sha256": "0a6d49cad67dd6a4f3bc0f50f03369561a42b31c9b01ff999d2e45d6ffd1c25c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_sadness.webp.b64",
+     "bytes": 54466,
+     "sha256": "d965d1cbda7bebb631eae38cb3ad17bc75a3c9241673b6b11b194e2a14245744"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_thinking.webp.b64",
+     "bytes": 53326,
+     "sha256": "ab9f58dd113512d9ff8774dad12ac8e54e7fee2bc4353a68c6c14f733618b257"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_tired.webp.b64",
+     "bytes": 52052,
+     "sha256": "e2913277e8e7d61fa2fd7ab74ec396344c5c3f127cb64c034c85db4db4e680b4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_gratitude.webp.b64",
+     "bytes": 54808,
+     "sha256": "23a8eabf7fc8e6e92b690411bd52037487e6865038f40318c2209c584d2a4e67"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_teen_determination.webp.b64",
+     "bytes": 52706,
+     "sha256": "5fad3b45b6977a9d43797211014c16b18231236d11f708ba0a91bf796d82517a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_joy.webp.b64",
+     "bytes": 61970,
+     "sha256": "f131b0d21b3594cb42442a120faa8dfad33230288aab93f0bd342164904b2a36"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_pride.webp.b64",
+     "bytes": 55448,
+     "sha256": "141783f03ebfc90c93b96f5a042f50f5b14d19a43b08ce668cd0eedb71035f04"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_surprise.webp.b64",
+     "bytes": 58498,
+     "sha256": "0610b6ecb9aad04bd158ab0dce55df95749196923bfec53e19ebd8445c132ed5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_fear.webp.b64",
+     "bytes": 60442,
+     "sha256": "9a7b66c3226e9d46debd81902562c81ecb9308a6513eaf07897a0d463da1eb0c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_anger.webp.b64",
+     "bytes": 62958,
+     "sha256": "366fcb855aa61f916b46b06e08bfc925243814516f242c2d4192d7fa0c599687"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_sadness.webp.b64",
+     "bytes": 51766,
+     "sha256": "e274aafc95b4f859c55f0547125ac7a33baa517907544474d4fa67a1b72054d4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_thinking.webp.b64",
+     "bytes": 56768,
+     "sha256": "16c48794b70df8a0552e983dcff0e88b783e3b0bfdab581f90dfeb6b45a574cb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_tired.webp.b64",
+     "bytes": 52726,
+     "sha256": "03848b25b97375fde049d47f79fd270348ee982c885e7a2568a650b23628c2f3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_gratitude.webp.b64",
+     "bytes": 56056,
+     "sha256": "6ac8134b9f5f28b66c919ea22dd6f6af4953b5edd23c908747d94ee40da6d500"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_young_determination.webp.b64",
+     "bytes": 52076,
+     "sha256": "0c4221c274d147ac0438f3c320d59afe4f190988bcd7426fb314443966f5d7d2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_joy.webp.b64",
+     "bytes": 56480,
+     "sha256": "2a91026c6d09599f375ea4d6a64c8dbb92439435f888452146b59f5d7070ccff"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_pride.webp.b64",
+     "bytes": 47286,
+     "sha256": "de069bfbeeac450281112b0ee5bc19ee75cef5e50caea2575ef48f74cc972449"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_surprise.webp.b64",
+     "bytes": 52744,
+     "sha256": "32392ffa9633a0de7fea3f43a9a4a1d9ea2cf587b205a040080391ea263b0465"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_fear.webp.b64",
+     "bytes": 60660,
+     "sha256": "d23cd43a574d86416d65605643d21a495164a9cd357cfde28918577c7b8000cb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_anger.webp.b64",
+     "bytes": 56818,
+     "sha256": "9a09746badf3d45c8990d8a24e83f7d7cee026239987d5416c5b71d9f858b059"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_sadness.webp.b64",
+     "bytes": 51652,
+     "sha256": "d3809d46be96368441254da93c4332f9fdbd771819b0ef824420e7ccb1047b84"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_thinking.webp.b64",
+     "bytes": 53832,
+     "sha256": "1c483e5f5776a86a19e41d7bc6a07dee7331452db61ba027d6f53364deb1e05e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_tired.webp.b64",
+     "bytes": 46856,
+     "sha256": "d8c73461cfdada4021b3695d00e1255c8aa608e1a8642e62e2c9344bd88ba5a4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_gratitude.webp.b64",
+     "bytes": 52036,
+     "sha256": "40ff49d15759fd10abee8a961b5b3771f2cd69c9fde165edd161a202a7575b0e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chemist_kai_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__chemist_kai_adult_determination.webp.b64",
+     "bytes": 46774,
+     "sha256": "00cd847eb80c02e2692442da9c06ac6fc7b8aaa2bff4c35bf281062676c85fb8"
     }
    ]
   },
@@ -1769,6 +1949,186 @@
      "remote": "assets__images__avatars__age__botanist_luna_adult.webp.b64",
      "bytes": 58006,
      "sha256": "6943de677e466400b3ea638b5fdcedb1d32726e98c6237731b7c56b349c7f79c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_joy.webp.b64",
+     "bytes": 65804,
+     "sha256": "f80129f87903bc4656a0361dfecbc9915ce8ad6dad2e8734b56984779acd1eed"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_pride.webp.b64",
+     "bytes": 67062,
+     "sha256": "943a154090ad1129221bb028ef77be7581a274af551f4ce5be7409c4414245ef"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_surprise.webp.b64",
+     "bytes": 71842,
+     "sha256": "ef5275dca3725718789d5b93ecf236edbde0a06a9bbc80527908bde14947608a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_fear.webp.b64",
+     "bytes": 81802,
+     "sha256": "492a383b09b892a7d8d245d6c23933b643a16177bf3dc7fcdd0616dd8a55d76d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_anger.webp.b64",
+     "bytes": 76890,
+     "sha256": "457b62ccf40308ad22c29c29f8213e2faa0c41e0851e48639ccbe0f907827149"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_sadness.webp.b64",
+     "bytes": 73736,
+     "sha256": "ba2674553137de5eed2cf3d18cbfb69fa8534f656db8ec5613ebfefe915a3714"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_thinking.webp.b64",
+     "bytes": 79974,
+     "sha256": "94d6a6a3b9fa7d9c9a5e70c636a124688380487d585518d4e3325f0e249e2a8c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_tired.webp.b64",
+     "bytes": 72848,
+     "sha256": "cda43da207f626ed670c536eb74977b010d14b5628a8345512ab0dbd8c795865"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_gratitude.webp.b64",
+     "bytes": 75166,
+     "sha256": "33bff1693ebdf731adb7654084f428653d1e3f7767afe9c6733bf1c7c4a2b0b1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_teen_determination.webp.b64",
+     "bytes": 69194,
+     "sha256": "7bf43bdcbd8700ad291874254a628d4b29c3cd050e9093e701edede52aa9e789"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_joy.webp.b64",
+     "bytes": 75446,
+     "sha256": "74b07f833115d8af5a5412c17d506beee7c4fa3ffe0a5ace6217d7eaa9ff632c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_pride.webp.b64",
+     "bytes": 62658,
+     "sha256": "f8ac0469869f8526104a3eb0b1189516579e04f58977d3bc3cfce98be2ba9a0c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_surprise.webp.b64",
+     "bytes": 67158,
+     "sha256": "e6a1fc95134ee59e6d434af146d428b922ee3a18982ec832b9faff33f9bcf105"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_fear.webp.b64",
+     "bytes": 80012,
+     "sha256": "7a5deb83ba600e137c3571bcff45698242d5a054c2d3288403f5eec21b520966"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_anger.webp.b64",
+     "bytes": 79620,
+     "sha256": "a5900398c58740badd6c5a613fb94fca00ad88ac0098b519dad46eee1855e441"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_sadness.webp.b64",
+     "bytes": 75176,
+     "sha256": "3cb8b14436238c9f1f8d26f3f6d7cd38b8a8c7fdcbd97a588cc96160f7d4626a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_thinking.webp.b64",
+     "bytes": 71250,
+     "sha256": "6e228341509073e3da8839af454ca5e70ad1b91e9428b9ae040d2d8684bba82f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_tired.webp.b64",
+     "bytes": 70854,
+     "sha256": "cf8e3c40b35f2d3fc2bfa07da4f9705411e0382ce1672cef78207b0c59038dc6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_gratitude.webp.b64",
+     "bytes": 74066,
+     "sha256": "804b302015e8224bc5937039223721b1a80cd6903148ccd7e66ca07c195b7076"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_young_determination.webp.b64",
+     "bytes": 72970,
+     "sha256": "2826a275a8381ab0ae52bea3aef0c1bbffa1f17ac1826f416e6712ab16fe1242"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_joy.webp.b64",
+     "bytes": 70162,
+     "sha256": "c83ec0c370f205b8a64f05fea78a986ec45fa3bf55e66ce67acfb125ae5f7efc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_pride.webp.b64",
+     "bytes": 62626,
+     "sha256": "b1955bc3d000979d494090258920e412ddacc757795cb8f31cc5be0d23f779c0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_surprise.webp.b64",
+     "bytes": 71452,
+     "sha256": "93cc3840f8088757c2c29160909d2342c0e5991d5e27731694cb293b04e71ff4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_fear.webp.b64",
+     "bytes": 78398,
+     "sha256": "1daf34952f57f31434f831cb04876a464e883d9a73582b34100a5700e19f4178"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_anger.webp.b64",
+     "bytes": 76362,
+     "sha256": "e47b9743c3b95771d8c59101f323cc8add360a163c3cb836b33762a890c259ab"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_sadness.webp.b64",
+     "bytes": 75334,
+     "sha256": "d5f73f9cbc1c221f848baded9ad8aee4c9bcff0d5cec49d41bd619a5ee946ba9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_thinking.webp.b64",
+     "bytes": 80984,
+     "sha256": "c350992be2013205fe38c0941e34079ad45a10acedbf552e75f5158e1e746640"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_tired.webp.b64",
+     "bytes": 80000,
+     "sha256": "608f19ed2ca59066246fb6668141dee5b071cb2c3fb4eb14819ff3cde04d71c4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_gratitude.webp.b64",
+     "bytes": 74646,
+     "sha256": "2e6486bdb081e114c15ea9ff45b079357ab871cf008c419ad202a4d05f0aa421"
+    },
+    {
+     "path": "assets/images/avatars/emotion/botanist_luna_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__botanist_luna_adult_determination.webp.b64",
+     "bytes": 68574,
+     "sha256": "e8d855ff1becddfbe08e3122effa0125f316d1066616073afd6ea4095e285255"
     }
    ]
   },
@@ -1830,6 +2190,186 @@
      "remote": "assets__images__avatars__age__alchemist_theo_adult.webp.b64",
      "bytes": 79822,
      "sha256": "fe4105d084dac018337bd53ba61acd590892bd7a08230b029dd2c994286692bc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_joy.webp.b64",
+     "bytes": 81636,
+     "sha256": "eab1974f4a28f05c5fe53db9d81580251559dfd75f41c34d9c3a6df5020407c8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_pride.webp.b64",
+     "bytes": 68122,
+     "sha256": "1b2d6b18e67834c6f449db5e2ef1fe39119094759ee8dd113c7dba3da7e2e206"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_surprise.webp.b64",
+     "bytes": 70034,
+     "sha256": "ee169ff20ea23ea5f8b9475bf72c5b113a531fbf0038148b423e3b7d38ab5a97"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_fear.webp.b64",
+     "bytes": 82042,
+     "sha256": "99ab64d0b9f8b74a0f4fc2d3d0c863ce416bc52d6c5dc13957c5ac4634e156a4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_anger.webp.b64",
+     "bytes": 82656,
+     "sha256": "6109ffe58b28674db845143f63d2ae2a028fb9c121a5cb2ed6e669d4bee83c24"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_sadness.webp.b64",
+     "bytes": 71432,
+     "sha256": "00575c93b0d20ceb298b97af9465cf15e0e69de12f403da199222687969648f1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_thinking.webp.b64",
+     "bytes": 80932,
+     "sha256": "67ad35b2ded045cf80c17f7bfd0c8682c166c6d0847d6f726370284998915f5a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_tired.webp.b64",
+     "bytes": 68134,
+     "sha256": "b4aaa9b60c91207a0ee85e6d350d4f2f6bdb1beb161fee45db61c5ab50fdf7cd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_gratitude.webp.b64",
+     "bytes": 75556,
+     "sha256": "62645d269f612ba2fb2b0cfa8b56f4935890acf8d0fe0aee9c23897a5e619192"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_teen_determination.webp.b64",
+     "bytes": 68944,
+     "sha256": "ed742776cafb887ed50e6940c4588c52cab0840134a01084ea52ba4956ea8c42"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_joy.webp.b64",
+     "bytes": 136308,
+     "sha256": "fdb894d6e994c1a5ae2ce9c8593b54374d3e83b6244f5445828fb87b3560d7b4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_pride.webp.b64",
+     "bytes": 133022,
+     "sha256": "738b3fa880f8da4d17d9c3e402807645df6dc045efa61b766f559ad94e8dc90c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_surprise.webp.b64",
+     "bytes": 124364,
+     "sha256": "c880848fe2652c2f919442b8fc3c00a7091bc7ca277aebecee6381bbd1c765b0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_fear.webp.b64",
+     "bytes": 145396,
+     "sha256": "248d0a7d1f4f3c29881618cb4bc83b4c357674c5910f8664d970cb529d3bc2f3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_anger.webp.b64",
+     "bytes": 156080,
+     "sha256": "ebbf5851064d2b2f85168778992ba71f3b0ed5c084433121a27b78b4a0f95706"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_sadness.webp.b64",
+     "bytes": 124632,
+     "sha256": "f1ef14fcd8db2b939716d3dffcfde70c3e94e33c9341bec590a91cce85cf0916"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_thinking.webp.b64",
+     "bytes": 130662,
+     "sha256": "4148a36660a50c7a6d42240b4955f92614af962538dd3042682157b6987d18b2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_tired.webp.b64",
+     "bytes": 134064,
+     "sha256": "522a77830df5837c0dae705c0024f6011d63ec1c3535e16ddeec73a6ceb409c3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_gratitude.webp.b64",
+     "bytes": 136748,
+     "sha256": "2efe4ac67b06b8a0c17009aec27571266ec099137b9edac3c4beb10ee762f0c3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_young_determination.webp.b64",
+     "bytes": 112450,
+     "sha256": "39d577fdd5ba53cb231e95bad96c94ec785eb7c78a50cdd2990cddc70a02ff39"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_joy.webp.b64",
+     "bytes": 80900,
+     "sha256": "2fee97d2f520f101451d7923b73cb086d28e48962b89b88b26d9ea2eaaa4b16d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_pride.webp.b64",
+     "bytes": 66120,
+     "sha256": "ce75c5a7744c1391b538ed8437ff7758fb8f394821b15afd7365e7b374c721eb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_surprise.webp.b64",
+     "bytes": 64140,
+     "sha256": "c67f05f68806782e3528729b8795e8cc4b2c7da4913fc8dafa36b274f879b1e4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_fear.webp.b64",
+     "bytes": 71244,
+     "sha256": "01285f9245b31e36b668a32bbb2ff6d2d57ef1a22fa79e37297c6ae321d145a9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_anger.webp.b64",
+     "bytes": 73088,
+     "sha256": "81fdec133575b97a2779ecf7b9fa125e00f716c432b0a6c40fe60d943a2093ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_sadness.webp.b64",
+     "bytes": 65922,
+     "sha256": "006930f4061ccc19e104d8186e11df062d6574514c6b0457aa919465ab7184b6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_thinking.webp.b64",
+     "bytes": 68376,
+     "sha256": "f1da12fdd5f43ba36a0cb19915103dc88ce3acf3e7cd5cd62561a49e59265aa3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_tired.webp.b64",
+     "bytes": 60256,
+     "sha256": "78d25693288742f67a68113f4fb4416d3299166a17d448dd418eef6738b56350"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_gratitude.webp.b64",
+     "bytes": 67138,
+     "sha256": "5d25151992039c3894c472712bc6b43703e9928f4b1319c2e82f23808a373f7a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/alchemist_theo_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__alchemist_theo_adult_determination.webp.b64",
+     "bytes": 68110,
+     "sha256": "9bfc75f2373cbbb1de1521d5fe7d5c79a99ab26904de668be220d6d43b8b824d"
     }
    ]
   },
@@ -1891,6 +2431,186 @@
      "remote": "assets__images__avatars__age__prism_aria_adult.webp.b64",
      "bytes": 59012,
      "sha256": "5f8afb0668eebb39c29212299340933a6aa869c1e49654b7d7c092bb7b0bbf39"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_joy.webp.b64",
+     "bytes": 66632,
+     "sha256": "06cf1eb4a9d1f69efdffbbab58bb55450e4b7c4a69bd7a22d36287a7a5617795"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_pride.webp.b64",
+     "bytes": 64214,
+     "sha256": "cee775d3d37940a660dc18af4e0c94dd6969441675dbcddaf7a2d158652f1612"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_surprise.webp.b64",
+     "bytes": 64728,
+     "sha256": "6cd391f63931fcdd952f72356d823aee1f87c6242ed535239c3d33cc254d956b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_fear.webp.b64",
+     "bytes": 67362,
+     "sha256": "08e74c69906ab772e094f9f7e7f53402c19f553c4e5ad6d34a72e3ef8720527b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_anger.webp.b64",
+     "bytes": 67388,
+     "sha256": "2f706123a876729ff54ccc32606dc8abfeaa4771dc851ea0441b21d4cc1be6ab"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_sadness.webp.b64",
+     "bytes": 66132,
+     "sha256": "2aebfc0aa2660bd14225dc3f0791de99f50ee8e6eef578a1a6e55c5337a60371"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_thinking.webp.b64",
+     "bytes": 66954,
+     "sha256": "d803d0186296f5ee6ae926a193ef846bafebec06fb36a432df8daf3e60d33629"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_tired.webp.b64",
+     "bytes": 68020,
+     "sha256": "c059d047e2405a4ca75049b800418ddf1ee9eb47e031b5d9d5d3888592126c55"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_gratitude.webp.b64",
+     "bytes": 66060,
+     "sha256": "3ec1212e731f8c52701a4dde983a4d4de31da927fe022757d68d4629f6ff9784"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_teen_determination.webp.b64",
+     "bytes": 66976,
+     "sha256": "f5e47bb2b27b4eb07d7774610905a354dfb71bd970f396fe1159e1d03c94ab48"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_joy.webp.b64",
+     "bytes": 68416,
+     "sha256": "d8ce28d0af216ac456a253a9d1d437251da465580db8bae710a4ee40ae2121be"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_pride.webp.b64",
+     "bytes": 69668,
+     "sha256": "297cb78357b23b6b86f5ee0c12f1f84125f6fca2b3e4f544d2043a7d5cbc98e3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_surprise.webp.b64",
+     "bytes": 68450,
+     "sha256": "38e4000b8e81750a10b7019cf02b654b27a00ce637fd2b6361d7910366a8c4ce"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_fear.webp.b64",
+     "bytes": 69904,
+     "sha256": "18fab727123e03daffff6cc5c41bdc9d3245d3ec3cde53e50db6e0da5f833eaf"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_anger.webp.b64",
+     "bytes": 72474,
+     "sha256": "e341401a350383b7444d3f83c0fd82ab3b61e97ca919d47a6944cdb421a09f2b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_sadness.webp.b64",
+     "bytes": 69630,
+     "sha256": "9d67916881edaf0df5638d09047e64c0ff872c47868ebf560e3cbbbfdf441b4f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_thinking.webp.b64",
+     "bytes": 67550,
+     "sha256": "6262881ecafff62fc54328891ea3e7efb5c51452309aee3ea3e7313c2ade75cb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_tired.webp.b64",
+     "bytes": 69222,
+     "sha256": "4604d63798dd3721b53267157d5d43a961754fba5f78b4e86a7de9d0d0bba74d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_gratitude.webp.b64",
+     "bytes": 68354,
+     "sha256": "47abebbf5b89292112731abe7adb0e11d1ba073aa7a1c41b1dbf9d8edff2e925"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_young_determination.webp.b64",
+     "bytes": 70452,
+     "sha256": "f3352bc317cce50142db6ef116142e42f523313cf44a109a8a68fd15aafe58ae"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_joy.webp.b64",
+     "bytes": 64618,
+     "sha256": "566c6e4d089fd2a1cfa2023d621dc3320ba7da8d91947b9ae267b911d1fc64d9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_pride.webp.b64",
+     "bytes": 62346,
+     "sha256": "b313ca6fe85d1deb8e8bb08c4e2572e77e0445e94cec8118b9538c3498f78b10"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_surprise.webp.b64",
+     "bytes": 63602,
+     "sha256": "5b70412e2857bfc806e71ccbc49a253094f930c5cffd739ddc46c3f0496e49e0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_fear.webp.b64",
+     "bytes": 65916,
+     "sha256": "2275868fe1f51b76647579ca57d47236d520b854cc32dbdcd0b1f997d57f684d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_anger.webp.b64",
+     "bytes": 65808,
+     "sha256": "632928e3d79e36d8cdb882162c47556200621929e1a25ae99bbac5ba9e1f4077"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_sadness.webp.b64",
+     "bytes": 65650,
+     "sha256": "5550339c70447f89307bc822c00a03fd76707f1bbd6332966f7a0bad905345b8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_thinking.webp.b64",
+     "bytes": 66610,
+     "sha256": "f2a1f80172f833e53f1a1da1e179dd4c3463a10ca861694a4de7cd337b081391"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_tired.webp.b64",
+     "bytes": 65730,
+     "sha256": "ecdaf5a67378d7e8af2740f229544d749a4f2f846e1725e102c8ecc9883a1e9d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_gratitude.webp.b64",
+     "bytes": 65746,
+     "sha256": "f83fae19d631b94785ad481cc0cabe1841f217d78192b57558a46b2b3be0a99c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/prism_aria_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__prism_aria_adult_determination.webp.b64",
+     "bytes": 65812,
+     "sha256": "da79122b8b9a45c6720a88ec612035c8bc6ef776b2fb00b2195693fc0b1fbae2"
     }
    ]
   },
@@ -1952,6 +2672,186 @@
      "remote": "assets__images__avatars__age__cyber_zack_adult.webp.b64",
      "bytes": 52748,
      "sha256": "e89cc4b518fb13210f6d24ef807757204d3c89063d95979e859e790e140acfdd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_joy.webp.b64",
+     "bytes": 49452,
+     "sha256": "2e4b4819939d73ff11df4520e44938de51b4519da0e2b33109ce4efe942ad69f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_pride.webp.b64",
+     "bytes": 48704,
+     "sha256": "859a58ec35b96b86a9f1222fb6f6e75e2675d653fd1a85e0393f7f2f8b45f351"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_surprise.webp.b64",
+     "bytes": 48578,
+     "sha256": "641c34eea0f7bdc3ae44345cce88a467d2c660322482608b537469ef5a78f051"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_fear.webp.b64",
+     "bytes": 51008,
+     "sha256": "d41beaac30f60aef4df6b54aa81f100621ce90d607bbffcefdb948e23566d5cd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_anger.webp.b64",
+     "bytes": 51136,
+     "sha256": "1837518c1799e706139942b4ece3d807ac95c3382656e033e4a48774c6d90b4f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_sadness.webp.b64",
+     "bytes": 49280,
+     "sha256": "56fe871bbf54c270748363eb55ff5ad41c3c7eeee7f03b8a384591a961e989cc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_thinking.webp.b64",
+     "bytes": 52246,
+     "sha256": "6c527e112716bc024c82a87c23da40f58af5dad042cef15804ad4cfc9e673a78"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_tired.webp.b64",
+     "bytes": 48502,
+     "sha256": "9eec03a731a625c912b70c0331b3c1c9a7c89e7092231bce76cdd647b4520d8f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_gratitude.webp.b64",
+     "bytes": 50994,
+     "sha256": "1c84475cd0d8e55d3e9a6399770d2650c760ac7e1dc08d6a01b76e382e2a3d2d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_teen_determination.webp.b64",
+     "bytes": 50712,
+     "sha256": "b5a62a0aba0c42a07df82cbee6a8fbd7ffeb1ed2c25677df4a665a44e4a26db2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_joy.webp.b64",
+     "bytes": 47976,
+     "sha256": "abf0301d5b16ecccd4e51ab3d93fa0a05bd226e9450518e935eb6219a41e4295"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_pride.webp.b64",
+     "bytes": 47074,
+     "sha256": "05c5f8a334e352002c3c0f89eabbfb9b4e28019eb9ddf12573e9577e9978edd6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_surprise.webp.b64",
+     "bytes": 48720,
+     "sha256": "ee9c248d67f953a6bb28d482b6baecc328df7fd2e9f49d5e288a783d59752600"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_fear.webp.b64",
+     "bytes": 50194,
+     "sha256": "471e873b5c7f999dda540d9d0e5121e9f2a2642f481eb4c340d686c9b35d2260"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_anger.webp.b64",
+     "bytes": 48946,
+     "sha256": "2e4da3c3631dd323c4afc3b042ae0a469d93646abe071898c77d4657a4bf7886"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_sadness.webp.b64",
+     "bytes": 46498,
+     "sha256": "6a8827d23e6090524c37a09e6a62140b5bc1b0d91dedb24217fba9f66cabc460"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_thinking.webp.b64",
+     "bytes": 48364,
+     "sha256": "e2ee31e817825f27d5fdcedf2aabbed59ae3fe12dde655e0946b591dd2e0885d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_tired.webp.b64",
+     "bytes": 47662,
+     "sha256": "61c5eceacc51e2f7f96b04430864cfb09170b019e1fc49c41e09efe181483ace"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_gratitude.webp.b64",
+     "bytes": 48574,
+     "sha256": "25470752b2eda3546819083f24f5796a45102535765b1db2924bf44fa4b9e9a5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_young_determination.webp.b64",
+     "bytes": 46804,
+     "sha256": "3c7e8ef913d8d71543864f33d287a6953e00ca5ba9a2d7fe46c07df2d82c49d2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_joy.webp.b64",
+     "bytes": 49640,
+     "sha256": "df0bef75456f3a6fd7815f29918a53c162f2e050dee378a489cae8c7221c5e90"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_pride.webp.b64",
+     "bytes": 47690,
+     "sha256": "052c29a9edd0a57c33cb134b687a1c21b22a09a4d887539a902618ead2327788"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_surprise.webp.b64",
+     "bytes": 49168,
+     "sha256": "b2e71cba445e409b17f214e71abcba30031e4608a294eb9f396a698b242d0561"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_fear.webp.b64",
+     "bytes": 48998,
+     "sha256": "6d217b7674b734cda89b018c77e0cc009c77c1500be4d3b2cdd2e6f99fbd66e7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_anger.webp.b64",
+     "bytes": 49238,
+     "sha256": "f0c77c7921297974934cc82ba284588b9cb8b2a805c98d8602cec1613700ae38"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_sadness.webp.b64",
+     "bytes": 47704,
+     "sha256": "d6f0fecaadbefd80a22118ec9dde4b64149f5636f6cae80a31943e63e0aaffbc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_thinking.webp.b64",
+     "bytes": 45364,
+     "sha256": "e32f9bb08a3bf1a991c4f759059db665d4f88ff3d9e12670488af8dccfb48884"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_tired.webp.b64",
+     "bytes": 47674,
+     "sha256": "eae337f9d8817571cc8fd19ec2957d4933d1f71975f74e100a21f93e6109d27f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_gratitude.webp.b64",
+     "bytes": 48262,
+     "sha256": "5483fafa2c62c87fad8bc774e12a8089f1758595a0231faa727012b5299b03f0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/cyber_zack_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__cyber_zack_adult_determination.webp.b64",
+     "bytes": 46374,
+     "sha256": "a7606f7d1e5d3935e4e8212cf1da67a2d51a492d29535802642a208b85138191"
     }
    ]
   },
@@ -2013,6 +2913,186 @@
      "remote": "assets__images__avatars__age__nova_elena_adult.webp.b64",
      "bytes": 60776,
      "sha256": "e0777a8dae936433273c384e7005ed21dc8d730885f7df7af4f0cf9b39d5aad7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_joy.webp.b64",
+     "bytes": 79702,
+     "sha256": "599360e15976c4227f10b819a30b6304023bad0f41cf26331b8d179001837d14"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_pride.webp.b64",
+     "bytes": 77828,
+     "sha256": "73ad9481f038dd9de312edaf76fa15772cb882969b90b4aaf211294eea7c0779"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_surprise.webp.b64",
+     "bytes": 79352,
+     "sha256": "5a9cd2df83fcebbb3fc39e0134b9be27dea0e6c079292c3d3b49245f4225b36a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_fear.webp.b64",
+     "bytes": 80070,
+     "sha256": "5b7dfce60f823b73ec0e478c1eb278a894854110343819e7e7f3ac45f17ce76d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_anger.webp.b64",
+     "bytes": 81148,
+     "sha256": "283936ce3677db5ee9a706f120974920a106d3ce17643fcdc30b9c0c5397f08d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_sadness.webp.b64",
+     "bytes": 80910,
+     "sha256": "d9516721a34b389b8f462924fd7813511c9f6acdf49831ae7c93bdd43f49be7b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_thinking.webp.b64",
+     "bytes": 78664,
+     "sha256": "b5edebd63f64731e9a099a10d384dd36b2b1cea2d3ff315dbe5bd6a518478c68"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_tired.webp.b64",
+     "bytes": 80314,
+     "sha256": "62262a8fb41aa159364c465f485fe5b76845fa5e468b7ccdabe0091769ecb771"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_gratitude.webp.b64",
+     "bytes": 77788,
+     "sha256": "945c54bd5181fd8f94e216281f9164903a1d6593d431eb0ee3ca9c5da4101a7e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_teen_determination.webp.b64",
+     "bytes": 83454,
+     "sha256": "8c7da67916cae527a8a5f5681f2c5d4dec9ede1ecad6545232f58418ac13c5bf"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_joy.webp.b64",
+     "bytes": 64744,
+     "sha256": "67dcd7e5d586239414a58736a0ab98dd5b33b01e2fb751f726d945cc4a2f2dcc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_pride.webp.b64",
+     "bytes": 62732,
+     "sha256": "9fbcfc07d67fcb5ff13c5f214926cd586566af0de0ad99acd1ecc593b0aec806"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_surprise.webp.b64",
+     "bytes": 63738,
+     "sha256": "9988cf956b16511e893b83d65f81e8c1d71434d527d28b1703e9e6dece1959f3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_fear.webp.b64",
+     "bytes": 65720,
+     "sha256": "768ad286d65f8764fdfed616ac14c2e29cc6e01ceb6e97a792325516fadc0a42"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_anger.webp.b64",
+     "bytes": 66574,
+     "sha256": "bf26d2e7c83c61bbde2ca5af7277d74ba2d63e3107681f709d0e7fb6d045cb33"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_sadness.webp.b64",
+     "bytes": 65510,
+     "sha256": "d5421b7a81755b293fc359c0481ff05c98821f80e5e89ee9ff79a1178f6f4ec3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_thinking.webp.b64",
+     "bytes": 65324,
+     "sha256": "dd97731ac68de6303fdf9065ca852f60132bae82fe93fa5d411ec34c5b2ab9a5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_tired.webp.b64",
+     "bytes": 64002,
+     "sha256": "534517406cc6b37cbac38796bcfb7769ac77493bccbfcb53215d5a84a20b07cd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_gratitude.webp.b64",
+     "bytes": 64670,
+     "sha256": "183b2d9c9a98033fb297d3d7824476132fcfbe02290c6022659eb6b1940f6f63"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_young_determination.webp.b64",
+     "bytes": 68424,
+     "sha256": "8009393a4fd1c7ad564451167e6c7236394184daaab3e3e3f17504758bf178b7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_joy.webp.b64",
+     "bytes": 77602,
+     "sha256": "67e6287cbd95af0d0b5587ef0466b86860fffdbbf4b9b8de8412af8b396e5414"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_pride.webp.b64",
+     "bytes": 79168,
+     "sha256": "79b629dde62bd5de0cdd4bd31204254e36eba505192fe7763053284d2586bdde"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_surprise.webp.b64",
+     "bytes": 78360,
+     "sha256": "6053d241bae9e6dfd358d110f1de0d4374646edb7f0e7f30cb3f1b1021857994"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_fear.webp.b64",
+     "bytes": 80860,
+     "sha256": "eab48d4f7212d53cf554f629e0e945a9673d1afc48c4e0eeab0f7574417bfbcc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_anger.webp.b64",
+     "bytes": 81906,
+     "sha256": "504b6a4cff1ad2ab5a5edd1259bc65dfc19b3f1d80ea495b15631e3c02400c27"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_sadness.webp.b64",
+     "bytes": 79976,
+     "sha256": "25e11eac4f726ac64969da86a5a3d1c89307d673099d31a0315f64fff7243487"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_thinking.webp.b64",
+     "bytes": 79232,
+     "sha256": "545e499be914452fdc91c7466be7f6dc5c0cb9524a01c82264af49ca67d51cc8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_tired.webp.b64",
+     "bytes": 76746,
+     "sha256": "e29302e58a3b4ad19cc60f9b9dd9b5d01bcea888fb84ac8188be64f0334b85e5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_gratitude.webp.b64",
+     "bytes": 79622,
+     "sha256": "1d9a9f49f26d5e51130a267e7bb503db9d4b784eb332c15f0141ac2f534eeb26"
+    },
+    {
+     "path": "assets/images/avatars/emotion/nova_elena_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__nova_elena_adult_determination.webp.b64",
+     "bytes": 82512,
+     "sha256": "3f367c069ed97bc31104ff4bda491805b6a5bf63b2401a0bea0b517ea4b1b9d8"
     }
    ]
   },
@@ -2074,6 +3154,186 @@
      "remote": "assets__images__avatars__age__quantum_drake_adult.webp.b64",
      "bytes": 44710,
      "sha256": "8a873f937d54141055c7e82170ce4a10e3cea26db106848876c24ff6ccafe6e6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_joy.webp.b64",
+     "bytes": 47360,
+     "sha256": "8dda2beb62811aca922f6d1194de3f54d8877e42803cb37b8f1af4b1a61bdc67"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_pride.webp.b64",
+     "bytes": 46162,
+     "sha256": "364001d1df060aae615d6db71251d5daad5d5b660d5efccf10f81e3fd3d3d5dd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_surprise.webp.b64",
+     "bytes": 46546,
+     "sha256": "f1abe907e4a7c682880c1d2c13157b2a3057c17a8bf39a8f1d810ddbae0dfffe"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_fear.webp.b64",
+     "bytes": 48762,
+     "sha256": "081636acc3a2689aecb5ccb6e66463c7d4c9629dd50e30754e257c7436085c37"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_anger.webp.b64",
+     "bytes": 48836,
+     "sha256": "f11be9e0ff34e3fda5a636ab9827a53eb639c431abfd1ab4657f89efc2ac9cbb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_sadness.webp.b64",
+     "bytes": 47544,
+     "sha256": "088f58838481834ca9367521ea2dc86ef13aaf71b56a4f6eddbd72b40508f63e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_thinking.webp.b64",
+     "bytes": 47204,
+     "sha256": "276e49b252afe73c090e495fc48d402b012f758e6190a06ee43a7c0225505c52"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_tired.webp.b64",
+     "bytes": 46040,
+     "sha256": "fe0101d2ed3d8d2055d3b3a313a78a7d7acd763d891350069e40a88ba8570ace"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_gratitude.webp.b64",
+     "bytes": 47474,
+     "sha256": "a050bf2cdba5bfe276d6eda9bde6ae06d5450592a9db1362bb1e59197345c541"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_teen_determination.webp.b64",
+     "bytes": 48240,
+     "sha256": "5384d6f1ca8c7b548ce387a7a8d07e07ed1396bb1a697816851ac3ae576d8855"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_joy.webp.b64",
+     "bytes": 48384,
+     "sha256": "ce8d1feea2989ebd4b32f8b76b1ba8023f7b50d1bf983f378519fccd4be612ce"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_pride.webp.b64",
+     "bytes": 46130,
+     "sha256": "e0716e68f1a92cef7d64d110fd825256ef8c72cd10ccddd17148e1a97b6bc68b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_surprise.webp.b64",
+     "bytes": 46486,
+     "sha256": "7dee0b6d7584c6be37032ea9f52e4e8ed94045d37bcbe66e9f2b781788887533"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_fear.webp.b64",
+     "bytes": 48786,
+     "sha256": "cbeb26db55b71a7c12c1fe8084f7d1cc8ba5c8efba88cfbd66c422247e0fed71"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_anger.webp.b64",
+     "bytes": 49176,
+     "sha256": "e13c04afd7455db75a1320f6307e53f091fb934b4a441ac61e89a5bde76fd0ac"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_sadness.webp.b64",
+     "bytes": 47710,
+     "sha256": "829fa43be36ceab6b3b287e1ea59f669d4b7b3eb272faa5bce211fa1c79a50ee"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_thinking.webp.b64",
+     "bytes": 46862,
+     "sha256": "527eec9ac7ee6d1ce6648e2b84e5156b23db61c0739076571dbaa5cdc78103f9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_tired.webp.b64",
+     "bytes": 49328,
+     "sha256": "d2e2de7f0b3589006436ca774bac2abdd5d5a3b3fd89a3480dc400f3865432ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_gratitude.webp.b64",
+     "bytes": 49210,
+     "sha256": "379eb91f5cdb000cc8300a10ba8a04e97e37a6820e2e34bd25bb7b18ced8e1fa"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_young_determination.webp.b64",
+     "bytes": 50204,
+     "sha256": "48dc7c4f8bd39c36a40dec0af036b7ba66993df52a53a4cf7f8e365162445367"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_joy.webp.b64",
+     "bytes": 50324,
+     "sha256": "6401b2ca68c2c8902654230d32297ead4d333e3a485a084b4cacb3b1da81655f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_pride.webp.b64",
+     "bytes": 49482,
+     "sha256": "33774f4e66b1c6346a147c5cbfe039493fed2ce908a1568f3bc7bb05234dfaf2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_surprise.webp.b64",
+     "bytes": 49850,
+     "sha256": "f3f8dccf5143d4d00b70a9dd8a5bb8189b84c3023a30b1e893b133a842d3a7b9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_fear.webp.b64",
+     "bytes": 53310,
+     "sha256": "ed3f95dd1da6b4146447a97627d1c8f81490b9a5de21dd75db3fab33173e205a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_anger.webp.b64",
+     "bytes": 51168,
+     "sha256": "32c0d02a60a766da9d9da3510935697f35e8da2d119ad9214d5bad6522432355"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_sadness.webp.b64",
+     "bytes": 51068,
+     "sha256": "e33c39dbb78aa70f5d54a97af186377c9f70f7c720836e0e081a5f09a77ec726"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_thinking.webp.b64",
+     "bytes": 49456,
+     "sha256": "9a0f1a8c113bbfe47886a25af57c4e26f3416039baa10da1f8b1e5813b411237"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_tired.webp.b64",
+     "bytes": 49218,
+     "sha256": "50ed8008ba283946f157df3a02a5136f6c3b30fffb5e154940dd7be781a1bd35"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_gratitude.webp.b64",
+     "bytes": 50648,
+     "sha256": "5fd606c5c50c73502ae81f6cb63ea7e56ec582cb630af0c8b256fd88faac0d8f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/quantum_drake_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__quantum_drake_adult_determination.webp.b64",
+     "bytes": 51532,
+     "sha256": "837a1450775ba30af50219cef8007954be1c30b2c71ee3c0143c92dd7702afaf"
     }
    ]
   },
@@ -2135,6 +3395,186 @@
      "remote": "assets__images__avatars__age__crystal_seraph_adult.webp.b64",
      "bytes": 61288,
      "sha256": "5ce0db47e503fc6d8092383b069e524c2e120e3c8587fa95208c923e5dbefed5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_joy.webp.b64",
+     "bytes": 59130,
+     "sha256": "42a60129747af19a86426c2adb2a1a9265c93065d0fa77a28296edb32683af27"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_pride.webp.b64",
+     "bytes": 59584,
+     "sha256": "5e8908513ffd8ce68584d1c35212adda66a93a71fb4d42f1818604da4e97e749"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_surprise.webp.b64",
+     "bytes": 58864,
+     "sha256": "a78a015a57f672b6e882c71aab5acd0e5a7dd55ee75426a214cb872374f20fea"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_fear.webp.b64",
+     "bytes": 60020,
+     "sha256": "15e58eae7a32c9ab6a743789bd701959b1a40bd1a148713ca367da07e09906fd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_anger.webp.b64",
+     "bytes": 61694,
+     "sha256": "524d77c6a31c0c9b386ea42a49baacc9834377bbfd48aa88545dc8522a00ad96"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_sadness.webp.b64",
+     "bytes": 61768,
+     "sha256": "fd380afe6576cadec66558f35c915dbfe8ceec067db98ec755cc429450672ee3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_thinking.webp.b64",
+     "bytes": 62834,
+     "sha256": "5ac602c937d49b811c4e5f79b331fb1e305cd80b65cfad4f9cb6e8bc737020df"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_tired.webp.b64",
+     "bytes": 61288,
+     "sha256": "93a8012bdcfbbfc1942b6e69bd64e546759053262fb3f0890f77ea7dc4e6179b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_gratitude.webp.b64",
+     "bytes": 60934,
+     "sha256": "e8576cf3b532a0e74df0b03396351b82c86c5c4155fedb665e488397dad8b18f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_teen_determination.webp.b64",
+     "bytes": 62312,
+     "sha256": "796014aa299872a20ac00a184c77b4baa773bd0a54afa12744426509f7bfe251"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_joy.webp.b64",
+     "bytes": 68184,
+     "sha256": "48ad1a2026fdbc24b768114b993106a33eb876b1bcfc87b033e1c88d1e052e9b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_pride.webp.b64",
+     "bytes": 67324,
+     "sha256": "faf7a111876d727170a51817b7350e9dde4f08baf8e7ebfeaac806d557bd0c08"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_surprise.webp.b64",
+     "bytes": 65338,
+     "sha256": "01f44aa1c97480064ced4de6ce9c45a3ec9c6456bb564593a2fe7588d6e87557"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_fear.webp.b64",
+     "bytes": 69220,
+     "sha256": "6a6e9edce3fb789f860d50432411c4348c64df5f8f9ac0b4f695667f768a44a9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_anger.webp.b64",
+     "bytes": 69518,
+     "sha256": "0c3eabd1798cc9e6d3095f405652a078cc54a7cfa3203e7153e623ec793b2ae4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_sadness.webp.b64",
+     "bytes": 65806,
+     "sha256": "1cf4a1e28f388ff3ab7f07b5e52bba0c17a44333a97bed1fe466b4befb14d963"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_thinking.webp.b64",
+     "bytes": 67088,
+     "sha256": "410809e7d66a7dd80ef256f2382c584e5129db82278627afd273e325c4404274"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_tired.webp.b64",
+     "bytes": 66270,
+     "sha256": "d250103d501a5b3346f6d772ee3e6a07128c9a67f15ece510e1522529e3371db"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_gratitude.webp.b64",
+     "bytes": 65782,
+     "sha256": "115076a1c92334c22f35f6ea5dc39c17442eaaefb18d5ca21f2800ed58b6760c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_young_determination.webp.b64",
+     "bytes": 66276,
+     "sha256": "e50874fb6e7d6d48420b853468a695ba1fdbfb1e70dc1d9f6430a550463f1b79"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_joy.webp.b64",
+     "bytes": 60118,
+     "sha256": "510dda77116d32b76b92601b38bd05be1ede1da643b4593e76a53a7da2e39c85"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_pride.webp.b64",
+     "bytes": 60028,
+     "sha256": "3af130f948fcbf9c72787b498c8c7a87fcdce80fdc78daca9a672c159ee71b27"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_surprise.webp.b64",
+     "bytes": 62400,
+     "sha256": "4e0559404130b0bfde0e8044866cb704b6a586a079c32b4af9245ed76fc838e1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_fear.webp.b64",
+     "bytes": 60680,
+     "sha256": "5cb9f562e8b0d83aa61532bb2c6bad57ce6400d9a6ff243a3f5cb71671c43209"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_anger.webp.b64",
+     "bytes": 63932,
+     "sha256": "ea48933bcf8501e2b191855385317ed41bd79fd1c73134a7458b81e956a45580"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_sadness.webp.b64",
+     "bytes": 62802,
+     "sha256": "2480ae085b437a89dd258369f8cf129caf9e07444ae0341ea4be0bea5e44eba0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_thinking.webp.b64",
+     "bytes": 62686,
+     "sha256": "1527312b76966bb1e43cc9e320619adf98a799de638e2caf9d4d4ac4370ae70d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_tired.webp.b64",
+     "bytes": 63224,
+     "sha256": "69fac3c12528e627d67ce4e14b7af251413fc9ef10282d98d0e86549410ed335"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_gratitude.webp.b64",
+     "bytes": 61740,
+     "sha256": "c8110567d3f0f0fbecf232e18b54b1d00976e31f2dfda7ef5772ba1bb628cd38"
+    },
+    {
+     "path": "assets/images/avatars/emotion/crystal_seraph_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__crystal_seraph_adult_determination.webp.b64",
+     "bytes": 64398,
+     "sha256": "2e8ea17e4b35c2adf9c778a312f20b6d9d2fc8529998eb6c0d7c09774816ea81"
     }
    ]
   },
@@ -2196,6 +3636,186 @@
      "remote": "assets__images__avatars__age__solar_archmage_adult.webp.b64",
      "bytes": 73874,
      "sha256": "17b2e2fb9bd75711a1441df6f7796c7de1f986034eb9ab1b32066de14b563e41"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_joy.webp.b64",
+     "bytes": 60476,
+     "sha256": "fc0345b71a7bebc9fded4400a1087ec7254ed08255e593504cc9816ac4d1f813"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_pride.webp.b64",
+     "bytes": 55250,
+     "sha256": "22d0e5f8fb5a8ad73d913bcbf6cb0071adb13bb24a515fa36b31af49d8cb303e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_surprise.webp.b64",
+     "bytes": 56150,
+     "sha256": "b5d176f78337fa67135c079daadc57c388e7703a13313f6f42a7e9ea32f4a854"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_fear.webp.b64",
+     "bytes": 56192,
+     "sha256": "ddb083065df139baa9b9f710adcf329eecc9fd59acc8ee6aeb74d79336c5637e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_anger.webp.b64",
+     "bytes": 55820,
+     "sha256": "6f8fb689d3de7dfe7a67dc0cb74798d88d3045ba082b6ea3c0155e46e3433c2d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_sadness.webp.b64",
+     "bytes": 51924,
+     "sha256": "b060e7480a500cf15002420165f0887c1b98b5120bef928ea1e1b512ce5613c2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_thinking.webp.b64",
+     "bytes": 52252,
+     "sha256": "d05b8097489c8e86a16979d94c7c333570f20466049eb5267389f0a3cee98d73"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_tired.webp.b64",
+     "bytes": 53602,
+     "sha256": "8565d6d77b344c860145ce206b2137652777718c9de7b9d6cac3187558d46416"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_gratitude.webp.b64",
+     "bytes": 51764,
+     "sha256": "659b32a67701bf68b4ed0d2990a09c74d722cae83ec0f1fe95fd140eab8df1c8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_teen_determination.webp.b64",
+     "bytes": 55914,
+     "sha256": "a1028f1cd5fff8bfedfb27faaceb3bdc24235f76a5c88e4942d9fc8e605ca0bc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_joy.webp.b64",
+     "bytes": 61724,
+     "sha256": "ec2638fd775f25fefc2031fd59e8e20b5fd6730cc73ed5a21c65bc0883dd81c2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_pride.webp.b64",
+     "bytes": 54204,
+     "sha256": "aed6ea2f8f1a35e6f80f56342fce0a37058ecf6aff7028fd065f35d846fb8d22"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_surprise.webp.b64",
+     "bytes": 55466,
+     "sha256": "0199d1e700f9e48aad72df733adacd878231ddabe407ee6dd941e29a4703ecff"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_fear.webp.b64",
+     "bytes": 55038,
+     "sha256": "a19eeff8ff8065a83631617d44be8b40ca9648b764d46569a6908745fb7adffa"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_anger.webp.b64",
+     "bytes": 55342,
+     "sha256": "0e7daa9fc2c76da1cc1954cf32ecc4a9f2547fa4a7b4f24d3003bfb66a2d8abb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_sadness.webp.b64",
+     "bytes": 53856,
+     "sha256": "072738b526f77b40b68bf913b4c7a1c682ca78d7baa9a2f6102a7b3b43f67f55"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_thinking.webp.b64",
+     "bytes": 53122,
+     "sha256": "fb13caf6164578bb93b11219327e3220a042a12a31052c63a2331bbbc09b203d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_tired.webp.b64",
+     "bytes": 54770,
+     "sha256": "77fba7f77f867d3f95d569114cfe92b7ba5937f35d73ca6b4dd8afacb5f48f37"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_gratitude.webp.b64",
+     "bytes": 56004,
+     "sha256": "2fb6737136fca038602ee755f89f54a6ec8318a6cbebd08c4d4fce257823317f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_young_determination.webp.b64",
+     "bytes": 60394,
+     "sha256": "26597647c4d073b232cffba529f25deda84a3d61625ad232ef4cfdfc903ef0ed"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_joy.webp.b64",
+     "bytes": 62426,
+     "sha256": "86b1bfe526dd2b75471bfd1b83779ea513ead889f8ebf70523a6e0cd6a6ceb40"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_pride.webp.b64",
+     "bytes": 53612,
+     "sha256": "38dc0d13fc2d6e5a74fbafbf1c64ac176eadd811de101a8a6e05b3bcb71d6259"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_surprise.webp.b64",
+     "bytes": 54948,
+     "sha256": "32d2d4bc595495d07e89ddae39b479fe6ca70351524e4059f9d714c3c10b4c45"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_fear.webp.b64",
+     "bytes": 55088,
+     "sha256": "2080b27846e95d3b9b94f8e257e2ac324396586b7abc5c39ded1808bb6a40e19"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_anger.webp.b64",
+     "bytes": 56036,
+     "sha256": "483480fcdde22006551c88918463d96dd562e5700108fcdeaa59f8d52ab05396"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_sadness.webp.b64",
+     "bytes": 53176,
+     "sha256": "014e557df9a6a177414754bf893d32ce1a7574c9c19751f6a823053b5b46885e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_thinking.webp.b64",
+     "bytes": 54638,
+     "sha256": "916bc4f6f46d28c95c7d72f8122b4509d6d108af720563a6727b7b6400d66a5d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_tired.webp.b64",
+     "bytes": 56344,
+     "sha256": "26e9940d417e5a6df0cb5d38415a6b43a1593a7cb6f1bec56fa70d1e0d6bbb52"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_gratitude.webp.b64",
+     "bytes": 55336,
+     "sha256": "0de47e3caae1b606919bddf50e52a7cef42a2b942b3af0e65a97ce4f4867a48e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/solar_archmage_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__solar_archmage_adult_determination.webp.b64",
+     "bytes": 58348,
+     "sha256": "6bc9e3112f62ef98b0b2aed73dbb26959f4fd024366a0a93dd0a7a180a64e171"
     }
    ]
   },
@@ -2257,6 +3877,186 @@
      "remote": "assets__images__avatars__age__orion_heir_adult.webp.b64",
      "bytes": 63428,
      "sha256": "c9259c3ac15727a496834775302674a1afb5734e251c26432d960b29020e3415"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_joy.webp.b64",
+     "bytes": 59018,
+     "sha256": "cb861ae82736c62c31ea1f5d4dcea7a3e1d4bde72cd3095be55a2b9dbeecd762"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_pride.webp.b64",
+     "bytes": 56206,
+     "sha256": "2c05fedd0716036c744244ff084edbea7401a889d15a6ebe7cb707cfa85143bc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_surprise.webp.b64",
+     "bytes": 57002,
+     "sha256": "3f033af450c0aca5f4c228dceed2fba716ead9bf19c9ebcbdc13201154ce0e44"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_fear.webp.b64",
+     "bytes": 58146,
+     "sha256": "68fb208d36e563c06d08cf3e258e46bed0054d2912d6ce87475a620354c9008d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_anger.webp.b64",
+     "bytes": 62774,
+     "sha256": "8703c8491ada56dc3995affbcbad3ab1f93be114ddc5b3f05f9129c2e62f1570"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_sadness.webp.b64",
+     "bytes": 57184,
+     "sha256": "6032a9056c67fc4a3f5587facc888a1d0591ac2637858f044d24e4d970aa027d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_thinking.webp.b64",
+     "bytes": 52374,
+     "sha256": "dbba79056899c824382fdb9dc8d2ae32ba6594115c4c80e6b12a71d677a04397"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_tired.webp.b64",
+     "bytes": 54224,
+     "sha256": "639fa1dd68dd93c2f09e76f0e3e81dbc75f31c1c87abb20ef1cc496326d395db"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_gratitude.webp.b64",
+     "bytes": 55268,
+     "sha256": "2d09262363bc47f4b7d930e8c060223b0f2828e27d08c331b0810f47dab4ff6a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_teen_determination.webp.b64",
+     "bytes": 63526,
+     "sha256": "07b8400ce2d733707e57faa937f536652b62dc02c93778f91576266e36cf671c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_joy.webp.b64",
+     "bytes": 67694,
+     "sha256": "831e24dbef7a980edf7ab0f1c1cae12178d641f60fd3bd2b7e8a5ea68fec6059"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_pride.webp.b64",
+     "bytes": 53996,
+     "sha256": "e7e8565a3f1d2503871a9fef5ade3e56c0cedf3d973e8c9e2c4b401a4a78b1a3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_surprise.webp.b64",
+     "bytes": 57246,
+     "sha256": "685f4d5aff880ee4d1a241cb82f97c680cc7ba0a47b8ac81a44a6bbb9bff5423"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_fear.webp.b64",
+     "bytes": 61992,
+     "sha256": "7de18a85fe818647fb0e0ca21024c436d5179b2b6f1298b2f12e4223182f260e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_anger.webp.b64",
+     "bytes": 60384,
+     "sha256": "365bca79be63c94c446a83d1e7ed7e2eabb3d8703aafa610f3a4da23483a33b2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_sadness.webp.b64",
+     "bytes": 54256,
+     "sha256": "32417721516f4f01142aa4751c7c0931c3b56382e90b2abe2ec94445407ec60b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_thinking.webp.b64",
+     "bytes": 55642,
+     "sha256": "11e9444be89871e9d854a06761a0fef9f959a9cd5815d6910db53922af5bd4ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_tired.webp.b64",
+     "bytes": 56576,
+     "sha256": "23c50433c807bbc47e823542c3970cfd71336250dad54e8d2bab3d607f6e12ad"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_gratitude.webp.b64",
+     "bytes": 54316,
+     "sha256": "716145fca3bde23418af4973c6503423f62ee373798e79c19ad83be6d8845694"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_young_determination.webp.b64",
+     "bytes": 62094,
+     "sha256": "69e93daafd8c092dd63b1b37f8f4aa04f0c569a1563693e97e9f4a39338a9c40"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_joy.webp.b64",
+     "bytes": 58388,
+     "sha256": "94f44fc32a82647b9683c34fb96c9ee63c90269e853325fbd1700f5ff16dea9c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_pride.webp.b64",
+     "bytes": 58052,
+     "sha256": "98471ef48329c3393c74b3c354d38ee7a7cb2d14e970ed1348ac40b728299369"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_surprise.webp.b64",
+     "bytes": 59054,
+     "sha256": "bc0fc56fb465da1d46eb9bd1ef79fd58711f97652ca9b9059e834ca9d94541a2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_fear.webp.b64",
+     "bytes": 61578,
+     "sha256": "1675972c8e06250ce3517a6ad532fb249b6d44e52e28295dee7fa0b0823fdffc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_anger.webp.b64",
+     "bytes": 58850,
+     "sha256": "1713d671d78323aee760a3c3b2a776eea6b0fa787a9befd7bc4244e4ab80c6c1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_sadness.webp.b64",
+     "bytes": 57978,
+     "sha256": "3d87ae0f12e3a95f734e1b7f23b130ccbf5875248c91a59820abfdc3077b5c07"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_thinking.webp.b64",
+     "bytes": 55036,
+     "sha256": "0a34715b26cf9292febb1d8b898be0001dcb4acd051ab713e9c04536fdf4c8d8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_tired.webp.b64",
+     "bytes": 58712,
+     "sha256": "663f3a98ed121dcd07335ed71ff7402d2058be15f44f9ec8726008cd8800a4fa"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_gratitude.webp.b64",
+     "bytes": 55588,
+     "sha256": "86b1577d251133dd5fc288769c2ce03706dc5935bbe9817e2910b62a6b50168a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/orion_heir_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__orion_heir_adult_determination.webp.b64",
+     "bytes": 60274,
+     "sha256": "c6282ddd40931639e2229b6d80fa9b8486ddb4230bb9037f181fec1cdb39111c"
     }
    ]
   },
@@ -2324,6 +4124,186 @@
      "remote": "assets__images__avatars__age__balloon_pilot_finn_adult.webp.b64",
      "bytes": 57786,
      "sha256": "45ed37e495b9acd5e328afc079de89e82ca8026e2e822fa6683ff9bfe9eaabb4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_joy.webp.b64",
+     "bytes": 53974,
+     "sha256": "78366dea33593c5d42e0c29cf46eeb49bce0072f27697913bf4d5ce87858baec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_pride.webp.b64",
+     "bytes": 53844,
+     "sha256": "3144811381292d59c45cb7a94ff7aa5ea800a61744863bf923b01ea9458f2e5e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_surprise.webp.b64",
+     "bytes": 55906,
+     "sha256": "94b4f308ff3227886073a9f0c193296be422fb8aa3642a8a27d45d5131c6cacf"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_fear.webp.b64",
+     "bytes": 56576,
+     "sha256": "5065397c7ea15af4b1b23a62baedac18f49bdb3b2d6f11d839830cf3bd3ed4a0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_anger.webp.b64",
+     "bytes": 58566,
+     "sha256": "f0f984948dd77728bd8bb074b8a723cf2f1281910b1da2af340ae536c7c3578b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_sadness.webp.b64",
+     "bytes": 54304,
+     "sha256": "83997a058be206291422ecd6f66408d5f58491761ee3863e6da5b71636b1d6fe"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_thinking.webp.b64",
+     "bytes": 53582,
+     "sha256": "867273ed95d10ed6837b4ef494c8242ad2a666a4980dc21de1cb58d82a1ec758"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_tired.webp.b64",
+     "bytes": 53102,
+     "sha256": "984c213a4aeb332b1df459cf80c18742317f5bef7a7a82bb308e7223d93b1365"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_gratitude.webp.b64",
+     "bytes": 53198,
+     "sha256": "7d100b8f6a6d130a8787d5c78a5ad87cbfcf0da1ac4c90f6d019d6a609a74b44"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_teen_determination.webp.b64",
+     "bytes": 59632,
+     "sha256": "e534572b2a1bb7494cae4ecc2368f5a6c323f3f88ad808b0d674b6dc54f2033d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_joy.webp.b64",
+     "bytes": 51698,
+     "sha256": "f5ce8c43e7870345496fb1b3d654317fe3404de8d23c77b0d1349909363e27d4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_pride.webp.b64",
+     "bytes": 50166,
+     "sha256": "c078179864445bcb64339ad84281b126eb3ab767dbbd132b6527c67ccde82319"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_surprise.webp.b64",
+     "bytes": 55178,
+     "sha256": "8c20beaa483fcea82e87c786372b2e311c174166a37f77127e7ac4d16aa2dcd5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_fear.webp.b64",
+     "bytes": 53784,
+     "sha256": "b366952d76f7388d7975708b117e0ad83816e2494195504262e6a428bf052b37"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_anger.webp.b64",
+     "bytes": 53830,
+     "sha256": "3a5f4a049b76d70dd69060582f0efb460388ca1ee83b8dab1680ac10c9708b78"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_sadness.webp.b64",
+     "bytes": 52932,
+     "sha256": "8d99b72657638ae92848f1a49936f952684ede477c2ff83bafbd1762964f4674"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_thinking.webp.b64",
+     "bytes": 52524,
+     "sha256": "41a86a6076b2c271a03d27294a1f183f57bc061444793f57fa0e137a284c929a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_tired.webp.b64",
+     "bytes": 51972,
+     "sha256": "19030fa026bb5b82849154b454379a64969216ca28cc09d05bf68b7d5fe744ff"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_gratitude.webp.b64",
+     "bytes": 52348,
+     "sha256": "728c614fbf6ac6603fbbe7c75e2e88c5acac8dc59d849cffd355e26fd1da7851"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_young_determination.webp.b64",
+     "bytes": 56600,
+     "sha256": "8a2f7d60124f1e730f67aec779536083db8244c1c00e80f10657888db481abf8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_joy.webp.b64",
+     "bytes": 54662,
+     "sha256": "107ad916c803cf4019bd88260b46917db00a5d57464510719d9f8372d1b4eda2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_pride.webp.b64",
+     "bytes": 53148,
+     "sha256": "39d313a4fefbb3ecb98265ed879e9eca3762df803292b668724a13db755f6c5f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_surprise.webp.b64",
+     "bytes": 54484,
+     "sha256": "9e29730afb05bfa1f90970aaeaca8e8e89239cd663de200e79238decbeca5870"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_fear.webp.b64",
+     "bytes": 54302,
+     "sha256": "b0c753d6cd8e824079c3e03c9e74e72b09f7c2bc29ccb718567f8c49c4608556"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_anger.webp.b64",
+     "bytes": 54376,
+     "sha256": "f1264d5b32ab780628073d2e380be7d87c72554e1246aace5ad60803de058c6f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_sadness.webp.b64",
+     "bytes": 52318,
+     "sha256": "213061afdef47f8880e67e28576a7153a15e721ee97a4417d307c3f577b7e53d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_thinking.webp.b64",
+     "bytes": 53834,
+     "sha256": "19131fb02d5815a3accb7be0daccec28aca97ce3f46dc75b8d61525dd453b591"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_tired.webp.b64",
+     "bytes": 51184,
+     "sha256": "728bec2544d83c11fc537631fe0955f55ecea298bf56928e7240997914d496ee"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_gratitude.webp.b64",
+     "bytes": 52674,
+     "sha256": "09b5807164c25d903a0a8513793defb601e79fd8962c54507adaea84f6d2aa71"
+    },
+    {
+     "path": "assets/images/avatars/emotion/balloon_pilot_finn_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_determination.webp.b64",
+     "bytes": 55910,
+     "sha256": "aa19f7666ff6922eb360ddaf6cdec13e336bff7bbf99af8ab2a284a1a70a2018"
     }
    ]
   },
@@ -2391,6 +4371,186 @@
      "remote": "assets__images__avatars__age__chef_amara_adult.webp.b64",
      "bytes": 50498,
      "sha256": "a85c36f2f1dd18f5c8e98d3622dcaa81ab27f6079e99bd037bb72a12ae427305"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_joy.webp.b64",
+     "bytes": 32620,
+     "sha256": "be9d824029976bc336a7d5162c7da4eb7542a967e05d09657502ff6f043a17c0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_pride.webp.b64",
+     "bytes": 30896,
+     "sha256": "d5154f07d17e50c0d5201eee9f2a8c761d97a02f0542d6618702ff860e68fd06"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_surprise.webp.b64",
+     "bytes": 32874,
+     "sha256": "a70bc6e99adb494162bdfbff5c62a93d58a2077c7848c77f08993ad6ecd589e4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_fear.webp.b64",
+     "bytes": 37050,
+     "sha256": "cfd0dfda68254c9ed249b60048bdd06d27ede5152702b40e88eb2d0e95514865"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_anger.webp.b64",
+     "bytes": 34712,
+     "sha256": "7d7dbd0023dcbd305d6ef6b8b40ac5ae7acc90d93a7636ee6a75b5ced6b9a5ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_sadness.webp.b64",
+     "bytes": 33870,
+     "sha256": "12aa9963cb5104900ce9aa3bcfce90fa103452083bb92feda04dbdda9c2e1938"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_thinking.webp.b64",
+     "bytes": 32744,
+     "sha256": "73c78a1e881938ef54ff3a6c6c062977f728dd26feb287c4e62ec13234e8610d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_tired.webp.b64",
+     "bytes": 33138,
+     "sha256": "4932e8711c4c3be4d1bf827aabe4317be8cc230e8cf0f9f09c44a051ab61d15a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_gratitude.webp.b64",
+     "bytes": 34654,
+     "sha256": "7e1db1f65fa9e6150e16479813c523ee2def36672c53576d0187800c753ff2ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_teen_determination.webp.b64",
+     "bytes": 36950,
+     "sha256": "2e5e72dbf51596e84fc9a7a7cd46001dc67aaa493f6ebed601d8fcdb27b8143b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_joy.webp.b64",
+     "bytes": 37100,
+     "sha256": "cca878289ca0f1b4d3ac0d1d684eb7c44276149120c38a075b4084bc28a724e4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_pride.webp.b64",
+     "bytes": 31612,
+     "sha256": "b51789d200969449d7042f3012993edd283c78e3ac9834be198d287f1032547f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_surprise.webp.b64",
+     "bytes": 34270,
+     "sha256": "b3ca6cdb02471ad51f91a2c7f1827e8936e97d604ae950d9afe8a214e7943d92"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_fear.webp.b64",
+     "bytes": 36696,
+     "sha256": "7d50ee9862763f84a160f096413201870fa406bd23893fd53a0c4969fd10be90"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_anger.webp.b64",
+     "bytes": 35928,
+     "sha256": "f63ffb86dceb5b6d34cb7cabc6e11eeaf08d3cf833441ac03413ee0c304db636"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_sadness.webp.b64",
+     "bytes": 32156,
+     "sha256": "5b55d0c7fe7db961bc55a0d2e4ecbfe1f096309fc2d857e373ef7d9ce788a99b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_thinking.webp.b64",
+     "bytes": 32238,
+     "sha256": "60a428a9c008650828fab40101c61c52379a8e1adb24ea04e59f90b5893854a4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_tired.webp.b64",
+     "bytes": 33284,
+     "sha256": "f15f69333f76242dc6da7f526c6fc454189a150add15b11451c8ad42149b54be"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_gratitude.webp.b64",
+     "bytes": 33768,
+     "sha256": "43fdca9d5ce28f8482a63d51a3e9a617f5bba55bbf4a145adc9a669c8971ed01"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_young_determination.webp.b64",
+     "bytes": 36114,
+     "sha256": "89d6467f809ba42b609e34f28ed10ead6e07ec32665b817f4e3c3d7f42bf1a8a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_joy.webp.b64",
+     "bytes": 34324,
+     "sha256": "e704a78e64a1ef7ed55239827f845b97772133fe76272d29f8313693ddf28074"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_pride.webp.b64",
+     "bytes": 31028,
+     "sha256": "f9e7851627359284db02d352a60e7fa38f27bd7351cbabbb0c49caea40114a75"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_surprise.webp.b64",
+     "bytes": 35726,
+     "sha256": "f6a75172ee6d502f328c498ad3a81744570ab1f9b56fbb88ee2f322dbbb7907e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_fear.webp.b64",
+     "bytes": 38358,
+     "sha256": "c68c2ac2dd10ac71bb927febe28efa7eca4c93f994b02b5c931f12e401392a1b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_anger.webp.b64",
+     "bytes": 36480,
+     "sha256": "54a0335bd590a2e9b74d3068353062ca0c6650cb2d88a05d7c4c99c814c76084"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_sadness.webp.b64",
+     "bytes": 35112,
+     "sha256": "55fe151ed2e84f6e3ba7889283ba80b31c015e2dca790bd6e9053d493d7331f7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_thinking.webp.b64",
+     "bytes": 36344,
+     "sha256": "38b0eb73e5219a3c33111b5c6d4d18b81782f97c3f93582e1b974fc019038541"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_tired.webp.b64",
+     "bytes": 36154,
+     "sha256": "9118acd76ebe7f092bbd1c530502b9f528545a17c0f040af015cb32f6e741b08"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_gratitude.webp.b64",
+     "bytes": 35596,
+     "sha256": "2bf59a119d47fabe20052f263935fa316a2675dd1d11752ff48b9b0f524113cd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/chef_amara_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__chef_amara_adult_determination.webp.b64",
+     "bytes": 38482,
+     "sha256": "c3b48b64c3f21268678ea54f845741bb8b73f27a44912865b1fa811d1b404476"
     }
    ]
   },
@@ -2458,6 +4618,186 @@
      "remote": "assets__images__avatars__age__athlete_kenji_adult.webp.b64",
      "bytes": 58702,
      "sha256": "8469d0a8426b748d84e91cf21872b4a960dff268dac68ecae981c8079edbb6dd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_joy.webp.b64",
+     "bytes": 47870,
+     "sha256": "1ad34e34ebe18dd68834b96b9c8ffb959964891192b644f8815c522766008690"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_pride.webp.b64",
+     "bytes": 41662,
+     "sha256": "92c6cdffad1a6978ec6ef34bf0858597cd6a657c9bffc9b89622ce3f4ea2059f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_surprise.webp.b64",
+     "bytes": 45340,
+     "sha256": "88b0d084bb57d5c35313f9e21597b187fed015822d39e34c67ad8b0281a5b72c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_fear.webp.b64",
+     "bytes": 50714,
+     "sha256": "772bb5ac1d401d2a0c19309dd2eb7fe07deb59012b47c7ff40a1466c9fa37e99"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_anger.webp.b64",
+     "bytes": 51402,
+     "sha256": "a86b63d9250d50cfebe6e071ed57dd71b0e22dae28848e5ef646973649025b2b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_sadness.webp.b64",
+     "bytes": 44736,
+     "sha256": "715832d1d7adb3f8cd9eb4df0f0f146135cdacf356a3565707cd33b8aa36aeb7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_thinking.webp.b64",
+     "bytes": 44848,
+     "sha256": "70419b822443aa2dc18dbae2fc2d02db986aacc0df44db55834b82b37a3d5e00"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_tired.webp.b64",
+     "bytes": 48264,
+     "sha256": "8e212282f1ce0c75bba1c1a2c6839b320f4538801192b23935cc8308d7cac0aa"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_gratitude.webp.b64",
+     "bytes": 45772,
+     "sha256": "6156aec8e97864c3d335d6284d3d0743487c21fbbf6ca40253b3985050db0e13"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_teen_determination.webp.b64",
+     "bytes": 46884,
+     "sha256": "17f43424fec59525bef5c740dbe9153700518ccab352ae4335c40cf24be09a86"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_joy.webp.b64",
+     "bytes": 41590,
+     "sha256": "270b3db0fc08e7ce0ec721baab5d4a03d82c66d19acb480aa239e37d5ab23a28"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_pride.webp.b64",
+     "bytes": 41282,
+     "sha256": "17b8cc235bc226b75d2629e5af979e871bf369f6dc5c9ec0216055195622b828"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_surprise.webp.b64",
+     "bytes": 46712,
+     "sha256": "48949e72f156f09484ff66a3e5d467324d1aae77a3c1ca5e76c135933119f9ae"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_fear.webp.b64",
+     "bytes": 50444,
+     "sha256": "636d8e6d18398201802d5bf907971d9846e02f75c07383799079e6914ff32cd9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_anger.webp.b64",
+     "bytes": 49532,
+     "sha256": "cadff8732673542e033a2a20fb7f2d379d65b13dc5ad95e193a806f77462a06b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_sadness.webp.b64",
+     "bytes": 46092,
+     "sha256": "2a8011d200fadaec91a7437f605d00b71291a05ad0407c6d8a1bbee95b160657"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_thinking.webp.b64",
+     "bytes": 45956,
+     "sha256": "1ded388492a6bb515a1ed02fb399ac6b59fc6aff932308d02c5f7ad7893540c6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_tired.webp.b64",
+     "bytes": 46550,
+     "sha256": "f2592b85b7aa0f1363ac3df693a50bd5ebcd27360cbf179e08822f6479fb3f2f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_gratitude.webp.b64",
+     "bytes": 47820,
+     "sha256": "35865a213d32eb7faf54b53b918be6ba060d0eba936ff8f76c08fc2b9fa1b09f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_young_determination.webp.b64",
+     "bytes": 45340,
+     "sha256": "5cf7f48801fa0bb2b3f7923cd291b02ee26ef214f4d0429786732446120f071a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_joy.webp.b64",
+     "bytes": 49924,
+     "sha256": "1f4a599f1d7308f819e101628b3f5dad9812434e9565b251031ed07676601f8f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_pride.webp.b64",
+     "bytes": 46154,
+     "sha256": "fba6a499ef2beaafb5434caa4851d2ddc943c0da9bf7a1fc4257d346b67b68da"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_surprise.webp.b64",
+     "bytes": 49510,
+     "sha256": "f74d4b42aba30c928fa42068c12759aafb1deb655da9353149a56ea47d4ffac6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_fear.webp.b64",
+     "bytes": 51946,
+     "sha256": "088a0d94d20c0e68636383172dc947c80c09a2198d597efa4398fafc78032245"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_anger.webp.b64",
+     "bytes": 51524,
+     "sha256": "0a72ea992536a42e2174175a08961494906f3906bbf5bbedffdcdeb7b75d6d1c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_sadness.webp.b64",
+     "bytes": 43506,
+     "sha256": "657710d516e46a8e5c8bfcc320312ba6b639c82e595274c3313ad15be43b27cc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_thinking.webp.b64",
+     "bytes": 43190,
+     "sha256": "3e23d4aa4231740c87d2773046add0fcadfede8fdc28ef312eb0dbbb1212fb39"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_tired.webp.b64",
+     "bytes": 47316,
+     "sha256": "7a4e40b23ceafc17b3f7c1494f38818f5cc0daa2d4d680768a64576734ef6fc7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_gratitude.webp.b64",
+     "bytes": 48822,
+     "sha256": "53b67797d9c78ef1f7f08648cf2771fbb738b974952cd875fcaedba80b778dde"
+    },
+    {
+     "path": "assets/images/avatars/emotion/athlete_kenji_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__athlete_kenji_adult_determination.webp.b64",
+     "bytes": 48596,
+     "sha256": "255173d40f8500faefc68a31de823c262477df779dde45fa38efe800957bcf3c"
     }
    ]
   },
@@ -2525,6 +4865,186 @@
      "remote": "assets__images__avatars__age__festival_dancer_lia_adult.webp.b64",
      "bytes": 93502,
      "sha256": "b8210d90e19bb0b24f41dfcf245e1e01a9dedf9bec8d53195a79643c6f38d4da"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_joy.webp.b64",
+     "bytes": 82856,
+     "sha256": "1858041bf5415bfda914abfcc7044a5b51b9e6e1d491c7f3563ec9584910002c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_pride.webp.b64",
+     "bytes": 78900,
+     "sha256": "f1ad847c65ba94473a05ae41122fd4505b50d32445f08362bc1e6008beec6767"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_surprise.webp.b64",
+     "bytes": 82346,
+     "sha256": "c8cf9e5773b51b80bb875452f993472e60a807d4b328e225c9761279f17d19a5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_fear.webp.b64",
+     "bytes": 79802,
+     "sha256": "5e98060c4eda9eae8f30d13afb6b138991c84f2c458daae850b705cd16b3eb00"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_anger.webp.b64",
+     "bytes": 85174,
+     "sha256": "91649df728423fcd66c5049769bc8b4e54ec61b4e4a07bf65a4035365d568926"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_sadness.webp.b64",
+     "bytes": 82164,
+     "sha256": "c27eb711a0b5620e56ddb2c322bf288d88927c615d72d3ff7390859cf88218af"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_thinking.webp.b64",
+     "bytes": 76760,
+     "sha256": "c323f8aae749a876fc015dc54d9382d0fd9d252773a2e1bb16d502d587c31808"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_tired.webp.b64",
+     "bytes": 78178,
+     "sha256": "e83f5d0a9114e10a2ec206b8f9412a093f3ffe792c0944b01bbbbb92c0b762d5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_gratitude.webp.b64",
+     "bytes": 78960,
+     "sha256": "f42a3ababbe1d79d2b493e8ef0ef1fc2391c4094c276fe85887d4dcc076a281d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_teen_determination.webp.b64",
+     "bytes": 83356,
+     "sha256": "a69f13d771b808c940ccb791881b68bcac6633461cdcfb1f7a7e161487dfcfa3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_joy.webp.b64",
+     "bytes": 80334,
+     "sha256": "d0584eb5f69f1cbaf53273ba8e1d004e6f81b61b546eeb31168dec13f9544997"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_pride.webp.b64",
+     "bytes": 78370,
+     "sha256": "ca20fd52f0a3de20f652b1a328e24b5a970941b39a717a76e22ef7855352d29b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_surprise.webp.b64",
+     "bytes": 78418,
+     "sha256": "3a3cf0619cdd3e2a665669f5a5a26c92298f5d985e47748214452a741e79a8d7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_fear.webp.b64",
+     "bytes": 75250,
+     "sha256": "2adc06bf96e9aac6f16b1a7058ca100a8dbe1594afe6e68cd8c6f15dba9b01e1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_anger.webp.b64",
+     "bytes": 80684,
+     "sha256": "3c12cf1d290b874aebf9a48992def8f488f0e23381548ef3f1ea7c2733aa27c6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_sadness.webp.b64",
+     "bytes": 77166,
+     "sha256": "65ad84d3dd6b7931e15a93869c2842c88dbd2318c81f566b7c1802743364c83f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_thinking.webp.b64",
+     "bytes": 75966,
+     "sha256": "80d95769e0dd4a8ceb83830823040f8425a1916621943837038d94a2f5ab9ca3"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_tired.webp.b64",
+     "bytes": 76588,
+     "sha256": "111b4eae1e0b25df14156298d58db7d2be4a2e8704b9e6d24f18d0c0791a4b61"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_gratitude.webp.b64",
+     "bytes": 74852,
+     "sha256": "320a0328dd934f89e893ba42938f273267a391fe84cd7c20dba19215fa0431be"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_young_determination.webp.b64",
+     "bytes": 77412,
+     "sha256": "fd227ece63c8328e9ae252d8f01e94e5016aa5238815e7fce27ca62ad224705c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_joy.webp.b64",
+     "bytes": 84748,
+     "sha256": "0265639ad9e4de96d060dd55e433c9587a8fa5c7fee4c42a82134b12c056cedd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_pride.webp.b64",
+     "bytes": 84238,
+     "sha256": "bb8649425e864bf0ca26b6b3d449393626cd904ea6a970be2976f02372bc04f0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_surprise.webp.b64",
+     "bytes": 84240,
+     "sha256": "b21bfcb2875166dc48af8dabbbce9d2d976a432aa1b34a6dff120c93d5fa4b7d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_fear.webp.b64",
+     "bytes": 83952,
+     "sha256": "1e4d77045f759ae59ba149016d8a12e2ced0ef9bcd9e47f3c66ffa44c065b4f9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_anger.webp.b64",
+     "bytes": 85266,
+     "sha256": "1a20b7a582d135686b331256a4494293fb5e1a759daca074d96840aeb3abbab4"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_sadness.webp.b64",
+     "bytes": 84576,
+     "sha256": "201f186cdbd9deeea7a1503c7718bec39cf64d1fec212d8c429629aed6dedf77"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_thinking.webp.b64",
+     "bytes": 82264,
+     "sha256": "f839c20308b14d1680ee03371daedfd4680ad3402afe068787de86ee0758c06a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_tired.webp.b64",
+     "bytes": 84826,
+     "sha256": "4cc4b735427c669f7d749690bf3831011d9724aed61cbbef42760d34ba4c640c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_gratitude.webp.b64",
+     "bytes": 81746,
+     "sha256": "90192010d02be93244933c66c03abe7c2c60620792ab47218392726f342f8c87"
+    },
+    {
+     "path": "assets/images/avatars/emotion/festival_dancer_lia_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_determination.webp.b64",
+     "bytes": 85098,
+     "sha256": "a337205c8b47044b8aa3c1895aae0e4dad0b6e4dcd5e7afc30acb02c49531c93"
     }
    ]
   },
@@ -2592,6 +5112,186 @@
      "remote": "assets__images__avatars__age__harbor_captain_marina_adult.webp.b64",
      "bytes": 62468,
      "sha256": "85c13b972ccabe966e2544e8b2842aaa5a40a67a56f6fa62773ae9ac6deb4a11"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_joy.webp.b64",
+     "bytes": 55210,
+     "sha256": "a1a35171635c6eac2b48991775452f3416db7d5213c3a29d08ef5a653d55e125"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_pride.webp.b64",
+     "bytes": 55740,
+     "sha256": "4a3821b68fbdf727c7fd5d04eca7ea04f393fac55a11e8a9dd6ed2c70b375707"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_surprise.webp.b64",
+     "bytes": 54842,
+     "sha256": "8ae448fb4c0b58a8ce6a7c8d542d42d742d65135e16eeccd86d1058c5db47f63"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_fear.webp.b64",
+     "bytes": 57164,
+     "sha256": "e03d5a0650c25a17d0fd73b9d7e044bc5ce6918dfe26e4db299f387676277f1b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_anger.webp.b64",
+     "bytes": 57144,
+     "sha256": "97cf9bd123a164baf4d5cbee921d70dda34ec0aa81b15adc1e97ae8e7a5a2e14"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_sadness.webp.b64",
+     "bytes": 57708,
+     "sha256": "c7c9e4d423f566dbac5b510b239a89c5b1a0a5129aacab37fc57cb760f2a5dbe"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_thinking.webp.b64",
+     "bytes": 58432,
+     "sha256": "255105c2724f4b271249203adc62967ad878dd4ac1ef2a15bd0205c7099d64cb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_tired.webp.b64",
+     "bytes": 54938,
+     "sha256": "0e21c9b255b2f338b0eeb4d8c1af4f9b17bf1ff5f0bf506dc9d12c3f3d205b01"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_gratitude.webp.b64",
+     "bytes": 56046,
+     "sha256": "1febe0180694d08da94f298cef66e08a13ff1cfe115c23c7432c3bda0a18ea69"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_teen_determination.webp.b64",
+     "bytes": 57816,
+     "sha256": "bcc0d03c21408f5bf1dac9a8fd54601f41c075a39441296d4e4906edcb3ca8e6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_joy.webp.b64",
+     "bytes": 54916,
+     "sha256": "3b082e04f49ab3663eed479786d8a177ab4dc0c6d1a03adc5709ccea1f2c4ccc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_pride.webp.b64",
+     "bytes": 53640,
+     "sha256": "c593e1961f4573f214e59eeaa2ddb15efb421e913f7ddc8dd272526f1222abba"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_surprise.webp.b64",
+     "bytes": 52708,
+     "sha256": "74fdda8e01118b86aaa035c8d460f4142a3edeba4dce2cb3de10f3d9b854772b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_fear.webp.b64",
+     "bytes": 56354,
+     "sha256": "f500e0a35f9169b66dfe3891d135cb1bab0ab2946366da84623644807cf82873"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_anger.webp.b64",
+     "bytes": 53476,
+     "sha256": "e6d6fa276ef0f8ecb2b4587efd456f4185790b5bb69a09afb4a46dc6a2d5ffdc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_sadness.webp.b64",
+     "bytes": 54182,
+     "sha256": "e0e2c42ea76b77daf411ba0363dce04e04fcb4cd693b8e7460430a1281bdbaab"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_thinking.webp.b64",
+     "bytes": 55094,
+     "sha256": "fb7c8a70937b0a783cd4b1cc45b99452c5993ffbbe6390ed0a1e28a2f51ee78b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_tired.webp.b64",
+     "bytes": 51870,
+     "sha256": "a971e6485dfaea04cddb3566f7eb39d6c498a60f9cf7dd8192c1ebc7fd6f10b1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_gratitude.webp.b64",
+     "bytes": 51960,
+     "sha256": "b64f313ed2eef75e35512d08f3d36f01d63314039dc3fb893352debd3d588e59"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_young_determination.webp.b64",
+     "bytes": 52560,
+     "sha256": "e8870be336eed18385b265e07865c0b307d30ae373f72fe0168ee83e12eb4630"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_joy.webp.b64",
+     "bytes": 56748,
+     "sha256": "62b0e221818df2ac4135f1bae311f81cd63768b91b886688542cf2ce88765356"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_pride.webp.b64",
+     "bytes": 54910,
+     "sha256": "76aa54eb345ae2bddf9be7685d7dec860196c2afb383426405fdc9a0ee302669"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_surprise.webp.b64",
+     "bytes": 54576,
+     "sha256": "858f43cde52fa2023da6c1fd4c93dcfa4a228a8f0133a27c4e3a830266b8ffa2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_fear.webp.b64",
+     "bytes": 57370,
+     "sha256": "233ac642a08d8850da30b0feec1ffd6760fa5773afba9e53aefea7bc2ddd9ca9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_anger.webp.b64",
+     "bytes": 55680,
+     "sha256": "5ef6a38668ae8ac3745bfa9fa5aa3e647c63659d2fcbbd39c2acef3aca335908"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_sadness.webp.b64",
+     "bytes": 56386,
+     "sha256": "e27d20a858e40fc7350f8f119d33c87625364eb61ca5aea130a5428f3ba3dafe"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_thinking.webp.b64",
+     "bytes": 57188,
+     "sha256": "180797e85220d51aadc2769596206136012f9262c8d1bf161e7cba678054beda"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_tired.webp.b64",
+     "bytes": 55302,
+     "sha256": "448803da4816c01e04f1ead0d656caaa3bbff45961615cd077cd9bc2c3910bd1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_gratitude.webp.b64",
+     "bytes": 57394,
+     "sha256": "a08092c9380dc919441e26d23c7055b25420e4cc55155946572ca2ba44722455"
+    },
+    {
+     "path": "assets/images/avatars/emotion/harbor_captain_marina_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_determination.webp.b64",
+     "bytes": 57474,
+     "sha256": "9f868b93a8b3df60bbbf4b923e23ebcc6f27f80247ebb79887126acd36b395d4"
     }
    ]
   },
@@ -2659,6 +5359,186 @@
      "remote": "assets__images__avatars__age__forest_guardian_kaia_adult.webp.b64",
      "bytes": 111940,
      "sha256": "8850a1e6fb1f3ef1f94c336ee26ee82bcc68abb170def2843fed559ed8e2af50"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_joy.webp.b64",
+     "bytes": 74956,
+     "sha256": "3ffc4523c0f83b0ac7cf03865d3f4c426feaaf696e537b36453345f726a5bfae"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_pride.webp.b64",
+     "bytes": 71874,
+     "sha256": "234994a71f009efc02c8e75ee1f0d8aac3f982988d28b18a57da5551a0bb2e75"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_surprise.webp.b64",
+     "bytes": 74366,
+     "sha256": "57b4c1fb3e34237e87ee861e65b7463b4c608fb943c3484028ad9c6c7e734155"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_fear.webp.b64",
+     "bytes": 72418,
+     "sha256": "b8494b983870a74b0b3c3fa3a973124044a3efdc6d97f873ff1373e781e93622"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_anger.webp.b64",
+     "bytes": 75382,
+     "sha256": "f668e7871cf5708b892c145b5a073c2cbce17e0a6999c0884ba6530e9a9c393b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_sadness.webp.b64",
+     "bytes": 72556,
+     "sha256": "7e7a1c4b5a0e5cb8a2aadc5c6432e3708717fabfbf1cb4729984674989ed4d1f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_thinking.webp.b64",
+     "bytes": 69512,
+     "sha256": "9671659d3e85001116660ba03d5f2feaf07dc4b7b1bbdfa4c6f839f22eb95229"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_tired.webp.b64",
+     "bytes": 69568,
+     "sha256": "730d7dc9964c2615c4f7ba74cbbeb01befbdf5b70be5672140ac308503a81f42"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_gratitude.webp.b64",
+     "bytes": 69860,
+     "sha256": "92bc4ed62add9ae53577300d2c14c29a81043a79c3a3df2f142a03296dad3235"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_teen_determination.webp.b64",
+     "bytes": 69694,
+     "sha256": "7479464edf26f9b3f86e3822cb9e17ee52fa28656a57f09239b26f1156ee10c6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_joy.webp.b64",
+     "bytes": 77278,
+     "sha256": "0e1f620034d7fab9769abb4e674cdae113fc7601faef27d08b3ebf2480bdf840"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_pride.webp.b64",
+     "bytes": 72152,
+     "sha256": "b57c462264ccebbe4e9c2808aa23ed2628bd78788fd8800610162aaa927079d1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_surprise.webp.b64",
+     "bytes": 76676,
+     "sha256": "76fbbd053e27c2b0cca7a7d304d7d1bb1b6ecaed3f9f00d6784fca46d516b4bc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_fear.webp.b64",
+     "bytes": 73000,
+     "sha256": "bd08329e6e55c9a2ae589199ffc5b2efa904a88f579cf6981d28b23b4c7bd37d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_anger.webp.b64",
+     "bytes": 74996,
+     "sha256": "8d7b3a20f9fe3d4c778fcb80c5849c97179cf966871001868ba91d8b60caecb8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_sadness.webp.b64",
+     "bytes": 73018,
+     "sha256": "d51940c9e4b9de87c0779a9eb71c3f714254b228fcb5f2656ce6b57834b0e974"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_thinking.webp.b64",
+     "bytes": 69426,
+     "sha256": "72b3cfbcb61d9ab676a6d475e380c0bd03212b5f6cf023feee4cf97fcb9e15f7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_tired.webp.b64",
+     "bytes": 69868,
+     "sha256": "cf6e62d523a4321a6feaa1d5eff4f6acfb72804559204f14f9182426f7ca102f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_gratitude.webp.b64",
+     "bytes": 67316,
+     "sha256": "5b9705eab7d8ca9cac0ca516b5f6ba209bea2746d9f2ff22e01b04a082895896"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_young_determination.webp.b64",
+     "bytes": 68716,
+     "sha256": "d91c7949fd413be6ca02d0e66d40b5a1d1c52a814edced963bc1f0ee977d26f9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_joy.webp.b64",
+     "bytes": 76278,
+     "sha256": "cca285359d76d934dcac041ffa27655e261f43ee07cdd12eba796879242b2a69"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_pride.webp.b64",
+     "bytes": 74666,
+     "sha256": "8f2b0bfa7e625e30b5a864f38a5a3ccbb4d60df1fdadae379d6136fad7cb25d5"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_surprise.webp.b64",
+     "bytes": 73812,
+     "sha256": "87e9ddd972e7ca773f9dff773459b717ade0c2d45e62df54661add878aa9c757"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_fear.webp.b64",
+     "bytes": 73898,
+     "sha256": "0cf2322e72bce05c65fe4cbc3ebfccf7240d9a0125ac9f03997a8ef831451fa2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_anger.webp.b64",
+     "bytes": 75096,
+     "sha256": "0bc192cc164e073c58609ba25cebce79ba807cb817eb9d1ae48c6e3c7279a651"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_sadness.webp.b64",
+     "bytes": 71836,
+     "sha256": "86883a28b2430441ee8ac91f6cb1b5f9e303d9d7c377682b900496274141ddd1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_thinking.webp.b64",
+     "bytes": 70546,
+     "sha256": "f49c3a0168b4941e3db52bcda2b7c529069f8d16fc8687e26b76d4106b92dc1d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_tired.webp.b64",
+     "bytes": 71644,
+     "sha256": "30c4bc12403a4840ca724b0f5a49e46831f7f060aa1401106911b0c5c47d0793"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_gratitude.webp.b64",
+     "bytes": 69094,
+     "sha256": "63008c9f47ee2c4bbf56d4c0406b570f085eb03b8cc193d83226dbc4ff08eae8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/forest_guardian_kaia_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_determination.webp.b64",
+     "bytes": 69710,
+     "sha256": "44b7ca539deadfa087e6c505213a890d61cafc1f85e5ddc3c0fea1ca25644486"
     }
    ]
   },
@@ -2726,6 +5606,186 @@
      "remote": "assets__images__avatars__age__inventor_elder_otto_adult.webp.b64",
      "bytes": 81466,
      "sha256": "106f2aa9eafc0b9a183331767b4e818753976f0fe9dc48606d0c32876957c080"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_joy.webp.b64",
+     "bytes": 55802,
+     "sha256": "40fb47f00b8ec9edab6170596048a2e6c410a8e6925be29316fe9905781297ad"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_pride.webp.b64",
+     "bytes": 57118,
+     "sha256": "1554b7e24fe0770944392b3add787ce00af0bdfe547b98048fecbfa085389dd1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_surprise.webp.b64",
+     "bytes": 56026,
+     "sha256": "6ab63c36abe263b6dab75a651783cd8190609372fb40ee343b9fe338cf07f775"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_fear.webp.b64",
+     "bytes": 57138,
+     "sha256": "b8e26f0e95f74520d801a49e4a07e9a40b3f1b3ed10dd32b9176ca6b9f70d766"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_anger.webp.b64",
+     "bytes": 56708,
+     "sha256": "006ad125502d2d43346195151d8772cdaa30b6cb4d6a756171d908d697405da2"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_sadness.webp.b64",
+     "bytes": 57002,
+     "sha256": "fc19d451e8c84cb24a5496f964089200f6c8083ff498dc1b6f3e35d15351bcff"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_thinking.webp.b64",
+     "bytes": 55014,
+     "sha256": "01612d860409a4036473aa2e1308fbbedf68b26f59283332c6c72bb3a2195b7a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_tired.webp.b64",
+     "bytes": 55876,
+     "sha256": "0acaa52ad84f39953128e1e693e9051ed00d5343c7adc70aa5675f019286200b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_gratitude.webp.b64",
+     "bytes": 57004,
+     "sha256": "fcd7c08a715a19f04f2d903838e64d62aad1dd4b3e0477d4a3eb6e5ac887969b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_teen_determination.webp.b64",
+     "bytes": 58244,
+     "sha256": "ec17705cfab6a3c5507576c6b5e9c5ce7222332c44319350e900a3cf55dbc46f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_joy.webp.b64",
+     "bytes": 53610,
+     "sha256": "074e6d2f790912770bdd8ce1b1be6a6639625eb3020423d2e4922639451e58ec"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_pride.webp.b64",
+     "bytes": 52386,
+     "sha256": "a7e8d692e448b42459df79421f5911b9fb48a0fd08e76226aa62cd5dfa3aa75d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_surprise.webp.b64",
+     "bytes": 53094,
+     "sha256": "d0e1b3df29dea6c80f2d155a50eb365a4407b125083c8b7845ab5838ad35ca41"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_fear.webp.b64",
+     "bytes": 52706,
+     "sha256": "53371be3fe953836ebf5143c3c8252c5a6b343cdc9bacd2eff52ed700bf51231"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_anger.webp.b64",
+     "bytes": 54508,
+     "sha256": "11684631c2bf9116764a4e55d4710e9966433a8eb5256f57ac7955c04868b4ca"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_sadness.webp.b64",
+     "bytes": 51532,
+     "sha256": "a77406ac71676184218c7012fc248c2f42be9e5f99826d748e2dca36183aed4b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_thinking.webp.b64",
+     "bytes": 52042,
+     "sha256": "78bc85c5dc8364db59540ae77c5fd71347be18eecbf53085a6e90a0e7b65f052"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_tired.webp.b64",
+     "bytes": 52410,
+     "sha256": "cae3a0dfb82fdbef13753bca3db03b2f05c9fafea0f21448986e0b58f1469ea7"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_gratitude.webp.b64",
+     "bytes": 52506,
+     "sha256": "0dacd54d441c792cc81bfd8589cf3399c39b06bbeab3cc3e2a0b05d47410a10b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_young_determination.webp.b64",
+     "bytes": 52838,
+     "sha256": "bf6052be98d7dea5a2cfbdc21d680b71d85c399e41493253d73a53bf2c39dc2d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_joy.webp.b64",
+     "bytes": 62056,
+     "sha256": "4c65c55da9e5df77c009b0f87832b4231fc2a403f9cda522e0e6ade4d93821f6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_pride.webp.b64",
+     "bytes": 61620,
+     "sha256": "fcc3da03d4b09b691f85dcffd02ed02feb210e4ab486eb7178f996d87dded18a"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_surprise.webp.b64",
+     "bytes": 61712,
+     "sha256": "f982e6a34fc2f21be16c3d284517cbf96e4920d997f0ae13d6d0c00ef47a2f46"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_fear.webp.b64",
+     "bytes": 61888,
+     "sha256": "9a8a4f03f6e727644d28cf79b20277305c554d2f97c37f789ef98d4cf170a6d0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_anger.webp.b64",
+     "bytes": 61268,
+     "sha256": "fc3a9cdd58be75f3ec3476de229fff2fe645f48d6cc9efb6af348d857693b840"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_sadness.webp.b64",
+     "bytes": 61020,
+     "sha256": "c214373350b793743863eb88bb628d96772ea6db6154eeafda982a3e114e2e28"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_thinking.webp.b64",
+     "bytes": 63414,
+     "sha256": "c02d82a499e45d454be95a0d5237748f6fec609fbe375a03fcfd53575305b358"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_tired.webp.b64",
+     "bytes": 60566,
+     "sha256": "ca4f8f1d2a1029282d63fdc4834cea9839c93eb7dd2f9c61da6bfb33e9e35d20"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_gratitude.webp.b64",
+     "bytes": 61880,
+     "sha256": "a3970a040f8303deabfc09c16c6449dcd758001e2d59f70080a5f5042febd905"
+    },
+    {
+     "path": "assets/images/avatars/emotion/inventor_elder_otto_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_determination.webp.b64",
+     "bytes": 62368,
+     "sha256": "1413a445d9f166496c2091c483b53b40b55f5d0d22513049c2680cc526741243"
     }
    ]
   },
@@ -2793,6 +5853,186 @@
      "remote": "assets__images__avatars__age__astronomer_zara_adult.webp.b64",
      "bytes": 54810,
      "sha256": "6b66abc1cfcd9eff58170368f743b9340cf73ac5042a077cdb82da968420f94f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_joy.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_joy.webp.b64",
+     "bytes": 52668,
+     "sha256": "aaa7974cb834dacdb8d23dd0f2be4ee09f061e2e4c025d7af27627d2f7e2cbfd"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_pride.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_pride.webp.b64",
+     "bytes": 52550,
+     "sha256": "e964bf2b10f63040cae00beb939f3eafbec95b7b88288e362780541d1e11de41"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_surprise.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_surprise.webp.b64",
+     "bytes": 51408,
+     "sha256": "c966171f28678adc236b0125b15bdc31315998420161c9cdaa32e474d05c5520"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_fear.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_fear.webp.b64",
+     "bytes": 52512,
+     "sha256": "163a00e6842174d63b15960cb779049f57922697af5cbeff12e8bda2a4981e4b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_anger.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_anger.webp.b64",
+     "bytes": 53052,
+     "sha256": "19f833b68f10eac235b81219ad3beefaf77d37b3df51ee3c4746796af7dfaa4b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_sadness.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_sadness.webp.b64",
+     "bytes": 52474,
+     "sha256": "3fa8fd1b5dc3651a7af2aa9788c36e87774b459654582e8f9cfb5b964953dc58"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_thinking.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_thinking.webp.b64",
+     "bytes": 54974,
+     "sha256": "90628e1ba44d7d409627317a11a462108876f4f100b8c69ac196d7743121ab46"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_tired.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_tired.webp.b64",
+     "bytes": 50812,
+     "sha256": "21b96b7ba26e54cbde34a5a92465425d91e603b7a9d9dd15d07ae0eb4c182a4f"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_gratitude.webp.b64",
+     "bytes": 53186,
+     "sha256": "6650b8b3d82185525e10f41c6e86e3f104bf68e7c292edd19a474feb442e2d42"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_teen_determination.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_teen_determination.webp.b64",
+     "bytes": 51586,
+     "sha256": "8d8557dca729d870d9e32beb6e641831da35c9b4edbaeb930881640c48bf30b6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_joy.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_joy.webp.b64",
+     "bytes": 54786,
+     "sha256": "3d53cf6d5ed88de82164721a467cd9f31781f1035268e522d49e2e4c9554f9c1"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_pride.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_pride.webp.b64",
+     "bytes": 53420,
+     "sha256": "b620662b803709843481197cb1448108dd59a713ade18b2c15e2a15b892b9940"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_surprise.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_surprise.webp.b64",
+     "bytes": 54852,
+     "sha256": "d003ad44e4f8edc52e181ac2437b06bb8be2f2ce683835d0316148810c478254"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_fear.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_fear.webp.b64",
+     "bytes": 54680,
+     "sha256": "4f1c299f9c2c40dc6cbaf896ef47cc0416b100a911297e9fa1302b23d0d2d5fc"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_anger.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_anger.webp.b64",
+     "bytes": 54466,
+     "sha256": "a84d6d7939e04a990b2e31d37bc853c1359ae1076276fb4e0721e20264b0bb7b"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_sadness.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_sadness.webp.b64",
+     "bytes": 52896,
+     "sha256": "1e0c51ca6a659c260b0ac0f8fcee300f696561711eb6bb586f4cf7397ae088a0"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_thinking.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_thinking.webp.b64",
+     "bytes": 54728,
+     "sha256": "5da7865f70645fb1c05340a2a9a14395e0583cb7a8fbb72ad70b7bfaaa301f5e"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_tired.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_tired.webp.b64",
+     "bytes": 53414,
+     "sha256": "8d8e546b09864ddab167100b24efe002828e4c9627e7d3a75588da94a15adfce"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_gratitude.webp.b64",
+     "bytes": 53368,
+     "sha256": "9709d8e16dc6ec8c392c0ecde496b55df577aad9470a0ba031418fb4091843bb"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_young_determination.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_young_determination.webp.b64",
+     "bytes": 54134,
+     "sha256": "9c847e3b5a786d6b723ce182a3eb1149b5ee0204f2c9834d4e58afbd339a3cde"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_joy.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_joy.webp.b64",
+     "bytes": 50804,
+     "sha256": "77e831205c58d764a6c0f3a4a5cdb6f0162a7ffd7126b041ff7604d539aa8c70"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_pride.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_pride.webp.b64",
+     "bytes": 49208,
+     "sha256": "d66c045a8594a54e9727b638e450caca3999f8c9d6636c90300e1ba810c78f9c"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_surprise.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_surprise.webp.b64",
+     "bytes": 49376,
+     "sha256": "25b77adc117feb1a4eb570eff9a042f3be40a2af297eac7d071a865830d78db6"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_fear.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_fear.webp.b64",
+     "bytes": 51394,
+     "sha256": "a3d0e4539c191bab635dc9a95f231fd5d944b0fe6e69cf293374ab7939b8855d"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_anger.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_anger.webp.b64",
+     "bytes": 50962,
+     "sha256": "520fbe17716fc1c9dc6ce522c96e4811de15a91dc19f45fcddacaf9ba7cf3387"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_sadness.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_sadness.webp.b64",
+     "bytes": 50706,
+     "sha256": "a851c98c9bee5cfd1c041e2780fc301cead817098672cd9512f730a4228825c8"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_thinking.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_thinking.webp.b64",
+     "bytes": 50564,
+     "sha256": "2d1e6c164380ad5a23224e9f996c2aade02dd498c3a05ef8a270368daa804000"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_tired.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_tired.webp.b64",
+     "bytes": 48398,
+     "sha256": "f5011e80f0e2c56c2aa88e897f126e9a60b8f885b1a66dede39eed8443b58fd9"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_gratitude.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_gratitude.webp.b64",
+     "bytes": 51512,
+     "sha256": "ed9e428de0ecc495086d0df544e226d3ced04db0b4ca124ada1a801179b59a42"
+    },
+    {
+     "path": "assets/images/avatars/emotion/astronomer_zara_adult_determination.webp",
+     "remote": "assets__images__avatars__emotion__astronomer_zara_adult_determination.webp.b64",
+     "bytes": 54986,
+     "sha256": "12b057ee8ef965f7f366408b99179051b7c54ea6ab274fcefc16a1d91545c4b4"
     }
    ]
   },
