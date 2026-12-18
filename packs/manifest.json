@@ -102,6 +102,90 @@
      "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_03.ogg.b64",
      "bytes": 554130,
      "sha256": "f3d34fb1590567381c07f9e8113f435a4ff397947460c256727702171e335a77"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/achievements.png",
+     "remote": "assets__icons__themes__galaxy__achievements.png.b64",
+     "bytes": 67543,
+     "sha256": "809d6d20919799d519cf357f8706dcc17e5a2ededeba07016e4b5366a6cefe6b"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/chest.png",
+     "remote": "assets__icons__themes__galaxy__chest.png.b64",
+     "bytes": 65891,
+     "sha256": "443be0a21e7011a036ab879c470a0df696d7d46a642b0e272db2de751db2cab8"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/coin.png",
+     "remote": "assets__icons__themes__galaxy__coin.png.b64",
+     "bytes": 56835,
+     "sha256": "ae427297155008500ddc71f576b781e5d19013b1b0601b09678398bac9a7ed5c"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/diamond.png",
+     "remote": "assets__icons__themes__galaxy__diamond.png.b64",
+     "bytes": 54024,
+     "sha256": "d36b48e8082e33692e625efcf48846079a825357da1675dff1addeb197180a35"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/games.png",
+     "remote": "assets__icons__themes__galaxy__games.png.b64",
+     "bytes": 45940,
+     "sha256": "f4e9d570bdff09c13c6fba52800adc56454c9b1b60ac3a8757384647f7724e4b"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/journal.png",
+     "remote": "assets__icons__themes__galaxy__journal.png.b64",
+     "bytes": 58436,
+     "sha256": "d8377c3850f4ed865169791c9cecc363e5947555b3d362d291d8046a50a02fa2"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/levels.png",
+     "remote": "assets__icons__themes__galaxy__levels.png.b64",
+     "bytes": 52326,
+     "sha256": "13c0aedb269f5fdf0f4bfc43335904d6d19c3fed7e83d6f6d495733c80ef1880"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/missions.png",
+     "remote": "assets__icons__themes__galaxy__missions.png.b64",
+     "bytes": 50876,
+     "sha256": "a4e3607a52766b058b22042b122d84e71382cc740376e1d035b7430de13bc151"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/rewards.png",
+     "remote": "assets__icons__themes__galaxy__rewards.png.b64",
+     "bytes": 57761,
+     "sha256": "26e47169795b8f8b4dbfc19ec07f13a26c597203610863b280f50f6d55724bfd"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/settings.png",
+     "remote": "assets__icons__themes__galaxy__settings.png.b64",
+     "bytes": 57994,
+     "sha256": "27ba310626d4c0608431161417bdfff7867da31746d6fee325784cc7b6d87677"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/shop.png",
+     "remote": "assets__icons__themes__galaxy__shop.png.b64",
+     "bytes": 49432,
+     "sha256": "65a3a196391e0e28def631c34ce490831aa1a0ea28c23b06cdab3a87f5c6d68d"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/streak.png",
+     "remote": "assets__icons__themes__galaxy__streak.png.b64",
+     "bytes": 56215,
+     "sha256": "96a91cadaa2f7e27dec641f0185950b3951e8417c7c6b0704f83ac37719b5207"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/themes.png",
+     "remote": "assets__icons__themes__galaxy__themes.png.b64",
+     "bytes": 53350,
+     "sha256": "2f600e3aa837dd9ce676da42259976161d10f2ad3570119075ecb0f5ba5fbf67"
+    },
+    {
+     "path": "assets/icons/themes/galaxy/world.png",
+     "remote": "assets__icons__themes__galaxy__world.png.b64",
+     "bytes": 56709,
+     "sha256": "ce78b5b68d386e0711d2d7a8cfd3b71e57b454a10b3e3e2d612aac6e0c21e3ce"
     }
    ]
   },
@@ -205,6 +289,90 @@
      "remote": "assets__music__packs__shared__flauta_zen_healing.ogg.b64",
      "bytes": 677090,
      "sha256": "60641788eaefdceccef48e0bfe41d5dde5911c47cf539871d21c405824e6910a"
+    },
+    {
+     "path": "assets/icons/themes/ocean/achievements.png",
+     "remote": "assets__icons__themes__ocean__achievements.png.b64",
+     "bytes": 60510,
+     "sha256": "6947868aef51378ad4de711bafe1e50199867ae6cc67378be98286da8f50efdf"
+    },
+    {
+     "path": "assets/icons/themes/ocean/chest.png",
+     "remote": "assets__icons__themes__ocean__chest.png.b64",
+     "bytes": 65864,
+     "sha256": "9815db35625491cfe6e50fe56bc9026f95388fc5eaad2fe93c4f7f9ebf49283a"
+    },
+    {
+     "path": "assets/icons/themes/ocean/coin.png",
+     "remote": "assets__icons__themes__ocean__coin.png.b64",
+     "bytes": 54042,
+     "sha256": "38b4382f9ed4213329f0633960b9b471a38b97f85ebe4521900f3423b046277e"
+    },
+    {
+     "path": "assets/icons/themes/ocean/diamond.png",
+     "remote": "assets__icons__themes__ocean__diamond.png.b64",
+     "bytes": 54048,
+     "sha256": "e137612d4cc6d93ca5c9f4a016d596f39a751afb2f99fb629cea257fecb6867b"
+    },
+    {
+     "path": "assets/icons/themes/ocean/games.png",
+     "remote": "assets__icons__themes__ocean__games.png.b64",
+     "bytes": 48971,
+     "sha256": "b908ab86a96ba1d1632a799726bbc19ec20db632939f7ee378414f34700affe9"
+    },
+    {
+     "path": "assets/icons/themes/ocean/journal.png",
+     "remote": "assets__icons__themes__ocean__journal.png.b64",
+     "bytes": 59456,
+     "sha256": "a1dd4ec8166368813fe973b5d3458fae5ecaf48c8649030561be02cb59db4a4c"
+    },
+    {
+     "path": "assets/icons/themes/ocean/levels.png",
+     "remote": "assets__icons__themes__ocean__levels.png.b64",
+     "bytes": 59355,
+     "sha256": "c2a20bc4006807ddb7e0e0f9e91a66b6c90cf5b4d4fa655eec0af30a24f6b185"
+    },
+    {
+     "path": "assets/icons/themes/ocean/missions.png",
+     "remote": "assets__icons__themes__ocean__missions.png.b64",
+     "bytes": 51573,
+     "sha256": "861a8992cdd02cd3a10b4f8f25c342e79582be6fd8d1e2786ca773b2f7704c3f"
+    },
+    {
+     "path": "assets/icons/themes/ocean/rewards.png",
+     "remote": "assets__icons__themes__ocean__rewards.png.b64",
+     "bytes": 51955,
+     "sha256": "ec334a7f6c7e496781cadeb083cfc1a31440c7386a766fb0521b3dd02a58d9d9"
+    },
+    {
+     "path": "assets/icons/themes/ocean/settings.png",
+     "remote": "assets__icons__themes__ocean__settings.png.b64",
+     "bytes": 67443,
+     "sha256": "a317a7a14237e06c2605375e8972da4afb2ad79c5448b3ca55732820534955f0"
+    },
+    {
+     "path": "assets/icons/themes/ocean/shop.png",
+     "remote": "assets__icons__themes__ocean__shop.png.b64",
+     "bytes": 50047,
+     "sha256": "9c28b123ddf933c51039d4859d1ade0fca89093a3f1ecfbed58ba3b88afa4eaf"
+    },
+    {
+     "path": "assets/icons/themes/ocean/streak.png",
+     "remote": "assets__icons__themes__ocean__streak.png.b64",
+     "bytes": 60933,
+     "sha256": "35f78fe16e786015f27dac69b7bedd614ba6f08a83c41808afaaba144d351b8e"
+    },
+    {
+     "path": "assets/icons/themes/ocean/themes.png",
+     "remote": "assets__icons__themes__ocean__themes.png.b64",
+     "bytes": 51172,
+     "sha256": "fdb8669dd32f345318fada378f77ac5c2649b3c054b76e7f3da751905d8ad3bb"
+    },
+    {
+     "path": "assets/icons/themes/ocean/world.png",
+     "remote": "assets__icons__themes__ocean__world.png.b64",
+     "bytes": 56010,
+     "sha256": "8bc09cbf17513d88324908dfe327daca9dd15bf67bd8f089dc77b40b1629c0ac"
     }
    ]
   },
@@ -308,6 +476,90 @@
      "remote": "assets__music__packs__shared__cristal_valsa_frost_waltz.ogg.b64",
      "bytes": 598322,
      "sha256": "ea36b61d938c151b3696cf30140602444ad70dde36ed05b469c132179f7a312c"
+    },
+    {
+     "path": "assets/icons/themes/neon/achievements.png",
+     "remote": "assets__icons__themes__neon__achievements.png.b64",
+     "bytes": 58853,
+     "sha256": "39afe4de7897e84a1f079c5355313e5375df632bc97e934590fadd9c8f714a02"
+    },
+    {
+     "path": "assets/icons/themes/neon/chest.png",
+     "remote": "assets__icons__themes__neon__chest.png.b64",
+     "bytes": 75073,
+     "sha256": "edb1e1f5c2b129d62ca2c95bfbd11c0a590505628f48b9740775ea1ba3869058"
+    },
+    {
+     "path": "assets/icons/themes/neon/coin.png",
+     "remote": "assets__icons__themes__neon__coin.png.b64",
+     "bytes": 57484,
+     "sha256": "c13fc38bc49dee357d6abbc597b2d6b9bfc73aeff735ffb102a024ccc8d144a8"
+    },
+    {
+     "path": "assets/icons/themes/neon/diamond.png",
+     "remote": "assets__icons__themes__neon__diamond.png.b64",
+     "bytes": 47691,
+     "sha256": "65d89932387d7dca761a9c32d3af8959260c7ae508da0efd532fe9d0366cb192"
+    },
+    {
+     "path": "assets/icons/themes/neon/games.png",
+     "remote": "assets__icons__themes__neon__games.png.b64",
+     "bytes": 46152,
+     "sha256": "4a78791659fbe9c76250534baadbe3f16cb7d6a987b7c25f200433d4ec4cd570"
+    },
+    {
+     "path": "assets/icons/themes/neon/journal.png",
+     "remote": "assets__icons__themes__neon__journal.png.b64",
+     "bytes": 60295,
+     "sha256": "db80e18438cf42d087bd23f0b4bb25f6f9825f7d0a02550645f1a63a38285b20"
+    },
+    {
+     "path": "assets/icons/themes/neon/levels.png",
+     "remote": "assets__icons__themes__neon__levels.png.b64",
+     "bytes": 66998,
+     "sha256": "b45b20911df23ce74ddf1cd76c73ab9fee1bc692dd0b9e453fd84ec4117f4352"
+    },
+    {
+     "path": "assets/icons/themes/neon/missions.png",
+     "remote": "assets__icons__themes__neon__missions.png.b64",
+     "bytes": 57676,
+     "sha256": "3f898b290dd98f9fb83b323a6b08e6cd54a327255c8c0d88475dad433ada7e80"
+    },
+    {
+     "path": "assets/icons/themes/neon/rewards.png",
+     "remote": "assets__icons__themes__neon__rewards.png.b64",
+     "bytes": 58615,
+     "sha256": "1d63fbba82ef524e888e188d9b69fb6ef398374a9dab26609d3a8103db3c0e6e"
+    },
+    {
+     "path": "assets/icons/themes/neon/settings.png",
+     "remote": "assets__icons__themes__neon__settings.png.b64",
+     "bytes": 64014,
+     "sha256": "b912fc24f35ada8a86bc70852f750fa1e60ae051c5073ebdb71c43f1c98b88e7"
+    },
+    {
+     "path": "assets/icons/themes/neon/shop.png",
+     "remote": "assets__icons__themes__neon__shop.png.b64",
+     "bytes": 48111,
+     "sha256": "5f1c8d49d28a3b7073d555ceec6ee6698012c73a518b4d4d62f6d230ed67278e"
+    },
+    {
+     "path": "assets/icons/themes/neon/streak.png",
+     "remote": "assets__icons__themes__neon__streak.png.b64",
+     "bytes": 58317,
+     "sha256": "b553d90534dcaf61b5e4635f0e419e93b2b4e38081d0e813ff4b8eb5fdf94b6f"
+    },
+    {
+     "path": "assets/icons/themes/neon/themes.png",
+     "remote": "assets__icons__themes__neon__themes.png.b64",
+     "bytes": 56777,
+     "sha256": "b05ae05b4e6520614667401ba4b9d98a23c161df3c512739807f923e776d8a4b"
+    },
+    {
+     "path": "assets/icons/themes/neon/world.png",
+     "remote": "assets__icons__themes__neon__world.png.b64",
+     "bytes": 54136,
+     "sha256": "414a7343f1e015a3bdb877a4d105ea2c476146cb3a22ea96af8d5eb5054b00c7"
     }
    ]
   },
@@ -411,6 +663,90 @@
      "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
      "bytes": 617572,
      "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/icons/themes/candy/achievements.png",
+     "remote": "assets__icons__themes__candy__achievements.png.b64",
+     "bytes": 55419,
+     "sha256": "28feab789ed2d6ff4cb711717fb449e3d03a0ec7646f06808e86bd5e2a9e883a"
+    },
+    {
+     "path": "assets/icons/themes/candy/chest.png",
+     "remote": "assets__icons__themes__candy__chest.png.b64",
+     "bytes": 70863,
+     "sha256": "38bbdb8f0221d830c8a1301cd1031e0d2842465d21ba2b6e752d7f3d944b12e4"
+    },
+    {
+     "path": "assets/icons/themes/candy/coin.png",
+     "remote": "assets__icons__themes__candy__coin.png.b64",
+     "bytes": 59453,
+     "sha256": "2b8544714744fbfe428dedea5d45e13936a68ce6fd8a402807d6ec93760ea534"
+    },
+    {
+     "path": "assets/icons/themes/candy/diamond.png",
+     "remote": "assets__icons__themes__candy__diamond.png.b64",
+     "bytes": 43596,
+     "sha256": "330f11398bdc12fcb400026ff5b4a16e7e54b6f63f2c40d1a1f26fa27ad52782"
+    },
+    {
+     "path": "assets/icons/themes/candy/games.png",
+     "remote": "assets__icons__themes__candy__games.png.b64",
+     "bytes": 56217,
+     "sha256": "9ecbfc6630bb633c4bce6f4ccb7ca2fe63a75b4028cf2c6ba4fe9ec81cf215a1"
+    },
+    {
+     "path": "assets/icons/themes/candy/journal.png",
+     "remote": "assets__icons__themes__candy__journal.png.b64",
+     "bytes": 60780,
+     "sha256": "eb85180413b5ac5e0e261309084cae367a1bdcef054e09c98e750e935c40e59a"
+    },
+    {
+     "path": "assets/icons/themes/candy/levels.png",
+     "remote": "assets__icons__themes__candy__levels.png.b64",
+     "bytes": 62462,
+     "sha256": "34da64bb2f56060b2bced05181dfd8d1f318f1e24e104e836b1d359292cd25a1"
+    },
+    {
+     "path": "assets/icons/themes/candy/missions.png",
+     "remote": "assets__icons__themes__candy__missions.png.b64",
+     "bytes": 57144,
+     "sha256": "f259117396fbfbc47a5c30ec94a3354a149dc51307e28176240995371470432e"
+    },
+    {
+     "path": "assets/icons/themes/candy/rewards.png",
+     "remote": "assets__icons__themes__candy__rewards.png.b64",
+     "bytes": 59613,
+     "sha256": "b38b8c16b4300a8368fe374f3c1804066c37fcb6d8c7005f62c57f6eaacc466f"
+    },
+    {
+     "path": "assets/icons/themes/candy/settings.png",
+     "remote": "assets__icons__themes__candy__settings.png.b64",
+     "bytes": 57763,
+     "sha256": "b652c54c0c168c3d4a516668bad8e3df1b0e65d90629e0e2b7a94fc6755a4c48"
+    },
+    {
+     "path": "assets/icons/themes/candy/shop.png",
+     "remote": "assets__icons__themes__candy__shop.png.b64",
+     "bytes": 55162,
+     "sha256": "529b1accc9748a32b13c56aac9a01b10b1be74be77dd4ce2829318af9e2ccaba"
+    },
+    {
+     "path": "assets/icons/themes/candy/streak.png",
+     "remote": "assets__icons__themes__candy__streak.png.b64",
+     "bytes": 51799,
+     "sha256": "90d1374a01095de384e043385eec352a51332b430542063774df0557c1d4f5ab"
+    },
+    {
+     "path": "assets/icons/themes/candy/themes.png",
+     "remote": "assets__icons__themes__candy__themes.png.b64",
+     "bytes": 53866,
+     "sha256": "c5403e0b5d23aa647791cbae74d159e29eb0635219ae5cb41f86b11487acba9e"
+    },
+    {
+     "path": "assets/icons/themes/candy/world.png",
+     "remote": "assets__icons__themes__candy__world.png.b64",
+     "bytes": 61196,
+     "sha256": "d02091b363605f7ca5a432cec5e46fe58585240d6490a014283d4f0db22ce4a0"
     }
    ]
   },
@@ -514,6 +850,90 @@
      "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
      "bytes": 482675,
      "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    },
+    {
+     "path": "assets/icons/themes/sunset/achievements.png",
+     "remote": "assets__icons__themes__sunset__achievements.png.b64",
+     "bytes": 64204,
+     "sha256": "f9bf32dcee19d6f46ecfa3cddf621a5d3038a7555bfd3b35a74145ca9da0079b"
+    },
+    {
+     "path": "assets/icons/themes/sunset/chest.png",
+     "remote": "assets__icons__themes__sunset__chest.png.b64",
+     "bytes": 65513,
+     "sha256": "eed182a670ccfad007bc414f7c450c3d03335e12d48f955c9c0383020ef4c3f0"
+    },
+    {
+     "path": "assets/icons/themes/sunset/coin.png",
+     "remote": "assets__icons__themes__sunset__coin.png.b64",
+     "bytes": 61840,
+     "sha256": "0945a84d08cda4d93743d8a71fc7bde5839768d4d9e6e6ef3b082d8070838372"
+    },
+    {
+     "path": "assets/icons/themes/sunset/diamond.png",
+     "remote": "assets__icons__themes__sunset__diamond.png.b64",
+     "bytes": 54798,
+     "sha256": "963163ddcbe7121a0b6446d62167da52bdf436722699d1b71a54fa8bce448861"
+    },
+    {
+     "path": "assets/icons/themes/sunset/games.png",
+     "remote": "assets__icons__themes__sunset__games.png.b64",
+     "bytes": 51447,
+     "sha256": "9e03cc59a35313977ad69916b8f1123c02d45b520f4497b618daca7992caf7a1"
+    },
+    {
+     "path": "assets/icons/themes/sunset/journal.png",
+     "remote": "assets__icons__themes__sunset__journal.png.b64",
+     "bytes": 63327,
+     "sha256": "5de702f608f146d32038772085b165238d80e29752a730d4e34ae3fe2433563b"
+    },
+    {
+     "path": "assets/icons/themes/sunset/levels.png",
+     "remote": "assets__icons__themes__sunset__levels.png.b64",
+     "bytes": 74234,
+     "sha256": "de61dbb366441e999ad1b081bba4c9343dfd2092b400e512fda6b66877245b5b"
+    },
+    {
+     "path": "assets/icons/themes/sunset/missions.png",
+     "remote": "assets__icons__themes__sunset__missions.png.b64",
+     "bytes": 57633,
+     "sha256": "aefac9ffc7ac3572b8b430b010ae58694166d0e1721d945b0456b07054beff3e"
+    },
+    {
+     "path": "assets/icons/themes/sunset/rewards.png",
+     "remote": "assets__icons__themes__sunset__rewards.png.b64",
+     "bytes": 75249,
+     "sha256": "090a965f12fa2829315525063b431e7a30ae789c020ec92d235334f32b165efc"
+    },
+    {
+     "path": "assets/icons/themes/sunset/settings.png",
+     "remote": "assets__icons__themes__sunset__settings.png.b64",
+     "bytes": 58393,
+     "sha256": "b57b05ebdb3c25ea63740d30090d9197de64cc8861df14d92a1a30a2721343e1"
+    },
+    {
+     "path": "assets/icons/themes/sunset/shop.png",
+     "remote": "assets__icons__themes__sunset__shop.png.b64",
+     "bytes": 48442,
+     "sha256": "c06cfa253b2dbed7260521a116d85e3bcba48d6a34405f13421728a116faacbd"
+    },
+    {
+     "path": "assets/icons/themes/sunset/streak.png",
+     "remote": "assets__icons__themes__sunset__streak.png.b64",
+     "bytes": 52091,
+     "sha256": "e2ebe64c4d32ea10da77713a292097d00e7a6acf73e6dcd11b7de7704271b2cc"
+    },
+    {
+     "path": "assets/icons/themes/sunset/themes.png",
+     "remote": "assets__icons__themes__sunset__themes.png.b64",
+     "bytes": 61348,
+     "sha256": "eb84a1006bb9428c927f5bd853f114f1333f5369f2d429323fc0be116db03389"
+    },
+    {
+     "path": "assets/icons/themes/sunset/world.png",
+     "remote": "assets__icons__themes__sunset__world.png.b64",
+     "bytes": 62510,
+     "sha256": "34467a32d3d436ceaf3a28a1996642d034d9af44db995288f5f65bde5832ec90"
     }
    ]
   },
@@ -617,6 +1037,90 @@
      "remote": "assets__music__packs__shared__folk_calmo_evening.ogg.b64",
      "bytes": 674065,
      "sha256": "d951609d40a60967006607b103d17a1c86dc9ac71f287c436b23f08751ddbeff"
+    },
+    {
+     "path": "assets/icons/themes/nature/achievements.png",
+     "remote": "assets__icons__themes__nature__achievements.png.b64",
+     "bytes": 53620,
+     "sha256": "bda947684adb254d36f064a95e3174542cd602914fa230e971979a8bc79067d6"
+    },
+    {
+     "path": "assets/icons/themes/nature/chest.png",
+     "remote": "assets__icons__themes__nature__chest.png.b64",
+     "bytes": 52989,
+     "sha256": "d2df4b89c92fd77d1ab2b0359b353b02c3c196b7c47f4235b964b05d010129b4"
+    },
+    {
+     "path": "assets/icons/themes/nature/coin.png",
+     "remote": "assets__icons__themes__nature__coin.png.b64",
+     "bytes": 47738,
+     "sha256": "d10b835f4c15a7cb1b9f5fa2fc6d9f344d8f81b4f32661d6e65500aed7ae9f04"
+    },
+    {
+     "path": "assets/icons/themes/nature/diamond.png",
+     "remote": "assets__icons__themes__nature__diamond.png.b64",
+     "bytes": 38143,
+     "sha256": "730b2067c23c7f8fb44115a20f35d9af2365f5e1a81ca2b746ea8c3091a72125"
+    },
+    {
+     "path": "assets/icons/themes/nature/games.png",
+     "remote": "assets__icons__themes__nature__games.png.b64",
+     "bytes": 52086,
+     "sha256": "0832f1a1e5e00b759a5f9fe32f3f5a53d6f9264c9398dd4f9be49917d1975059"
+    },
+    {
+     "path": "assets/icons/themes/nature/journal.png",
+     "remote": "assets__icons__themes__nature__journal.png.b64",
+     "bytes": 51818,
+     "sha256": "058e2d11eb794f1e4e304b7c470522e92f3d3e4f1820c8ffcbe9e03ec770fffe"
+    },
+    {
+     "path": "assets/icons/themes/nature/levels.png",
+     "remote": "assets__icons__themes__nature__levels.png.b64",
+     "bytes": 55774,
+     "sha256": "e8d66c7e9631733de7580dd78e4e316c847ca4b5048e45f71491d1e979f7e866"
+    },
+    {
+     "path": "assets/icons/themes/nature/missions.png",
+     "remote": "assets__icons__themes__nature__missions.png.b64",
+     "bytes": 49274,
+     "sha256": "1009c38aa3ece4d9917bce2f468fae6e7098cc014b515fbb6d62777c9458fa0a"
+    },
+    {
+     "path": "assets/icons/themes/nature/rewards.png",
+     "remote": "assets__icons__themes__nature__rewards.png.b64",
+     "bytes": 48567,
+     "sha256": "e2bbac76ba4a398f10b96f1c48ae5784c4c01067dd10965ee36268e7ed93b584"
+    },
+    {
+     "path": "assets/icons/themes/nature/settings.png",
+     "remote": "assets__icons__themes__nature__settings.png.b64",
+     "bytes": 53703,
+     "sha256": "1dd6986d623c73642fc07a34094f66515c2e616c57e3827da1320980105e6335"
+    },
+    {
+     "path": "assets/icons/themes/nature/shop.png",
+     "remote": "assets__icons__themes__nature__shop.png.b64",
+     "bytes": 52386,
+     "sha256": "cb203cf6dd5c31365d2e358f4ab320051b0792a8687c1f518dc0712fe0594242"
+    },
+    {
+     "path": "assets/icons/themes/nature/streak.png",
+     "remote": "assets__icons__themes__nature__streak.png.b64",
+     "bytes": 47496,
+     "sha256": "62afc6ed1860b5c5e9028489250a9f8c07ca67adcbc77cd10fd463bbb18f9647"
+    },
+    {
+     "path": "assets/icons/themes/nature/themes.png",
+     "remote": "assets__icons__themes__nature__themes.png.b64",
+     "bytes": 46573,
+     "sha256": "c7030f955f2b3f2f75f9127d6a0a420ada4c6b2630de90ee282cb9b656936fe7"
+    },
+    {
+     "path": "assets/icons/themes/nature/world.png",
+     "remote": "assets__icons__themes__nature__world.png.b64",
+     "bytes": 56202,
+     "sha256": "e68f6ebbe7669548417ecc19da351bf83a195edf1bc6e534bd6a4fbd84ace9ab"
     }
    ]
   },
@@ -720,6 +1224,90 @@
      "remote": "assets__music__packs__shared__caixinha_musica_melodie_victoria.ogg.b64",
      "bytes": 636752,
      "sha256": "89eb8806686df68797ebb40ab038a5e07d7c634874056f31a46e306e8a2df493"
+    },
+    {
+     "path": "assets/icons/themes/crystal/achievements.png",
+     "remote": "assets__icons__themes__crystal__achievements.png.b64",
+     "bytes": 87325,
+     "sha256": "f102efeaaa414c5aa07e4718304a4fff9f6841a04c10a2ba7432275c4fac0c90"
+    },
+    {
+     "path": "assets/icons/themes/crystal/chest.png",
+     "remote": "assets__icons__themes__crystal__chest.png.b64",
+     "bytes": 82149,
+     "sha256": "888212c4fb10b9d9f6190ec88f5fc2688d864ee8628ade7beec41a47cb83d807"
+    },
+    {
+     "path": "assets/icons/themes/crystal/coin.png",
+     "remote": "assets__icons__themes__crystal__coin.png.b64",
+     "bytes": 76075,
+     "sha256": "8d3901f5a0c1c5f7e86caee93c5e1611c8d9b4bce88506bb7bcc1bc0762100f9"
+    },
+    {
+     "path": "assets/icons/themes/crystal/diamond.png",
+     "remote": "assets__icons__themes__crystal__diamond.png.b64",
+     "bytes": 84763,
+     "sha256": "6ae8f2187ca4f1990ec7fbfba08ec92c757d124a5d56716c3bce0abbee081a2a"
+    },
+    {
+     "path": "assets/icons/themes/crystal/games.png",
+     "remote": "assets__icons__themes__crystal__games.png.b64",
+     "bytes": 72091,
+     "sha256": "0ed6e96ee9248fddf9b2af1039e6a88abe40eec77015504ab73f2cee158f29f9"
+    },
+    {
+     "path": "assets/icons/themes/crystal/journal.png",
+     "remote": "assets__icons__themes__crystal__journal.png.b64",
+     "bytes": 72297,
+     "sha256": "21d3d49fd56f7f14db0259c015cb25ab27f297239e36ba7f9f76a6c86f4f35cd"
+    },
+    {
+     "path": "assets/icons/themes/crystal/levels.png",
+     "remote": "assets__icons__themes__crystal__levels.png.b64",
+     "bytes": 66988,
+     "sha256": "12237003631c0b6ff5e15d71d685f6db6fd449b5c3871000a6b3b4e147b2f1fe"
+    },
+    {
+     "path": "assets/icons/themes/crystal/missions.png",
+     "remote": "assets__icons__themes__crystal__missions.png.b64",
+     "bytes": 66980,
+     "sha256": "7483af2f068870027c9665a53c63c32588bfac9c10e4fa239a1900c64d1f44e7"
+    },
+    {
+     "path": "assets/icons/themes/crystal/rewards.png",
+     "remote": "assets__icons__themes__crystal__rewards.png.b64",
+     "bytes": 84824,
+     "sha256": "03a05ea5a6a99c8edf02b28f311dc51fb901325cd5cfcef4dcd51c212e1c3a31"
+    },
+    {
+     "path": "assets/icons/themes/crystal/settings.png",
+     "remote": "assets__icons__themes__crystal__settings.png.b64",
+     "bytes": 80025,
+     "sha256": "319cff1a2ce8b0e1627e2e5b483798f112a42a32704a8b13caf01615954bf2eb"
+    },
+    {
+     "path": "assets/icons/themes/crystal/shop.png",
+     "remote": "assets__icons__themes__crystal__shop.png.b64",
+     "bytes": 57642,
+     "sha256": "a56f8028c386158fbfc6c3fe301733220ab2385bb86d5cb88da9971721a73c9d"
+    },
+    {
+     "path": "assets/icons/themes/crystal/streak.png",
+     "remote": "assets__icons__themes__crystal__streak.png.b64",
+     "bytes": 71646,
+     "sha256": "d02139fa997e332228b4b03e2a9f47083bf4fa1043c1723e283a4428bc83c09a"
+    },
+    {
+     "path": "assets/icons/themes/crystal/themes.png",
+     "remote": "assets__icons__themes__crystal__themes.png.b64",
+     "bytes": 74710,
+     "sha256": "93e850ffbda5bf452503eecb04ff7ad4716ac177051c5ed462b758c42c2fdcb0"
+    },
+    {
+     "path": "assets/icons/themes/crystal/world.png",
+     "remote": "assets__icons__themes__crystal__world.png.b64",
+     "bytes": 68232,
+     "sha256": "0164c25f28fdabeca00f3086fecd26859aecebce2d418aaa677a4f5f6d4a822c"
     }
    ]
   },
@@ -823,6 +1411,90 @@
      "remote": "assets__music__packs__shared__piano_noturno_calmant.ogg.b64",
      "bytes": 560886,
      "sha256": "8a73e1a214bea817e49749420845dcfdc4e78b1fc4c641ceb1bfc349918df5de"
+    },
+    {
+     "path": "assets/icons/themes/cyber/achievements.png",
+     "remote": "assets__icons__themes__cyber__achievements.png.b64",
+     "bytes": 69788,
+     "sha256": "aa19968f6e9674ff44c57a3040327c874f25487d8cbae250d391d6979d924f51"
+    },
+    {
+     "path": "assets/icons/themes/cyber/chest.png",
+     "remote": "assets__icons__themes__cyber__chest.png.b64",
+     "bytes": 80289,
+     "sha256": "7077e931f33b4ff6169306019bdb521572a0a0b069cf3beea05b373bbe9d3e31"
+    },
+    {
+     "path": "assets/icons/themes/cyber/coin.png",
+     "remote": "assets__icons__themes__cyber__coin.png.b64",
+     "bytes": 67032,
+     "sha256": "3702c23f0f259a3e2b4ef954361881baceed075f1eacba28c953a42b55723667"
+    },
+    {
+     "path": "assets/icons/themes/cyber/diamond.png",
+     "remote": "assets__icons__themes__cyber__diamond.png.b64",
+     "bytes": 74562,
+     "sha256": "98d94aaa15c24dec32a3d44b6ee86c1a16464a713c7e08dabd111e88cc1d4b08"
+    },
+    {
+     "path": "assets/icons/themes/cyber/games.png",
+     "remote": "assets__icons__themes__cyber__games.png.b64",
+     "bytes": 66449,
+     "sha256": "3d7a8719adfde277ac669d7052bc62e51273d55b9589cfbc5be9a10fadb5eb62"
+    },
+    {
+     "path": "assets/icons/themes/cyber/journal.png",
+     "remote": "assets__icons__themes__cyber__journal.png.b64",
+     "bytes": 66866,
+     "sha256": "06084d702a0d9c5462962b68f5754f037c8e1078bc865709c6ca14beb6ffb6de"
+    },
+    {
+     "path": "assets/icons/themes/cyber/levels.png",
+     "remote": "assets__icons__themes__cyber__levels.png.b64",
+     "bytes": 69221,
+     "sha256": "f68eec682b9aa12f5ae5a7dd7e61e47a2d0a2c150f4f96a8f042ad527769c125"
+    },
+    {
+     "path": "assets/icons/themes/cyber/missions.png",
+     "remote": "assets__icons__themes__cyber__missions.png.b64",
+     "bytes": 64155,
+     "sha256": "5e8dd0e9417e9cd9e028ea69e3c3d2ce7708a6ffd31a368fc26f046a67bfdac3"
+    },
+    {
+     "path": "assets/icons/themes/cyber/rewards.png",
+     "remote": "assets__icons__themes__cyber__rewards.png.b64",
+     "bytes": 73327,
+     "sha256": "198eaf11101bcfeea8756d83de4fec45e771469c1106f066d0ad327e4a3b3df6"
+    },
+    {
+     "path": "assets/icons/themes/cyber/settings.png",
+     "remote": "assets__icons__themes__cyber__settings.png.b64",
+     "bytes": 75152,
+     "sha256": "4f98f1b2108191bbb6c08dbbc7f575763705e8c328b7b58b8e12e0fb8906e37b"
+    },
+    {
+     "path": "assets/icons/themes/cyber/shop.png",
+     "remote": "assets__icons__themes__cyber__shop.png.b64",
+     "bytes": 71482,
+     "sha256": "daf9faa9934879dfd1b1257c2c801de26fe0e886920ffce10d30f9b3b19b0982"
+    },
+    {
+     "path": "assets/icons/themes/cyber/streak.png",
+     "remote": "assets__icons__themes__cyber__streak.png.b64",
+     "bytes": 84106,
+     "sha256": "a93e1e65798265d2dc17b02dd090fabed240a5853adebb1380b559dce29bf538"
+    },
+    {
+     "path": "assets/icons/themes/cyber/themes.png",
+     "remote": "assets__icons__themes__cyber__themes.png.b64",
+     "bytes": 60760,
+     "sha256": "aac16746d8472f0a0027b73524516fe87a31919e0ea56f264413bc0db6a2574c"
+    },
+    {
+     "path": "assets/icons/themes/cyber/world.png",
+     "remote": "assets__icons__themes__cyber__world.png.b64",
+     "bytes": 71928,
+     "sha256": "0cf19e4d722f32d996d24f222456e4e26af935f959ea54ccf5864fff8b6670ad"
     }
    ]
   },
@@ -926,6 +1598,90 @@
      "remote": "assets__music__packs__shared__cordas_classicas_canon_in_d_major.ogg.b64",
      "bytes": 641799,
      "sha256": "371461f0e72f692cdff99cced59025a6a64b68cc28d1b382ad38bdbd94f9952c"
+    },
+    {
+     "path": "assets/icons/themes/aurora/achievements.png",
+     "remote": "assets__icons__themes__aurora__achievements.png.b64",
+     "bytes": 77567,
+     "sha256": "c3aea16b6aaea22778bd23c56266f4c39379e927ac484981f67ab4353a81eb14"
+    },
+    {
+     "path": "assets/icons/themes/aurora/chest.png",
+     "remote": "assets__icons__themes__aurora__chest.png.b64",
+     "bytes": 71953,
+     "sha256": "1f6fce55d6e45b520f8e2fca85f7e88a329644f801cd89969b14feb88a8288af"
+    },
+    {
+     "path": "assets/icons/themes/aurora/coin.png",
+     "remote": "assets__icons__themes__aurora__coin.png.b64",
+     "bytes": 69350,
+     "sha256": "2285149e2d54dba1d9722f1c9af80663071c5ce501e7a0702ab41857938d8c06"
+    },
+    {
+     "path": "assets/icons/themes/aurora/diamond.png",
+     "remote": "assets__icons__themes__aurora__diamond.png.b64",
+     "bytes": 71792,
+     "sha256": "dc1e9f173a1e43f639e7586101d55158f758c2e58d1621220e304fff9f2c10a5"
+    },
+    {
+     "path": "assets/icons/themes/aurora/games.png",
+     "remote": "assets__icons__themes__aurora__games.png.b64",
+     "bytes": 58469,
+     "sha256": "0d6848fc316c9c5237476eae85c5a29d1e8825017e405d858801e2fc88799d8d"
+    },
+    {
+     "path": "assets/icons/themes/aurora/journal.png",
+     "remote": "assets__icons__themes__aurora__journal.png.b64",
+     "bytes": 73031,
+     "sha256": "e230d76071a5cba42be9ed0759c73a17b1436011a97bf51c4733bdc44e6b2b7d"
+    },
+    {
+     "path": "assets/icons/themes/aurora/levels.png",
+     "remote": "assets__icons__themes__aurora__levels.png.b64",
+     "bytes": 59822,
+     "sha256": "a33bacb357a66f0ad4c79cfee4f80363ee6974c93af0e42ce1f5b14a6f140708"
+    },
+    {
+     "path": "assets/icons/themes/aurora/missions.png",
+     "remote": "assets__icons__themes__aurora__missions.png.b64",
+     "bytes": 63553,
+     "sha256": "e43428f9f7a58872b9222188adb5ae361d72c3e5ee798ae797831077439533d9"
+    },
+    {
+     "path": "assets/icons/themes/aurora/rewards.png",
+     "remote": "assets__icons__themes__aurora__rewards.png.b64",
+     "bytes": 68177,
+     "sha256": "877046ed9ee0d1fe7cf8d3f175b5e484f1ce09b478cd499a41b53d1480c1c519"
+    },
+    {
+     "path": "assets/icons/themes/aurora/settings.png",
+     "remote": "assets__icons__themes__aurora__settings.png.b64",
+     "bytes": 74335,
+     "sha256": "8c492fb0c832d85f1b3234f3f357c8bed0331ac0137c84f884ebc1b95a4bb76b"
+    },
+    {
+     "path": "assets/icons/themes/aurora/shop.png",
+     "remote": "assets__icons__themes__aurora__shop.png.b64",
+     "bytes": 64827,
+     "sha256": "ae085a1b77461cecf2b6fb1cad5e3b1c4c5ab3db1b7c874923ee72134dd83bbe"
+    },
+    {
+     "path": "assets/icons/themes/aurora/streak.png",
+     "remote": "assets__icons__themes__aurora__streak.png.b64",
+     "bytes": 64963,
+     "sha256": "994edaa2a0c10ed017305eb45a2857845de950779356b72bf9d7693f2c441139"
+    },
+    {
+     "path": "assets/icons/themes/aurora/themes.png",
+     "remote": "assets__icons__themes__aurora__themes.png.b64",
+     "bytes": 65324,
+     "sha256": "a8104e37358a4cd065635ec802e3869269070cda2942a6be0365e8db7be1f48b"
+    },
+    {
+     "path": "assets/icons/themes/aurora/world.png",
+     "remote": "assets__icons__themes__aurora__world.png.b64",
+     "bytes": 64477,
+     "sha256": "c6048af7f77703448ea1bd981c30507c69ed60b17fd021dd3ee8c30bebbaac3a"
     }
    ]
   },
@@ -1029,6 +1785,90 @@
      "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
      "bytes": 482675,
      "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    },
+    {
+     "path": "assets/icons/themes/sakura/achievements.png",
+     "remote": "assets__icons__themes__sakura__achievements.png.b64",
+     "bytes": 58373,
+     "sha256": "e7cb7aeb064fb11018989ed02fc728543715d55a0bdab904ab36a500d55649fb"
+    },
+    {
+     "path": "assets/icons/themes/sakura/chest.png",
+     "remote": "assets__icons__themes__sakura__chest.png.b64",
+     "bytes": 59124,
+     "sha256": "efa65e7ee1fb864852384acd4c70bee682244e4191a986d9ba127aaa4ec32ff8"
+    },
+    {
+     "path": "assets/icons/themes/sakura/coin.png",
+     "remote": "assets__icons__themes__sakura__coin.png.b64",
+     "bytes": 55820,
+     "sha256": "bd6348eeef81109341f5d884e98909ad5e0ac96e9da4d0b276d7fcce9e0f4802"
+    },
+    {
+     "path": "assets/icons/themes/sakura/diamond.png",
+     "remote": "assets__icons__themes__sakura__diamond.png.b64",
+     "bytes": 54852,
+     "sha256": "8b05e27f446385ed93c4089a9081edfaad8be70dd7175087076983257689451a"
+    },
+    {
+     "path": "assets/icons/themes/sakura/games.png",
+     "remote": "assets__icons__themes__sakura__games.png.b64",
+     "bytes": 43709,
+     "sha256": "e7e8a1c2f8d50be25f49a0bcac2240106dc697829636f4839cc8bd72578fe60b"
+    },
+    {
+     "path": "assets/icons/themes/sakura/journal.png",
+     "remote": "assets__icons__themes__sakura__journal.png.b64",
+     "bytes": 52866,
+     "sha256": "4f29a80d943a5c3526153eb1cb64a26d337871a59d4409f35c4d072a7c5cd112"
+    },
+    {
+     "path": "assets/icons/themes/sakura/levels.png",
+     "remote": "assets__icons__themes__sakura__levels.png.b64",
+     "bytes": 53165,
+     "sha256": "a01854f9667b89d176cfb6bf2b78bdf690771c5124d5a5103d6ec583fd7876f3"
+    },
+    {
+     "path": "assets/icons/themes/sakura/missions.png",
+     "remote": "assets__icons__themes__sakura__missions.png.b64",
+     "bytes": 49186,
+     "sha256": "a14245d38aef1f2ea2ccd5703c961806c3fbb62110b1f5032d6eebf261d5d85c"
+    },
+    {
+     "path": "assets/icons/themes/sakura/rewards.png",
+     "remote": "assets__icons__themes__sakura__rewards.png.b64",
+     "bytes": 49871,
+     "sha256": "f1a327f75dfc1e6d7db0f7dbe577a5bad66e5ef9fb89b67ea9aecae8d0216def"
+    },
+    {
+     "path": "assets/icons/themes/sakura/settings.png",
+     "remote": "assets__icons__themes__sakura__settings.png.b64",
+     "bytes": 51872,
+     "sha256": "e523366d4cc0ba651f5b5b48e1c750ea819e23221defe76397d73daa51f411b9"
+    },
+    {
+     "path": "assets/icons/themes/sakura/shop.png",
+     "remote": "assets__icons__themes__sakura__shop.png.b64",
+     "bytes": 46835,
+     "sha256": "83043019fb9247c80070afafd6f1498c0d3199d93a43cac58ab50b72920330fa"
+    },
+    {
+     "path": "assets/icons/themes/sakura/streak.png",
+     "remote": "assets__icons__themes__sakura__streak.png.b64",
+     "bytes": 50218,
+     "sha256": "3a019261a3f1d797f5c2a6133f651b03f42cbcac80388dfdc29ad831731c4423"
+    },
+    {
+     "path": "assets/icons/themes/sakura/themes.png",
+     "remote": "assets__icons__themes__sakura__themes.png.b64",
+     "bytes": 45286,
+     "sha256": "843185cb267ca4dcf9b1ee06688f8b6f009923f449bca807adcbfd99de3d2834"
+    },
+    {
+     "path": "assets/icons/themes/sakura/world.png",
+     "remote": "assets__icons__themes__sakura__world.png.b64",
+     "bytes": 59093,
+     "sha256": "8b1d23da42647635357e21477b55a192359dd30da563f5f556f7a1044d9cc215"
     }
    ]
   },
@@ -1132,6 +1972,90 @@
      "remote": "assets__music__packs__shared__violoncelo_piano_reawakening.ogg.b64",
      "bytes": 466302,
      "sha256": "c04e91efc4acc68bc3bf816911b9c74fb84f43f0654c875db6503fee144cb1c1"
+    },
+    {
+     "path": "assets/icons/themes/volcano/achievements.png",
+     "remote": "assets__icons__themes__volcano__achievements.png.b64",
+     "bytes": 70561,
+     "sha256": "28eabce3106fb910b15a16502b7ef00521efc5b69e7decc7a34e206c830c2f01"
+    },
+    {
+     "path": "assets/icons/themes/volcano/chest.png",
+     "remote": "assets__icons__themes__volcano__chest.png.b64",
+     "bytes": 77400,
+     "sha256": "1de9ec1ac8eff051be63553c57d2e915a2f5bf05585559b45f86f578854ef003"
+    },
+    {
+     "path": "assets/icons/themes/volcano/coin.png",
+     "remote": "assets__icons__themes__volcano__coin.png.b64",
+     "bytes": 75395,
+     "sha256": "fb7a5c3c4985aa09bcffcac224f83d28980f1b2d2036cb968498c19f586ba76d"
+    },
+    {
+     "path": "assets/icons/themes/volcano/diamond.png",
+     "remote": "assets__icons__themes__volcano__diamond.png.b64",
+     "bytes": 83602,
+     "sha256": "2ff4c405c8a6deb77d5351254094de1bd38a88b510d3e765629124a69dc3e8ee"
+    },
+    {
+     "path": "assets/icons/themes/volcano/games.png",
+     "remote": "assets__icons__themes__volcano__games.png.b64",
+     "bytes": 62569,
+     "sha256": "2949422c594417bfafc8eef3c3c929f58463d6e7f40dd08b342d8c6414424a5b"
+    },
+    {
+     "path": "assets/icons/themes/volcano/journal.png",
+     "remote": "assets__icons__themes__volcano__journal.png.b64",
+     "bytes": 73057,
+     "sha256": "625bf6bb2ec6ecce0b4c8c7b4d794cb413c6aa4db144591ace23bb1bcffa3063"
+    },
+    {
+     "path": "assets/icons/themes/volcano/levels.png",
+     "remote": "assets__icons__themes__volcano__levels.png.b64",
+     "bytes": 62664,
+     "sha256": "125fa7adb4a4fba06138a8d596851799e0b7e9cd170463a804a123babe972842"
+    },
+    {
+     "path": "assets/icons/themes/volcano/missions.png",
+     "remote": "assets__icons__themes__volcano__missions.png.b64",
+     "bytes": 65709,
+     "sha256": "0c28f64110a65cae4b2d0a17cfa48680d297cd2bfef22f2a63c73f4741e8ea11"
+    },
+    {
+     "path": "assets/icons/themes/volcano/rewards.png",
+     "remote": "assets__icons__themes__volcano__rewards.png.b64",
+     "bytes": 74336,
+     "sha256": "579243f21a0b5accefea08672250a99a1d2153ad2a119b485d5f41c08cee52b4"
+    },
+    {
+     "path": "assets/icons/themes/volcano/settings.png",
+     "remote": "assets__icons__themes__volcano__settings.png.b64",
+     "bytes": 53677,
+     "sha256": "6e2abfaa720b6cbd38ca0f3d5c2ec89a08d73986737a43f3897b4ba33c4a6572"
+    },
+    {
+     "path": "assets/icons/themes/volcano/shop.png",
+     "remote": "assets__icons__themes__volcano__shop.png.b64",
+     "bytes": 69117,
+     "sha256": "8fbca7c8673f5a58789585e89477e0d78a86190b61fd8c8a5d12b1eb189b97aa"
+    },
+    {
+     "path": "assets/icons/themes/volcano/streak.png",
+     "remote": "assets__icons__themes__volcano__streak.png.b64",
+     "bytes": 58556,
+     "sha256": "6e245803b967d2662ac4636e19555419a73a9818ef3a074439dcad2b809aa15a"
+    },
+    {
+     "path": "assets/icons/themes/volcano/themes.png",
+     "remote": "assets__icons__themes__volcano__themes.png.b64",
+     "bytes": 73725,
+     "sha256": "e72c35f4f157135b00ccca4b98241ba1aa2d6c9f198be903c67624eb79ce931b"
+    },
+    {
+     "path": "assets/icons/themes/volcano/world.png",
+     "remote": "assets__icons__themes__volcano__world.png.b64",
+     "bytes": 82870,
+     "sha256": "9f4f0da132f3042c30159239ccb80d4be265ddee26e10263c6aee0aabdd04945"
     }
    ]
   },
@@ -1235,6 +2159,90 @@
      "remote": "assets__music__packs__shared__piano_sereno_white.ogg.b64",
      "bytes": 598445,
      "sha256": "d25eacaaec019d1658d274318c482cf4a50e5ac886028b1c8010878e7836c85e"
+    },
+    {
+     "path": "assets/icons/themes/frost/achievements.png",
+     "remote": "assets__icons__themes__frost__achievements.png.b64",
+     "bytes": 68104,
+     "sha256": "61538396ac34c1959d6e6970aea29b77a8a19e3be4a0d023723e9f1e7e27afd3"
+    },
+    {
+     "path": "assets/icons/themes/frost/chest.png",
+     "remote": "assets__icons__themes__frost__chest.png.b64",
+     "bytes": 83333,
+     "sha256": "ca101b470e5ed8c7da3c0f8e758f9442d8404aef233683928d8db2d3a546e5d8"
+    },
+    {
+     "path": "assets/icons/themes/frost/coin.png",
+     "remote": "assets__icons__themes__frost__coin.png.b64",
+     "bytes": 69688,
+     "sha256": "cc0ddf1037dc6a0c2b90da9c550593bca3e8b822561da8fb44aaf2a86ad6acd9"
+    },
+    {
+     "path": "assets/icons/themes/frost/diamond.png",
+     "remote": "assets__icons__themes__frost__diamond.png.b64",
+     "bytes": 77923,
+     "sha256": "72e3dcc8f1b6924246546dbd035d5794f328c909ce5bfabf25576a724949c25e"
+    },
+    {
+     "path": "assets/icons/themes/frost/games.png",
+     "remote": "assets__icons__themes__frost__games.png.b64",
+     "bytes": 65147,
+     "sha256": "42651bd11650ac4e439253ffb76acf7fbd76c5af1d4e1947949a94b77872ffde"
+    },
+    {
+     "path": "assets/icons/themes/frost/journal.png",
+     "remote": "assets__icons__themes__frost__journal.png.b64",
+     "bytes": 77579,
+     "sha256": "80fba5ca4e98f6ca9890a94f771cae13db548a789cacaee2dddceac7021ae298"
+    },
+    {
+     "path": "assets/icons/themes/frost/levels.png",
+     "remote": "assets__icons__themes__frost__levels.png.b64",
+     "bytes": 54920,
+     "sha256": "8cf72eec7b1d7fec7fe99130b19685d79afadf5aff052ab1e17dfcc8f3fb6505"
+    },
+    {
+     "path": "assets/icons/themes/frost/missions.png",
+     "remote": "assets__icons__themes__frost__missions.png.b64",
+     "bytes": 75217,
+     "sha256": "27e7b05a22d460a236d320a58bcfdef8eb21dee959edf16b1579c04f9f33e61f"
+    },
+    {
+     "path": "assets/icons/themes/frost/rewards.png",
+     "remote": "assets__icons__themes__frost__rewards.png.b64",
+     "bytes": 72646,
+     "sha256": "ff97f83fd3bd551acc664bd8161dea5b3bed85f9019ecbea559a4561b88f4f66"
+    },
+    {
+     "path": "assets/icons/themes/frost/settings.png",
+     "remote": "assets__icons__themes__frost__settings.png.b64",
+     "bytes": 82044,
+     "sha256": "1d86819db5b62c5bac443670c106fdee48c6c75607ae936b37c45796105f33d6"
+    },
+    {
+     "path": "assets/icons/themes/frost/shop.png",
+     "remote": "assets__icons__themes__frost__shop.png.b64",
+     "bytes": 71760,
+     "sha256": "a3f750b2948bf9e47eac840321f678256d4ba6b502f0529beffa4abbf6f4f0af"
+    },
+    {
+     "path": "assets/icons/themes/frost/streak.png",
+     "remote": "assets__icons__themes__frost__streak.png.b64",
+     "bytes": 85045,
+     "sha256": "5c33d66cf88ebe39d18a2a6e8c3e7a0fa1ca10575d44551349b57fde649e277b"
+    },
+    {
+     "path": "assets/icons/themes/frost/themes.png",
+     "remote": "assets__icons__themes__frost__themes.png.b64",
+     "bytes": 65497,
+     "sha256": "e4412963f4eaa773f9cea5918cefdd4d13e13e2bc3b3f63072cd5ce8c8191f42"
+    },
+    {
+     "path": "assets/icons/themes/frost/world.png",
+     "remote": "assets__icons__themes__frost__world.png.b64",
+     "bytes": 77504,
+     "sha256": "8d9ddb537aab447b05ce7f63101a1171c8a109026ed8747596e91aac03c7a938"
     }
    ]
   },
@@ -1338,6 +2346,90 @@
      "remote": "assets__music__packs__shared__piano_alegre_two_together.ogg.b64",
      "bytes": 602335,
      "sha256": "4cdf17c14ef74e6c76fd004f9962666b1a9940e37ce0bcccb5c2ec89519cc05c"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/achievements.png",
+     "remote": "assets__icons__themes__steampunk__achievements.png.b64",
+     "bytes": 69618,
+     "sha256": "099798872bb7c4d6045ad8ee2d644a94bab867e6b46c14178cf17983c1ff91c1"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/chest.png",
+     "remote": "assets__icons__themes__steampunk__chest.png.b64",
+     "bytes": 75606,
+     "sha256": "21f0de34fe8ff5039e4081260e9520c3cbb7b30e63333bf7e673c604a76b777f"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/coin.png",
+     "remote": "assets__icons__themes__steampunk__coin.png.b64",
+     "bytes": 58611,
+     "sha256": "17cf6f84a48d55db69a901b17a6347337e47bb1276140dcefd34e24d3da75299"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/diamond.png",
+     "remote": "assets__icons__themes__steampunk__diamond.png.b64",
+     "bytes": 73263,
+     "sha256": "d9e7261948c60694aefabd665ce4a392bd94d70db2fc79dbbaf4ab6d596abffe"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/games.png",
+     "remote": "assets__icons__themes__steampunk__games.png.b64",
+     "bytes": 81717,
+     "sha256": "fd56ede54c755aeba3edb26fc32ad5113d5e7b6fb9a630c06a5041b616310264"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/journal.png",
+     "remote": "assets__icons__themes__steampunk__journal.png.b64",
+     "bytes": 69198,
+     "sha256": "cfad936eb41296a00bba5938205662bf7bac232c5bea7811bf37d1bd651f8660"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/levels.png",
+     "remote": "assets__icons__themes__steampunk__levels.png.b64",
+     "bytes": 74362,
+     "sha256": "211760423b62627d8d2fb9e3e3868c9f48622b4877ed98771bb49ae842e473de"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/missions.png",
+     "remote": "assets__icons__themes__steampunk__missions.png.b64",
+     "bytes": 67861,
+     "sha256": "927f4f32683f2289caa2aa827cc18de3109584f688603ef9c74188b164913d8e"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/rewards.png",
+     "remote": "assets__icons__themes__steampunk__rewards.png.b64",
+     "bytes": 67787,
+     "sha256": "34dbccf4884b8d208d2d87306d9e209b255f9dfac3a4150b24b843191993288e"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/settings.png",
+     "remote": "assets__icons__themes__steampunk__settings.png.b64",
+     "bytes": 86202,
+     "sha256": "6d331dd7ffbd0f8ff42fe3e3369ff2b93b888d7eb002d53276f3f3a3bf2b3026"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/shop.png",
+     "remote": "assets__icons__themes__steampunk__shop.png.b64",
+     "bytes": 62485,
+     "sha256": "00f99ca119bee2159b7a7429e65c390803384648ba816f23f44c214b4462ff95"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/streak.png",
+     "remote": "assets__icons__themes__steampunk__streak.png.b64",
+     "bytes": 57673,
+     "sha256": "11b09c3fef99d7d890489b42316bfcd917fe87278cce98882f86b0f2764408a6"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/themes.png",
+     "remote": "assets__icons__themes__steampunk__themes.png.b64",
+     "bytes": 73496,
+     "sha256": "3991643ce68d0777e0c3b241c317015d83ab776bf1c099487871d5acb47b610b"
+    },
+    {
+     "path": "assets/icons/themes/steampunk/world.png",
+     "remote": "assets__icons__themes__steampunk__world.png.b64",
+     "bytes": 66913,
+     "sha256": "bf0bfe38c396438438c9f1c464e6e8de2a389f56216c04df214f9dbdec019c4b"
     }
    ]
   },
@@ -1441,6 +2533,90 @@
      "remote": "assets__music__packs__shared__ambient_mistico_virtutes_instrumenti.ogg.b64",
      "bytes": 596447,
      "sha256": "d1c203727690c540d5c26e39a1e42c143603574efa8897fb2928c33f9d960e7c"
+    },
+    {
+     "path": "assets/icons/themes/abyss/achievements.png",
+     "remote": "assets__icons__themes__abyss__achievements.png.b64",
+     "bytes": 71901,
+     "sha256": "3fe6bbe2ccccfadf01963cbce41f0b99da215b08e9fe85d765b39ca2773de860"
+    },
+    {
+     "path": "assets/icons/themes/abyss/chest.png",
+     "remote": "assets__icons__themes__abyss__chest.png.b64",
+     "bytes": 68409,
+     "sha256": "c9ff1727f2359370ad4b4daa3039a22d04bef6ea3d8648c13b268cbb5e132bf7"
+    },
+    {
+     "path": "assets/icons/themes/abyss/coin.png",
+     "remote": "assets__icons__themes__abyss__coin.png.b64",
+     "bytes": 71757,
+     "sha256": "6fdc7ea5bc328a3d99352c15bc113463549dcb8305ad50fee307c841666f78bd"
+    },
+    {
+     "path": "assets/icons/themes/abyss/diamond.png",
+     "remote": "assets__icons__themes__abyss__diamond.png.b64",
+     "bytes": 72186,
+     "sha256": "424293dc6ac7dba024795a7227f3b5013ac129e89074b128bf3c3df37e0ea573"
+    },
+    {
+     "path": "assets/icons/themes/abyss/games.png",
+     "remote": "assets__icons__themes__abyss__games.png.b64",
+     "bytes": 63967,
+     "sha256": "13000b578d99915732273241e470a3f97220bf548e8882da92332673268765ea"
+    },
+    {
+     "path": "assets/icons/themes/abyss/journal.png",
+     "remote": "assets__icons__themes__abyss__journal.png.b64",
+     "bytes": 71013,
+     "sha256": "7ee5ea8c77f1d4baeb9c5ea732a1d4f35f253f1d02e7125ec47008c40be370b2"
+    },
+    {
+     "path": "assets/icons/themes/abyss/levels.png",
+     "remote": "assets__icons__themes__abyss__levels.png.b64",
+     "bytes": 67239,
+     "sha256": "5f8753ba815b2650b8020884b4c47b436de0d77b667e85a92f47c69f921deb2c"
+    },
+    {
+     "path": "assets/icons/themes/abyss/missions.png",
+     "remote": "assets__icons__themes__abyss__missions.png.b64",
+     "bytes": 64185,
+     "sha256": "7b1af43d70d9f779f27c4ec45f2d262e0672cc607c0862665de82bd51f0faafa"
+    },
+    {
+     "path": "assets/icons/themes/abyss/rewards.png",
+     "remote": "assets__icons__themes__abyss__rewards.png.b64",
+     "bytes": 66469,
+     "sha256": "d9d75df0073dbfc3ac5e035f1de1186ee5ceca2647f853402dd183a26507300a"
+    },
+    {
+     "path": "assets/icons/themes/abyss/settings.png",
+     "remote": "assets__icons__themes__abyss__settings.png.b64",
+     "bytes": 89865,
+     "sha256": "387e4fe579ce1cf96143b5c64c2c2f210304f182f207c94efecca6f7d4438aa7"
+    },
+    {
+     "path": "assets/icons/themes/abyss/shop.png",
+     "remote": "assets__icons__themes__abyss__shop.png.b64",
+     "bytes": 59318,
+     "sha256": "4385a7bc8daf55e1bdbf9638b5ee6abd16c76dd0782c58807a546cc34afecaf7"
+    },
+    {
+     "path": "assets/icons/themes/abyss/streak.png",
+     "remote": "assets__icons__themes__abyss__streak.png.b64",
+     "bytes": 66262,
+     "sha256": "cd4ed2c1a76ccf794b69082c91d38cde2eb84ca398bcc859b8469e6276360887"
+    },
+    {
+     "path": "assets/icons/themes/abyss/themes.png",
+     "remote": "assets__icons__themes__abyss__themes.png.b64",
+     "bytes": 63781,
+     "sha256": "14899341aabe1c6a19b13476345324f33a05a914c2284de3abd3edfc125af08a"
+    },
+    {
+     "path": "assets/icons/themes/abyss/world.png",
+     "remote": "assets__icons__themes__abyss__world.png.b64",
+     "bytes": 69727,
+     "sha256": "b1645116ab4dda8a23b3d942abe1461cd329ef1b52a96acbbdac00b34f6575b1"
     }
    ]
   },
@@ -1544,6 +2720,90 @@
      "remote": "assets__music__packs__shared__piano_cristal_winter_chimes.ogg.b64",
      "bytes": 502786,
      "sha256": "a9895f01fe999bb9a0dc09727619d007d8287d39313790205ae650651365e050"
+    },
+    {
+     "path": "assets/icons/themes/carnival/achievements.png",
+     "remote": "assets__icons__themes__carnival__achievements.png.b64",
+     "bytes": 65363,
+     "sha256": "44448210d070a61b189dbca0a9569b91f739c52dc882cccf082996fed20386c4"
+    },
+    {
+     "path": "assets/icons/themes/carnival/chest.png",
+     "remote": "assets__icons__themes__carnival__chest.png.b64",
+     "bytes": 76805,
+     "sha256": "433ab056719da65d9fa507c96c907a366289370546128828606b2ed64309a44d"
+    },
+    {
+     "path": "assets/icons/themes/carnival/coin.png",
+     "remote": "assets__icons__themes__carnival__coin.png.b64",
+     "bytes": 66861,
+     "sha256": "9ccbe16cead716302528afa16252d6ef495c8febad436d55531c8cec24cae0c2"
+    },
+    {
+     "path": "assets/icons/themes/carnival/diamond.png",
+     "remote": "assets__icons__themes__carnival__diamond.png.b64",
+     "bytes": 61984,
+     "sha256": "9b7980eea886ebf93f45782a124e74b0d83d75f2f363dd14a3c7a4abd9001f71"
+    },
+    {
+     "path": "assets/icons/themes/carnival/games.png",
+     "remote": "assets__icons__themes__carnival__games.png.b64",
+     "bytes": 68839,
+     "sha256": "2ad041f9f7c5e29278be715c0570460daa1f09c1f12795fb5036f9258920aab1"
+    },
+    {
+     "path": "assets/icons/themes/carnival/journal.png",
+     "remote": "assets__icons__themes__carnival__journal.png.b64",
+     "bytes": 75698,
+     "sha256": "d152984815878c93ba028d8170835b1c447f8873f0f02109a577ab7f8653e0d4"
+    },
+    {
+     "path": "assets/icons/themes/carnival/levels.png",
+     "remote": "assets__icons__themes__carnival__levels.png.b64",
+     "bytes": 75331,
+     "sha256": "be6b837311dbcae10206544e7c9734baff777be2caf53ece0cd3d06d91ffa3fe"
+    },
+    {
+     "path": "assets/icons/themes/carnival/missions.png",
+     "remote": "assets__icons__themes__carnival__missions.png.b64",
+     "bytes": 58756,
+     "sha256": "b9f7b0dbb5b0d17504d04fc8442a5e2e41ca79843ce664e828c83d3fb521b832"
+    },
+    {
+     "path": "assets/icons/themes/carnival/rewards.png",
+     "remote": "assets__icons__themes__carnival__rewards.png.b64",
+     "bytes": 64342,
+     "sha256": "5608d9ddab63c0b073f5c25a9c2ca6f72e180f60b33b39e567189a2ade64df03"
+    },
+    {
+     "path": "assets/icons/themes/carnival/settings.png",
+     "remote": "assets__icons__themes__carnival__settings.png.b64",
+     "bytes": 85355,
+     "sha256": "b8bf0bb7a97230de3407e4b63f3cb894e58257ce08572e203355ab46ba487c9b"
+    },
+    {
+     "path": "assets/icons/themes/carnival/shop.png",
+     "remote": "assets__icons__themes__carnival__shop.png.b64",
+     "bytes": 69236,
+     "sha256": "88146a67c05568af2522b7b58332a5126b02c9f4918ce917939f1c456995edd7"
+    },
+    {
+     "path": "assets/icons/themes/carnival/streak.png",
+     "remote": "assets__icons__themes__carnival__streak.png.b64",
+     "bytes": 63462,
+     "sha256": "1d0f2f7cfe7fb49123eba0bb2e48ea15fe76462f3e0e6c946be35fb5565b76b4"
+    },
+    {
+     "path": "assets/icons/themes/carnival/themes.png",
+     "remote": "assets__icons__themes__carnival__themes.png.b64",
+     "bytes": 74599,
+     "sha256": "288c75b69fe3374b51a033736c1aa74e2a161141cb64c2ccd252bdb1d6d8d38c"
+    },
+    {
+     "path": "assets/icons/themes/carnival/world.png",
+     "remote": "assets__icons__themes__carnival__world.png.b64",
+     "bytes": 68348,
+     "sha256": "a191337ab84a4e6e6fa08c178b85617179345f532bb43549f0a8bf261e024c6d"
     }
    ]
   },
@@ -1647,6 +2907,90 @@
      "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_01.ogg.b64",
      "bytes": 574964,
      "sha256": "d36d78edec82ea903dd41250655fb5e0a569fc5eab2ea591a4295769169486a6"
+    },
+    {
+     "path": "assets/icons/themes/observatory/achievements.png",
+     "remote": "assets__icons__themes__observatory__achievements.png.b64",
+     "bytes": 77495,
+     "sha256": "3b16b53f5b04e0371e029edd0ad8ed1a07a24dabdb2d265d65045514fc7cf100"
+    },
+    {
+     "path": "assets/icons/themes/observatory/chest.png",
+     "remote": "assets__icons__themes__observatory__chest.png.b64",
+     "bytes": 76391,
+     "sha256": "79fdd7750895c4a6ed911a7af4bc97502db65e29d58edd5e5b913116d04ff822"
+    },
+    {
+     "path": "assets/icons/themes/observatory/coin.png",
+     "remote": "assets__icons__themes__observatory__coin.png.b64",
+     "bytes": 71087,
+     "sha256": "05a4e5631a4ac7f98740105a266f2b4e25b5148b510367c23a9fd3b99cfb7c7c"
+    },
+    {
+     "path": "assets/icons/themes/observatory/diamond.png",
+     "remote": "assets__icons__themes__observatory__diamond.png.b64",
+     "bytes": 78702,
+     "sha256": "9dce05eccce9175c409ae79eb226116b19fd581b52597e881e7aa97458a0f8ff"
+    },
+    {
+     "path": "assets/icons/themes/observatory/games.png",
+     "remote": "assets__icons__themes__observatory__games.png.b64",
+     "bytes": 69168,
+     "sha256": "226f3447365babcc48fc8a99ff8d3379798d893087b97995f79a11a17356f744"
+    },
+    {
+     "path": "assets/icons/themes/observatory/journal.png",
+     "remote": "assets__icons__themes__observatory__journal.png.b64",
+     "bytes": 73714,
+     "sha256": "4b068a978c132cdb1626e2591d2cfe6046f7c145cb2472795c21964df8f68b5a"
+    },
+    {
+     "path": "assets/icons/themes/observatory/levels.png",
+     "remote": "assets__icons__themes__observatory__levels.png.b64",
+     "bytes": 63632,
+     "sha256": "d76ab756290cdd1b88c26cb5930c202a3b25138dcb84aacbabedb3643b8dfa90"
+    },
+    {
+     "path": "assets/icons/themes/observatory/missions.png",
+     "remote": "assets__icons__themes__observatory__missions.png.b64",
+     "bytes": 64428,
+     "sha256": "3928c3aefaded4d230f077a47d0ec6c83355e95fb05981d444ee521a1c9b1110"
+    },
+    {
+     "path": "assets/icons/themes/observatory/rewards.png",
+     "remote": "assets__icons__themes__observatory__rewards.png.b64",
+     "bytes": 55934,
+     "sha256": "466f0afa0e7397b6bb67e0327aa9765fb69f691b12ec6a0ef881ea214ee0876d"
+    },
+    {
+     "path": "assets/icons/themes/observatory/settings.png",
+     "remote": "assets__icons__themes__observatory__settings.png.b64",
+     "bytes": 57865,
+     "sha256": "2693e191d4dacbb517e159560318085e5e9ecdb2378750e3c952001513125bff"
+    },
+    {
+     "path": "assets/icons/themes/observatory/shop.png",
+     "remote": "assets__icons__themes__observatory__shop.png.b64",
+     "bytes": 62926,
+     "sha256": "046e6f58b9c3b3bd784f79640a913501d4aaa2fe4f7dfda6da1eab744ad573fb"
+    },
+    {
+     "path": "assets/icons/themes/observatory/streak.png",
+     "remote": "assets__icons__themes__observatory__streak.png.b64",
+     "bytes": 75848,
+     "sha256": "b4d31792b7824b30172c7fe4ae576d398e2cea10a3b730798df8090639aa450f"
+    },
+    {
+     "path": "assets/icons/themes/observatory/themes.png",
+     "remote": "assets__icons__themes__observatory__themes.png.b64",
+     "bytes": 73572,
+     "sha256": "73dcc69cc4635152a78c1171648c430d744c5fd00459153c2dafea116dd9a5d2"
+    },
+    {
+     "path": "assets/icons/themes/observatory/world.png",
+     "remote": "assets__icons__themes__observatory__world.png.b64",
+     "bytes": 79380,
+     "sha256": "f0b070972233b680bb45be2dc8afea7fb9c746e76b36c45801954068c9a520ab"
     }
    ]
   },
