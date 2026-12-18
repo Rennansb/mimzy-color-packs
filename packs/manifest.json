@@ -7526,6 +7526,51 @@
    ]
   },
   {
+   "id": "map_city_growth",
+   "namePt": "Mapa da cidade — cristal crescendo (online)",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/story/mapa_feliz_v235_medio.jpg",
+     "remote": "assets__images__story__mapa_feliz_v235_medio.jpg.b64",
+     "bytes": 1965453,
+     "sha256": "5871dda6742134bb8ef763524df7a34fe8029c925dad6e3a582141f8b7877bbd"
+    },
+    {
+     "path": "assets/images/story/mapa_feliz_v235_grande.jpg",
+     "remote": "assets__images__story__mapa_feliz_v235_grande.jpg.b64",
+     "bytes": 2010158,
+     "sha256": "5dedf6b25644ab0409537175ce5dd0adeacc719059e677b6e1b4bc9f42ab1fd7"
+    }
+   ]
+  },
+  {
+   "id": "map_country",
+   "namePt": "Mapa online de Aurélia (país gigante)",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/story/mapa_pais.jpg",
+     "remote": "assets__images__story__mapa_pais.jpg.b64",
+     "bytes": 1260473,
+     "sha256": "0276bb1ebe87f65ae4fd09e22c4ace4e5e3ac2b8ca7c8264951506c96a120138"
+    }
+   ]
+  },
+  {
+   "id": "map_earth",
+   "namePt": "Mapa online da Terra (planeta fictício)",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/story/mapa_terra.jpg",
+     "remote": "assets__images__story__mapa_terra.jpg.b64",
+     "bytes": 1107203,
+     "sha256": "6aa639f49454a0a6e6ef72b50081868665b7d23ac7f83a02d150d678ffe4f878"
+    }
+   ]
+  },
+  {
    "id": "city_pack",
    "namePt": "Cidade Prisma (cenas e moradores)",
    "embedded": false,
@@ -7865,48 +7910,6 @@
      "remote": "assets__images__world__animais_rua.jpg.b64",
      "bytes": 307190,
      "sha256": "2d6bf03bf0f03a4de18a41d3c25213859b930440379091b611b280399bb3b163"
-    },
-    {
-     "path": "assets/images/story/mapa_cidade_orion.jpg",
-     "remote": "assets__images__story__mapa_cidade_orion.jpg.b64",
-     "bytes": 2087075,
-     "sha256": "ae1c229413addaa7494aed95e5b733fde3630fb1b852bc5c5b46f777c5693f6c"
-    },
-    {
-     "path": "assets/images/story/mapa_feliz_v235.jpg",
-     "remote": "assets__images__story__mapa_feliz_v235.jpg.b64",
-     "bytes": 2174495,
-     "sha256": "bfbbf8584bc152d8f33e96662a4d711985eb28f39a51a48f38689f9e356c5d01"
-    },
-    {
-     "path": "assets/images/story/mapa_feliz_v235_medio.jpg",
-     "remote": "assets__images__story__mapa_feliz_v235_medio.jpg.b64",
-     "bytes": 1965453,
-     "sha256": "5871dda6742134bb8ef763524df7a34fe8029c925dad6e3a582141f8b7877bbd"
-    },
-    {
-     "path": "assets/images/story/mapa_feliz_v235_grande.jpg",
-     "remote": "assets__images__story__mapa_feliz_v235_grande.jpg.b64",
-     "bytes": 2010158,
-     "sha256": "5dedf6b25644ab0409537175ce5dd0adeacc719059e677b6e1b4bc9f42ab1fd7"
-    },
-    {
-     "path": "assets/images/story/mapa_triste_v235.jpg",
-     "remote": "assets__images__story__mapa_triste_v235.jpg.b64",
-     "bytes": 1594077,
-     "sha256": "499e336a00a833a1be2805eaae3f6e8084aebb9289ad217b6aed0a7bb9a495e2"
-    },
-    {
-     "path": "assets/images/story/mapa_pais.jpg",
-     "remote": "assets__images__story__mapa_pais.jpg.b64",
-     "bytes": 1708708,
-     "sha256": "d4243de0445aeb7a4f46e200add81ce914e5614c65135b74d65e11fd4853352b"
-    },
-    {
-     "path": "assets/images/story/mapa_terra.jpg",
-     "remote": "assets__images__story__mapa_terra.jpg.b64",
-     "bytes": 1183715,
-     "sha256": "dec8c24afbfb3da7424d9cf89b816b37a1110f08494c0f40722557093b7196a6"
     }
    ]
   }
