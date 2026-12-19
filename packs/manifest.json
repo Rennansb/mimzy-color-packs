@@ -8185,26 +8185,26 @@
     {
      "path": "assets/master/master_welcome.png",
      "remote": "assets__master__master_welcome.png.b64",
-     "bytes": 88080,
-     "sha256": "2b5c99ada452c04288c60d254fbe94fea92e9e7de0d73b687176b4464cf8c046"
+     "bytes": 51758,
+     "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
     },
     {
      "path": "assets/master/master_thinking.png",
      "remote": "assets__master__master_thinking.png.b64",
-     "bytes": 76007,
-     "sha256": "fca1878269adaa95ca9621b999b9053f6f91e9ae9933f6bc8691b28b8d9885f8"
+     "bytes": 51758,
+     "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
     },
     {
      "path": "assets/master/master_celebrating.png",
      "remote": "assets__master__master_celebrating.png.b64",
-     "bytes": 73616,
-     "sha256": "bbc368da4640474c8c494c3decae94cb6315c5a0f5d16338829cfbe94914a5b8"
+     "bytes": 47445,
+     "sha256": "54a3dbe7259f2904dd0e9c6056e1cc288c06f590fa71e2634e7e2214f3d6f7c2"
     },
     {
      "path": "assets/master/master_phone.png",
      "remote": "assets__master__master_phone.png.b64",
-     "bytes": 89058,
-     "sha256": "cff5abcbae13d3bad5068518fb6002c06f001aee67b4b5a596606939e3dc4c28"
+     "bytes": 52520,
+     "sha256": "b9788db288ec4ba4d27359871782e7d688e5245d7da0a1801e3c4fee23fb9390"
     },
     {
      "path": "assets/master/orion_master.png",
@@ -8239,8 +8239,8 @@
     {
      "path": "assets/master/cassio_vesper.png",
      "remote": "assets__master__cassio_vesper.png.b64",
-     "bytes": 63776,
-     "sha256": "c49e11752ac11d30cf1ba096c4d38913f73063524021fabb2ff147935567663d"
+     "bytes": 42201,
+     "sha256": "61df43697da7de82a4c319575c135f32c191e2b5980ba3e01f0c880ef524825f"
     },
     {
      "path": "assets/master/lina_vidralia.png",
@@ -8389,74 +8389,74 @@
     {
      "path": "assets/master/aurelio_laugh.png",
      "remote": "assets__master__aurelio_laugh.png.b64",
-     "bytes": 76078,
-     "sha256": "351c259b54d9acc558d5b120515e355cebad6b9ac9cb6249351246cf83fa3f9b"
+     "bytes": 52520,
+     "sha256": "b9788db288ec4ba4d27359871782e7d688e5245d7da0a1801e3c4fee23fb9390"
     },
     {
      "path": "assets/master/aurelio_surprise.png",
      "remote": "assets__master__aurelio_surprise.png.b64",
-     "bytes": 82353,
-     "sha256": "50a4ec97c164fde20c976577aa97b676c4ab094a53771eee09ea717c9577b49f"
+     "bytes": 52520,
+     "sha256": "b9788db288ec4ba4d27359871782e7d688e5245d7da0a1801e3c4fee23fb9390"
     },
     {
      "path": "assets/master/aurelio_sad.png",
      "remote": "assets__master__aurelio_sad.png.b64",
-     "bytes": 86390,
-     "sha256": "ec990b1275fd8b15873a1a594099f5e566e6a799d8aa750006774cbbd830f26c"
+     "bytes": 51758,
+     "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
     },
     {
      "path": "assets/master/aurelio_serious.png",
      "remote": "assets__master__aurelio_serious.png.b64",
-     "bytes": 85189,
-     "sha256": "ea0f975615e3ff7343e615f87c45c7338a072d20096111077162e29ca3b83b35"
+     "bytes": 47445,
+     "sha256": "54a3dbe7259f2904dd0e9c6056e1cc288c06f590fa71e2634e7e2214f3d6f7c2"
     },
     {
      "path": "assets/master/aurelio_welcome.png",
      "remote": "assets__master__aurelio_welcome.png.b64",
-     "bytes": 73543,
-     "sha256": "4051869ae3424c750340a7939cc8c39865c13548941f51a3afb8962c734e55f9"
+     "bytes": 51758,
+     "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
     },
     {
      "path": "assets/master/aurelio_magnifier.png",
      "remote": "assets__master__aurelio_magnifier.png.b64",
-     "bytes": 79168,
-     "sha256": "b2d45ab7d5b4a1a05597c20258771628c39191b53640fff12ec52ed2deeb4d43"
+     "bytes": 47445,
+     "sha256": "54a3dbe7259f2904dd0e9c6056e1cc288c06f590fa71e2634e7e2214f3d6f7c2"
     },
     {
      "path": "assets/master/cassio_sorry.png",
      "remote": "assets__master__cassio_sorry.png.b64",
-     "bytes": 64760,
-     "sha256": "fbcf98045a0276f9ffcc81e78df6c4bf423a8b606e5aeb2cc9870293413e0da1"
+     "bytes": 40114,
+     "sha256": "71d78f41cd04f87c3a5dbb51850b179f4cf1354c7f28c48b029fa302ac969ca0"
     },
     {
      "path": "assets/master/cassio_hope.png",
      "remote": "assets__master__cassio_hope.png.b64",
-     "bytes": 62102,
-     "sha256": "fa21335926ae3c0f9a810e80f9ac31689d54e8f29923c94abd6601f7c6b1e271"
+     "bytes": 39670,
+     "sha256": "96eb88dd704865a28e2bbe1b298c2cb4d93ce915ae897805cbfacc227a4c55e8"
     },
     {
      "path": "assets/master/cassio_ashamed.png",
      "remote": "assets__master__cassio_ashamed.png.b64",
-     "bytes": 55316,
-     "sha256": "f2d894354f572c983d61eb1679768351018c747e692fd6ddbd0bd3cc9f9ffd40"
+     "bytes": 40114,
+     "sha256": "71d78f41cd04f87c3a5dbb51850b179f4cf1354c7f28c48b029fa302ac969ca0"
     },
     {
      "path": "assets/master/cassio_surprise.png",
      "remote": "assets__master__cassio_surprise.png.b64",
-     "bytes": 61817,
-     "sha256": "7aeef6aa59b97eaa1aaacc42dbb295956c3d572fdac2a318fc7175399fb715ad"
+     "bytes": 42201,
+     "sha256": "61df43697da7de82a4c319575c135f32c191e2b5980ba3e01f0c880ef524825f"
     },
     {
      "path": "assets/master/cassio_smile.png",
      "remote": "assets__master__cassio_smile.png.b64",
-     "bytes": 64038,
-     "sha256": "98090a84a052d5377a53d990b719c2d5571ac8ec2a73f97b2e85a722b68bbd24"
+     "bytes": 39670,
+     "sha256": "96eb88dd704865a28e2bbe1b298c2cb4d93ce915ae897805cbfacc227a4c55e8"
     },
     {
      "path": "assets/master/cassio_violet.png",
      "remote": "assets__master__cassio_violet.png.b64",
-     "bytes": 60906,
-     "sha256": "4cc407262a377edc7ad06445ff4ade9bbb3f57024a489e8a1295c4f2c716dbf9"
+     "bytes": 39670,
+     "sha256": "96eb88dd704865a28e2bbe1b298c2cb4d93ce915ae897805cbfacc227a4c55e8"
     },
     {
      "path": "assets/master/orion_laugh.png",
@@ -8775,6 +8775,18 @@
      "remote": "assets__voice__master__es__master_p4_orion.ogg.b64",
      "bytes": 52048,
      "sha256": "e6eb0df3e7be0361041fe69553d95c70f1da911137ea30a9c2b108d0d78188fd"
+    },
+    {
+     "path": "assets/master/cover_world.jpg",
+     "remote": "assets__master__cover_world.jpg.b64",
+     "bytes": 257879,
+     "sha256": "9a9fc3fb3986ac31a8eb7a6f063b48d65fdc8de529f0d1bd13f91d565a15f648"
+    },
+    {
+     "path": "assets/master/cover_aurelio.png",
+     "remote": "assets__master__cover_aurelio.png.b64",
+     "bytes": 51758,
+     "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
     }
    ]
   }
