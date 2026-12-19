@@ -7381,199 +7381,6 @@
    ]
   },
   {
-   "id": "orion_maduro_pack",
-   "namePt": "Dr. Orion maduro (poses extras)",
-   "embedded": false,
-   "files": [
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_apresentando_cidade.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_apresentando_cidade.png.b64",
-     "bytes": 59731,
-     "sha256": "be30ccc756876afdf8f7749989f6fe2602ced0760e16471095d662a6482d60eb"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_boa_noite.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_boa_noite.png.b64",
-     "bytes": 76313,
-     "sha256": "d1277f45d64dc03775f75e1fe45ecdb410333afe93e0c16a4a8b127e39f05509"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_bocejando.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_bocejando.png.b64",
-     "bytes": 76313,
-     "sha256": "d1277f45d64dc03775f75e1fe45ecdb410333afe93e0c16a4a8b127e39f05509"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_calm.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_calm.png.b64",
-     "bytes": 57022,
-     "sha256": "32f74a8ebc4860ca71986b3c4d047921107f318e5c0dcb7ade760681bb64c452"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_celebrate2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_celebrate2.png.b64",
-     "bytes": 61367,
-     "sha256": "8f28828a96a0a3109aaf8af2376599f0d47fc7ed637678b3a92535556cbcafdb"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_celebrate3.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_celebrate3.png.b64",
-     "bytes": 87711,
-     "sha256": "0e3c6e6b83066b5309a20873a86f72d6a8e362f256d30023c9028522a76e3bd9"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_confete.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_confete.png.b64",
-     "bytes": 69266,
-     "sha256": "b96384190e471a9a4cef8aafa65bd7fe54ead154fb4b43045e532951f2820650"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_confuso_cabeca.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_confuso_cabeca.png.b64",
-     "bytes": 55653,
-     "sha256": "b7a5ccd0ed90f5d5fa9517c56d665da5546faead4be06878ca710f46a2b0a214"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_discovery.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_discovery.png.b64",
-     "bytes": 64895,
-     "sha256": "73570478164f9fd93cebf0354386d67a91f81eb66e641a344a2ce0b66558c1e7"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_encourage.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_encourage.png.b64",
-     "bytes": 60637,
-     "sha256": "b6fe1724de134d529b74423b908f86483269264cc1268a99cdd6792fba05111e"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_frasco_orgulho.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_frasco_orgulho.png.b64",
-     "bytes": 95773,
-     "sha256": "48fc96cd0554cf2ff0c61719919a717488ecc3b60c5ecb8a2e1d54f3f9327360"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_guarda_chuva_nevoa.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_guarda_chuva_nevoa.png.b64",
-     "bytes": 63410,
-     "sha256": "ba46f41f129f75d7193253e8f16d2984ca44ae583da441386741a41848563883"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_happy2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_happy2.png.b64",
-     "bytes": 61367,
-     "sha256": "8f28828a96a0a3109aaf8af2376599f0d47fc7ed637678b3a92535556cbcafdb"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_mapa_cidade.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_mapa_cidade.png.b64",
-     "bytes": 51499,
-     "sha256": "8f9583b64ea65875f1c19184d13e107864dd3c593ce2b2a6189b2adbc872ccd1"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_microscopio.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_microscopio.png.b64",
-     "bytes": 64184,
-     "sha256": "98d07700bf6de92132bc892115c03f0d514b94f146d168c42d4c57f82f526e0c"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_piscada_joinha.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_piscada_joinha.png.b64",
-     "bytes": 87711,
-     "sha256": "0e3c6e6b83066b5309a20873a86f72d6a8e362f256d30023c9028522a76e3bd9"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_point_down2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_point_down2.png.b64",
-     "bytes": 57938,
-     "sha256": "e43afff002d2c79e1ba75d1ee3e139ab7c4682f5ed7fcf602b67de27a5e1bbba"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_point_side2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_point_side2.png.b64",
-     "bytes": 65212,
-     "sha256": "0f36058a07509c67c4987f6f0b2d46bf484caf96dafff4ef18b8dc2dc9df2b96"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_point_up.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_point_up.png.b64",
-     "bytes": 65212,
-     "sha256": "0f36058a07509c67c4987f6f0b2d46bf484caf96dafff4ef18b8dc2dc9df2b96"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_por_favor.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_por_favor.png.b64",
-     "bytes": 60637,
-     "sha256": "b6fe1724de134d529b74423b908f86483269264cc1268a99cdd6792fba05111e"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_proud2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_proud2.png.b64",
-     "bytes": 95773,
-     "sha256": "48fc96cd0554cf2ff0c61719919a717488ecc3b60c5ecb8a2e1d54f3f9327360"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_proud3.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_proud3.png.b64",
-     "bytes": 65212,
-     "sha256": "0f36058a07509c67c4987f6f0b2d46bf484caf96dafff4ef18b8dc2dc9df2b96"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_quadro_formula.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_quadro_formula.png.b64",
-     "bytes": 65212,
-     "sha256": "0f36058a07509c67c4987f6f0b2d46bf484caf96dafff4ef18b8dc2dc9df2b96"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_sad2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_sad2.png.b64",
-     "bytes": 60637,
-     "sha256": "b6fe1724de134d529b74423b908f86483269264cc1268a99cdd6792fba05111e"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_surprised2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_surprised2.png.b64",
-     "bytes": 93960,
-     "sha256": "3961679fbcee60c13ebcc364206adbdd03d46415192c99bec8f9e59faa423ebf"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_teaching.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_teaching.png.b64",
-     "bytes": 65212,
-     "sha256": "0f36058a07509c67c4987f6f0b2d46bf484caf96dafff4ef18b8dc2dc9df2b96"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_thinking2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_thinking2.png.b64",
-     "bytes": 64184,
-     "sha256": "98d07700bf6de92132bc892115c03f0d514b94f146d168c42d4c57f82f526e0c"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_thinking3.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_thinking3.png.b64",
-     "bytes": 62911,
-     "sha256": "63107ca1501f5eb070d3ffedfc956dae98298b840df413e00e9824374e7a01e6"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_welcome2.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_welcome2.png.b64",
-     "bytes": 87711,
-     "sha256": "0e3c6e6b83066b5309a20873a86f72d6a8e362f256d30023c9028522a76e3bd9"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_welcome3.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_welcome3.png.b64",
-     "bytes": 61367,
-     "sha256": "8f28828a96a0a3109aaf8af2376599f0d47fc7ed637678b3a92535556cbcafdb"
-    },
-    {
-     "path": "assets/images/story/orion_maduro/orion_maduro_worried.png",
-     "remote": "assets__images__story__orion_maduro__orion_maduro_worried.png.b64",
-     "bytes": 63410,
-     "sha256": "ba46f41f129f75d7193253e8f16d2984ca44ae583da441386741a41848563883"
-    }
-   ]
-  },
-  {
    "id": "story_pack",
    "namePt": "História Prisma (capítulos e celebrações)",
    "embedded": false,
@@ -7599,8 +7406,8 @@
     {
      "path": "assets/images/story/chapter_4.jpg",
      "remote": "assets__images__story__chapter_4.jpg.b64",
-     "bytes": 250957,
-     "sha256": "9ac07938c53fc6a645248d157fa39ceca4251baf8c20d0923e44966dd346ffac"
+     "bytes": 157865,
+     "sha256": "fa61e1d7abd230495dcca97637ce6492055f76b5ec0d3df98cb11fc858d63d28"
     },
     {
      "path": "assets/images/story/cidade_contraste.jpg",
@@ -7611,14 +7418,14 @@
     {
      "path": "assets/images/story/intro2_explosao.jpg",
      "remote": "assets__images__story__intro2_explosao.jpg.b64",
-     "bytes": 222786,
-     "sha256": "c352a10d97fe7b67aa97e818b2755a73d464688536f7094b739ba5517bd061e8"
+     "bytes": 146502,
+     "sha256": "27ada64c317d47882b0a8267ae24081306547d3eb58ba91665000dca1539fb51"
     },
     {
      "path": "assets/images/story/intro2_lab_misturado.jpg",
      "remote": "assets__images__story__intro2_lab_misturado.jpg.b64",
-     "bytes": 370171,
-     "sha256": "1a1e6323013ced9550b8f6f245e8ac4e03978e41864dbe11bb12b25a70b2a7bf"
+     "bytes": 293740,
+     "sha256": "2e3b30f8ee7ba160f04834f47298d75739b0f3c77714e77befa6fcb094d0afba"
     },
     {
      "path": "assets/images/story/intro2_lugares_cinza.jpg",
@@ -7629,14 +7436,14 @@
     {
      "path": "assets/images/story/intro2_orion_chama.jpg",
      "remote": "assets__images__story__intro2_orion_chama.jpg.b64",
-     "bytes": 253988,
-     "sha256": "38e00868c96366f2535a1d3e6ceb47bc5f95cdb3a9e21a9f353758bbdae79ab1"
+     "bytes": 216601,
+     "sha256": "4b6baf6ba893693f4b98971c78893b18faf636df463904e4e62a4eb597e3c501"
     },
     {
      "path": "assets/images/story/intro2_orion_formula.jpg",
      "remote": "assets__images__story__intro2_orion_formula.jpg.b64",
-     "bytes": 320265,
-     "sha256": "c28d477434eca503a0d533cfe81b1aae0f086f689f43e49d8f051ad9c407e30a"
+     "bytes": 263977,
+     "sha256": "954c7a02b490dd323b1d6a2fa08379c30a9e6d241ec8f519e8870312c69945f5"
     },
     {
      "path": "assets/images/story/intro2_primeira_cura.jpg",
@@ -7647,8 +7454,8 @@
     {
      "path": "assets/images/story/intro2_terra_colorida.jpg",
      "remote": "assets__images__story__intro2_terra_colorida.jpg.b64",
-     "bytes": 269965,
-     "sha256": "59373c1b49d2ac3420a775dd2cb0b318d66fbf465bf2ac77a5094210c71e5a45"
+     "bytes": 157865,
+     "sha256": "fa61e1d7abd230495dcca97637ce6492055f76b5ec0d3df98cb11fc858d63d28"
     },
     {
      "path": "assets/images/story/intro_cidade_panico.jpg",
@@ -7659,20 +7466,20 @@
     {
      "path": "assets/images/story/intro_lab_colorido.jpg",
      "remote": "assets__images__story__intro_lab_colorido.jpg.b64",
-     "bytes": 276094,
-     "sha256": "ad44297154cd3de737d015024b8322fcd197b62c97b90e339a697a23ff591f94"
+     "bytes": 220175,
+     "sha256": "fe5c34d8a4a551117e44fc56cb1b54b900cb8c0607e5c4d45c0da9b6981f30a7"
     },
     {
      "path": "assets/images/story/intro_lab_cristal.jpg",
      "remote": "assets__images__story__intro_lab_cristal.jpg.b64",
-     "bytes": 454676,
-     "sha256": "754857bdc9d8f14a8260950ad07c87b3bbd746ab7070de33c5e71a3a597b8722"
+     "bytes": 208121,
+     "sha256": "11045feac748d2105140175d423ac7d22aeb3c57d50b0ab80522102f8e2a4f92"
     },
     {
      "path": "assets/images/story/intro_orion_cura.jpg",
      "remote": "assets__images__story__intro_orion_cura.jpg.b64",
-     "bytes": 244804,
-     "sha256": "90150018b60a126110870291a15bfe5084fbe09642a4425d728dbb034e41af6e"
+     "bytes": 205095,
+     "sha256": "57eae46fba0e05d626249036f4000cdb8618a8865be4e299a816678b3ba67694"
     },
     {
      "path": "assets/images/story/lab_hub.jpg",
@@ -7701,8 +7508,8 @@
     {
      "path": "assets/images/city/intro/intro_formula.jpg",
      "remote": "assets__images__city__intro__intro_formula.jpg.b64",
-     "bytes": 191749,
-     "sha256": "3c612560f751040275d3686c725ad22364c73bf4236691edaee3da68943bd1b4"
+     "bytes": 197560,
+     "sha256": "d0867eae715281fc7a1ccbb1263e8a6938666259f8137ba58e61768cab85240a"
     },
     {
      "path": "assets/images/city/intro/intro_mundo_colorido.jpg",
@@ -7713,8 +7520,8 @@
     {
      "path": "assets/images/city/intro/intro_nevoa.jpg",
      "remote": "assets__images__city__intro__intro_nevoa.jpg.b64",
-     "bytes": 257332,
-     "sha256": "089d5914b739e01fc6dbb90413c85538b6e98f24d34e6748a254081a5fbbddaf"
+     "bytes": 142182,
+     "sha256": "f9f4260a2d7495e907935a8c4aa792d3b9b1dc3fb15e45d7887c05e297e9656a"
     },
     {
      "path": "assets/voice/intro/en/intro_s0_narrator.cues.json",
