@@ -8787,6 +8787,48 @@
      "remote": "assets__master__cover_aurelio.png.b64",
      "bytes": 51758,
      "sha256": "f997e71442992d34b636dcad360a34771e942e1bf1e54b37841f6f54cdbb4d44"
+    },
+    {
+     "path": "assets/master/country_map.jpg",
+     "remote": "assets__master__country_map.jpg.b64",
+     "bytes": 261586,
+     "sha256": "09b9eb830993c110f16ebf7af57f409778bad4a4f7ec77088f2674c29f6784bf"
+    },
+    {
+     "path": "assets/master/journal_extra_scene.jpg",
+     "remote": "assets__master__journal_extra_scene.jpg.b64",
+     "bytes": 182911,
+     "sha256": "c2278703b3c0238df96d10bfda5d05c233a33dce7636d5c4ec4614772942c0bd"
+    },
+    {
+     "path": "assets/master/scene_aurelia_lab.jpg",
+     "remote": "assets__master__scene_aurelia_lab.jpg.b64",
+     "bytes": 175290,
+     "sha256": "ad8535ee565c0bfa0e3ec298d7fb0f2ed17cb0afa7891cf56445ec19c828eea0"
+    },
+    {
+     "path": "assets/master/scene_vetralis_vidralia.jpg",
+     "remote": "assets__master__scene_vetralis_vidralia.jpg.b64",
+     "bytes": 235343,
+     "sha256": "e766aa271794e96e9b614d7de96c586eaa4bbfb7d118283488e8542cccab42e4"
+    },
+    {
+     "path": "assets/master/scene_verdania_verdeluz.jpg",
+     "remote": "assets__master__scene_verdania_verdeluz.jpg.b64",
+     "bytes": 244844,
+     "sha256": "bb95e304246221f61c8da2b7a908b3f08c99cd7a53e0c629ede5a37f7c07478d"
+    },
+    {
+     "path": "assets/master/scene_solmaria_solena.jpg",
+     "remote": "assets__master__scene_solmaria_solena.jpg.b64",
+     "bytes": 197986,
+     "sha256": "b807e274e85bb9afe0fc1f2a291895fe14700ea94caf00fc6a2ea3274523e72d"
+    },
+    {
+     "path": "assets/master/scene_noctivia_vesperal.jpg",
+     "remote": "assets__master__scene_noctivia_vesperal.jpg.b64",
+     "bytes": 180457,
+     "sha256": "1216e7264c83cfc1b11bf7257157fabbfc1a37f17ee12fd805f59b32e92f75da"
     }
    ]
   }
