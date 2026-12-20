@@ -2995,6 +2995,754 @@
    ]
   },
   {
+   "id": "theme_desert",
+   "namePt": "Tema Deserto Dourado",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_desert.webp",
+     "remote": "assets__images__themes__theme_desert.webp.b64",
+     "bytes": 166078,
+     "sha256": "e221ff9ae2bae1f3ba337268348a7aa52aabd2c66b17e62d08af75ff8473b5b3"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_classic.webp",
+     "remote": "assets__images__themes__pack__theme_desert_classic.webp.b64",
+     "bytes": 286242,
+     "sha256": "71b5d8fec8be7ebdbe1e55b67bac37a1cc382f3af92993e1923b70867d2e6406"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_desert_chromatography.webp.b64",
+     "bytes": 201520,
+     "sha256": "cb294037d015719e441a42236cffd1ca5402cff85826b22136753dda1cc72b96"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_desert_microscope.webp.b64",
+     "bytes": 274334,
+     "sha256": "f8444c6d13aa7a2f576a7f005f8bfa59a92047e15e6a5da2d28ceba947cde0ec"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_desert_conveyor.webp.b64",
+     "bytes": 224358,
+     "sha256": "bac998a11954e7b7de5d02051735d54b0e76832a671ebffe398e6b4b6b0946d1"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_filters.webp",
+     "remote": "assets__images__themes__pack__theme_desert_filters.webp.b64",
+     "bytes": 264644,
+     "sha256": "7fedb4092b6a21893c5ba4134336c4ce574ebbb24b3b3f34cdb03cc2c57f0f42"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_formula.webp",
+     "remote": "assets__images__themes__pack__theme_desert_formula.webp.b64",
+     "bytes": 235044,
+     "sha256": "4bd90f3f4a7ea95f74f3605f669205523621bff482edc551f85094a8814e4f60"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_prism.webp",
+     "remote": "assets__images__themes__pack__theme_desert_prism.webp.b64",
+     "bytes": 214772,
+     "sha256": "09bb7db15b93300dbd3dc96bb6110d9211026222f4f6c60a74efe7704eb2f857"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_desert_colorimeter.webp.b64",
+     "bytes": 158426,
+     "sha256": "2d382ba3c779d52bda785447137cdfcbd59870b9b8301a32f6444dbf1d65d83e"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_desert_memory.webp",
+     "remote": "assets__images__themes__pack__theme_desert_memory.webp.b64",
+     "bytes": 297694,
+     "sha256": "fb1f1ac023cc0121890dacdbfde632b22ac5ade5a6dd3767807aa067e446b360"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_suaves_water_lily.ogg",
+     "remote": "assets__music__packs__shared__cordas_suaves_water_lily.ogg.b64",
+     "bytes": 656349,
+     "sha256": "fe5cd21c0ca0c06fa1c60119c13a4129be983314fe1896c8ff94e31c0951b821"
+    },
+    {
+     "path": "assets/music/packs/shared/oriental_guzheng_guzheng_city.ogg",
+     "remote": "assets__music__packs__shared__oriental_guzheng_guzheng_city.ogg.b64",
+     "bytes": 662356,
+     "sha256": "505a92070f1447591f55af52a6c2ff544b8d785155f77c06476564585700b5df"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_zen_healing.ogg",
+     "remote": "assets__music__packs__shared__flauta_zen_healing.ogg.b64",
+     "bytes": 677090,
+     "sha256": "60641788eaefdceccef48e0bfe41d5dde5911c47cf539871d21c405824e6910a"
+    },
+    {
+     "path": "assets/music/packs/shared/folk_calmo_evening.ogg",
+     "remote": "assets__music__packs__shared__folk_calmo_evening.ogg.b64",
+     "bytes": 674065,
+     "sha256": "d951609d40a60967006607b103d17a1c86dc9ac71f287c436b23f08751ddbeff"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_violino_decline.ogg",
+     "remote": "assets__music__packs__shared__harpa_violino_decline.ogg.b64",
+     "bytes": 656037,
+     "sha256": "3ef44b955b799818def4fa540eca2341cbaa012ce94e5bf77f1d4b1431784412"
+    },
+    {
+     "path": "assets/music/packs/shared/violoncelo_piano_reawakening.ogg",
+     "remote": "assets__music__packs__shared__violoncelo_piano_reawakening.ogg.b64",
+     "bytes": 466302,
+     "sha256": "c04e91efc4acc68bc3bf816911b9c74fb84f43f0654c875db6503fee144cb1c1"
+    },
+    {
+     "path": "assets/icons/themes/desert/achievements.png",
+     "remote": "assets__icons__themes__desert__achievements.png.b64",
+     "bytes": 25532,
+     "sha256": "eba80f92f3e287ebba42145abc2d1740fcdcfd1a78bb3ea10d5b4643a79b6336"
+    },
+    {
+     "path": "assets/icons/themes/desert/chest.png",
+     "remote": "assets__icons__themes__desert__chest.png.b64",
+     "bytes": 24951,
+     "sha256": "52a678504ced3bbedd228008280d60c57017b2943d1304de9b8e63701b46aafb"
+    },
+    {
+     "path": "assets/icons/themes/desert/coin.png",
+     "remote": "assets__icons__themes__desert__coin.png.b64",
+     "bytes": 17822,
+     "sha256": "b3a237fcf249ecd1ec46ccc236b0f15cdce16d3904265e21048c993fbbdab55f"
+    },
+    {
+     "path": "assets/icons/themes/desert/diamond.png",
+     "remote": "assets__icons__themes__desert__diamond.png.b64",
+     "bytes": 22141,
+     "sha256": "cf8f1ef923dfcb106f703e9cc7c2fc25065bfb4abcb486b0640ccf786112a68a"
+    },
+    {
+     "path": "assets/icons/themes/desert/games.png",
+     "remote": "assets__icons__themes__desert__games.png.b64",
+     "bytes": 22895,
+     "sha256": "35369ce17ef369c6584a674521a7d397605550d6802eac5eedbd47bd24f8348d"
+    },
+    {
+     "path": "assets/icons/themes/desert/journal.png",
+     "remote": "assets__icons__themes__desert__journal.png.b64",
+     "bytes": 21754,
+     "sha256": "1f13f2d9fbbed57a9a34ab19b98db217a00f33dfc351fb6e50d3de280643b9e7"
+    },
+    {
+     "path": "assets/icons/themes/desert/levels.png",
+     "remote": "assets__icons__themes__desert__levels.png.b64",
+     "bytes": 23563,
+     "sha256": "6bafe0fb04c0d7f5584c9a864220cc389c092322b50413b5c80a64aa57a31a72"
+    },
+    {
+     "path": "assets/icons/themes/desert/missions.png",
+     "remote": "assets__icons__themes__desert__missions.png.b64",
+     "bytes": 20457,
+     "sha256": "39582d33c92d0a5e77a830b3e7edc330c36713d9ec68165274737009483a14b6"
+    },
+    {
+     "path": "assets/icons/themes/desert/rewards.png",
+     "remote": "assets__icons__themes__desert__rewards.png.b64",
+     "bytes": 23747,
+     "sha256": "2abd9cb31403d13af17e0eff473cdf4dfb0e2cba2b388dac7544922610639c67"
+    },
+    {
+     "path": "assets/icons/themes/desert/settings.png",
+     "remote": "assets__icons__themes__desert__settings.png.b64",
+     "bytes": 22645,
+     "sha256": "13d7bd34b88fbbabc3535d783e7db520ac70299a460c8415943415848c77c8ef"
+    },
+    {
+     "path": "assets/icons/themes/desert/shop.png",
+     "remote": "assets__icons__themes__desert__shop.png.b64",
+     "bytes": 25559,
+     "sha256": "394dfca9f138eeee000991a0a4819424104698c3870eac288c712f8288dda2cc"
+    },
+    {
+     "path": "assets/icons/themes/desert/streak.png",
+     "remote": "assets__icons__themes__desert__streak.png.b64",
+     "bytes": 20660,
+     "sha256": "da0283076350c718765ec4ddfbc621b3466d8b9bedc68fcaab37c587ec67c83e"
+    },
+    {
+     "path": "assets/icons/themes/desert/themes.png",
+     "remote": "assets__icons__themes__desert__themes.png.b64",
+     "bytes": 23962,
+     "sha256": "fa485b46bf9e15af205328b136a0ba4bde0d3384ffef2dab48316873eadfda15"
+    },
+    {
+     "path": "assets/icons/themes/desert/world.png",
+     "remote": "assets__icons__themes__desert__world.png.b64",
+     "bytes": 26694,
+     "sha256": "6ca9cb952b7e85b4217ca60c565682022ffa068a414cbddf5d24ba969eb84303"
+    }
+   ]
+  },
+  {
+   "id": "theme_library",
+   "namePt": "Tema Biblioteca Encantada",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_library.webp",
+     "remote": "assets__images__themes__theme_library.webp.b64",
+     "bytes": 324006,
+     "sha256": "c3edcd2a98000fc771071cc6510ba87ea56cf5d7681c48f9126ab008dfe7718a"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_classic.webp",
+     "remote": "assets__images__themes__pack__theme_library_classic.webp.b64",
+     "bytes": 550658,
+     "sha256": "2e33675f79877e512bb290aa65897cf434f344e30614319b4a666ae101bafe87"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_library_chromatography.webp.b64",
+     "bytes": 428188,
+     "sha256": "cfc4c38f11721ae8f466bce52a9163a771cdaba2feb7ed2550f9506f754c2817"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_library_microscope.webp.b64",
+     "bytes": 523922,
+     "sha256": "428ad593f0f7b9bfbd0c3e13e8deefd717a11bb93cefb941303b6f6407ab80da"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_library_conveyor.webp.b64",
+     "bytes": 399688,
+     "sha256": "af507155eebb3c9650564489602a0e2dc13e8b2d0b0270ffaa71da61e0f859bb"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_filters.webp",
+     "remote": "assets__images__themes__pack__theme_library_filters.webp.b64",
+     "bytes": 528320,
+     "sha256": "1b56cec15f7abb62bcc03ab2e66998b55f6c6821633904e7b0dab33700907a5e"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_formula.webp",
+     "remote": "assets__images__themes__pack__theme_library_formula.webp.b64",
+     "bytes": 442462,
+     "sha256": "add0ee74c07dc4f859c4c33b8d972495cae224cac9aad2a37136d12e238622d0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_prism.webp",
+     "remote": "assets__images__themes__pack__theme_library_prism.webp.b64",
+     "bytes": 492540,
+     "sha256": "8c75433fcd389d6a77decd3a0031f7e837d2cf91e5bf2a0c2ce8ad99790955af"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_library_colorimeter.webp.b64",
+     "bytes": 379802,
+     "sha256": "1ae1796fab616ede47a49a2b2688e3f7b93a11e535799ec4d83f378611950288"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_library_memory.webp",
+     "remote": "assets__images__themes__pack__theme_library_memory.webp.b64",
+     "bytes": 551008,
+     "sha256": "9614a96b8cd8417018047714fa5671da40e7589109306cdcc6b59a18252581c0"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_classico_gymnopedie_no_1.ogg",
+     "remote": "assets__music__packs__shared__piano_classico_gymnopedie_no_1.ogg.b64",
+     "bytes": 545190,
+     "sha256": "9630360a80816cd67a7f4ed876abea965f02d84f63dfacec445b25d45027ce65"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_classicas_canon_in_d_major.ogg",
+     "remote": "assets__music__packs__shared__cordas_classicas_canon_in_d_major.ogg.b64",
+     "bytes": 641799,
+     "sha256": "371461f0e72f692cdff99cced59025a6a64b68cc28d1b382ad38bdbd94f9952c"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_classica_canon_in_d_for_two_harps.ogg",
+     "remote": "assets__music__packs__shared__harpa_classica_canon_in_d_for_two_harps.ogg.b64",
+     "bytes": 678514,
+     "sha256": "9a281d8594c38b609c539b78127ac28dc3e392d3e77e640b1c999c0ddb95c09d"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_pensif.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_pensif.ogg.b64",
+     "bytes": 624541,
+     "sha256": "1fed36803dcdf34b71ea8a9085dbb31d74e116dabceeee1fe8448661640667a3"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_cordas_crinoline_dreams.ogg",
+     "remote": "assets__music__packs__shared__violino_cordas_crinoline_dreams.ogg.b64",
+     "bytes": 697007,
+     "sha256": "42bcfaa514930cf919792148da6a354ee169c320631e2b0987d68c3cb5c043e4"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_meditation_impromptu_02.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_meditation_impromptu_02.ogg.b64",
+     "bytes": 525011,
+     "sha256": "40d9f4ebd2d036232dd70370776fdf5de996861e92cbaea976833c68193d6592"
+    },
+    {
+     "path": "assets/icons/themes/library/achievements.png",
+     "remote": "assets__icons__themes__library__achievements.png.b64",
+     "bytes": 29108,
+     "sha256": "429f1c55353d7742488f54abfb316a93d3de29471708e1fde2eafd2a6cd9eb6f"
+    },
+    {
+     "path": "assets/icons/themes/library/chest.png",
+     "remote": "assets__icons__themes__library__chest.png.b64",
+     "bytes": 26255,
+     "sha256": "7ec1a3b0607f3e02d11eab97a84be254348d89cca338ea34b93afdc7196ed5d3"
+    },
+    {
+     "path": "assets/icons/themes/library/coin.png",
+     "remote": "assets__icons__themes__library__coin.png.b64",
+     "bytes": 27945,
+     "sha256": "85b2d459ffabddb03e0b0eaf710e96a5e64b7ba26503234295734fba4568b8ae"
+    },
+    {
+     "path": "assets/icons/themes/library/diamond.png",
+     "remote": "assets__icons__themes__library__diamond.png.b64",
+     "bytes": 26997,
+     "sha256": "b9808b5ccdb9e1be362a561a18f3e671a8d871df43356a967154c07e25db4e69"
+    },
+    {
+     "path": "assets/icons/themes/library/games.png",
+     "remote": "assets__icons__themes__library__games.png.b64",
+     "bytes": 24405,
+     "sha256": "ae67b49db821c474e88cfea9108171a8136c96868aae0f1913a2ab38fd598d5d"
+    },
+    {
+     "path": "assets/icons/themes/library/journal.png",
+     "remote": "assets__icons__themes__library__journal.png.b64",
+     "bytes": 28566,
+     "sha256": "74deab2e854688c99101c4f6d94913447500f53ff30fd290e36ed323d962d934"
+    },
+    {
+     "path": "assets/icons/themes/library/levels.png",
+     "remote": "assets__icons__themes__library__levels.png.b64",
+     "bytes": 28580,
+     "sha256": "779d58a67107737e60ec41b32f0ebe0f7f855717e6fa0d818b8e496bd162e38f"
+    },
+    {
+     "path": "assets/icons/themes/library/missions.png",
+     "remote": "assets__icons__themes__library__missions.png.b64",
+     "bytes": 28442,
+     "sha256": "cae549dc1b1875cd9458a6227e31f3f9f8ce7444815977bf5b72fffda9b8ed0b"
+    },
+    {
+     "path": "assets/icons/themes/library/rewards.png",
+     "remote": "assets__icons__themes__library__rewards.png.b64",
+     "bytes": 24713,
+     "sha256": "47297ec23fba096b4fa0a82e806c3c0b46fbe62c06eadc101f51150c0e02c7ef"
+    },
+    {
+     "path": "assets/icons/themes/library/settings.png",
+     "remote": "assets__icons__themes__library__settings.png.b64",
+     "bytes": 26919,
+     "sha256": "4e66b79e7274aa830eb0f478411200ca6fe927c3d909f05e97ca9bfd6ed7607f"
+    },
+    {
+     "path": "assets/icons/themes/library/shop.png",
+     "remote": "assets__icons__themes__library__shop.png.b64",
+     "bytes": 28500,
+     "sha256": "cb91f1c1cbaa346584a494a5297fca44c25c6226473fce34d3a023f5af2768f4"
+    },
+    {
+     "path": "assets/icons/themes/library/streak.png",
+     "remote": "assets__icons__themes__library__streak.png.b64",
+     "bytes": 25784,
+     "sha256": "695f4c99f538924e85511239505abe730ffa60a525964f81a6228270e93cda09"
+    },
+    {
+     "path": "assets/icons/themes/library/themes.png",
+     "remote": "assets__icons__themes__library__themes.png.b64",
+     "bytes": 28766,
+     "sha256": "4ad31dd0f86ae11047a84c238ac9a66201cdafe6b7a578260bd9d3704f828cb3"
+    },
+    {
+     "path": "assets/icons/themes/library/world.png",
+     "remote": "assets__icons__themes__library__world.png.b64",
+     "bytes": 29748,
+     "sha256": "5198ad7179723f1347be2ac2fc16e86dce03657ed2840e5240401b3bf6bc6e13"
+    }
+   ]
+  },
+  {
+   "id": "theme_meadow",
+   "namePt": "Tema Jardim Florido",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_meadow.webp",
+     "remote": "assets__images__themes__theme_meadow.webp.b64",
+     "bytes": 308296,
+     "sha256": "f6093a7891d25d6a101b670051a38969c34316c175405e0e2da5708e69ef6ba1"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_classic.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_classic.webp.b64",
+     "bytes": 465352,
+     "sha256": "2a7550b6629cc6de5211ce11eb2d5c2fdecb37bd0c2bfed6e5818cadc9d67b75"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_chromatography.webp.b64",
+     "bytes": 377804,
+     "sha256": "fad3d81961ae10c677597a4df438c7de455f000da9aa917be1bba09593e00066"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_microscope.webp.b64",
+     "bytes": 427546,
+     "sha256": "923a6dffaf278e9f73a9c79afd9bdb0840bc2cf4afac7234441abbb03bcfa9e7"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_conveyor.webp.b64",
+     "bytes": 362004,
+     "sha256": "ec7dce2bce56884541e6456ca9f2f7c3a7b9f2f21f96a285b460a0ef2cbc1d73"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_filters.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_filters.webp.b64",
+     "bytes": 464076,
+     "sha256": "01e5b63798e61d134acba372fc6b07577d48bf4bb26cffa3a54e54b079b95d48"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_formula.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_formula.webp.b64",
+     "bytes": 409156,
+     "sha256": "ff6e2ee33974fd84360c0576b27058fb1a5af928dae836d503f24961c524eb20"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_prism.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_prism.webp.b64",
+     "bytes": 385908,
+     "sha256": "e2dd4207e12aef58ff67c7128e1d7128d2173d5756c113db3c73ecd88103ee0a"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_colorimeter.webp.b64",
+     "bytes": 322308,
+     "sha256": "660579797e6e2f7a75041624ebecde8b79e95e566aed328683ffe417c75ec2a8"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_meadow_memory.webp",
+     "remote": "assets__images__themes__pack__theme_meadow_memory.webp.b64",
+     "bytes": 469236,
+     "sha256": "030853404ba9a58efc7cfd138b0ae789f3861ed59ccf0b0cbfb90904853dd7ea"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_sereno_fresh_air.ogg",
+     "remote": "assets__music__packs__shared__piano_sereno_fresh_air.ogg.b64",
+     "bytes": 482675,
+     "sha256": "8e45f893ebbbbb0566d36c254c5a3071796f757859880971bb97a6b8e80efd04"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_harpa_morning.ogg",
+     "remote": "assets__music__packs__shared__flauta_harpa_morning.ogg.b64",
+     "bytes": 617572,
+     "sha256": "c825a5eec6e318c2b28bcbc647a9cf33ec76cb6055467029aaf69f0ea15a1255"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_cristalina_enchanted_journey.ogg",
+     "remote": "assets__music__packs__shared__harpa_cristalina_enchanted_journey.ogg.b64",
+     "bytes": 698212,
+     "sha256": "ceb37befe7da5321545c1483f40f8ad1a6e8ae448bf521eeb6c386cb849a0c98"
+    },
+    {
+     "path": "assets/music/packs/shared/flauta_rio_river_flute.ogg",
+     "remote": "assets__music__packs__shared__flauta_rio_river_flute.ogg.b64",
+     "bytes": 746823,
+     "sha256": "222c85162d60685db16a6d9f5ff6a1fba89e478442a2c644e78141f8dc8f064a"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_alegre_two_together.ogg",
+     "remote": "assets__music__packs__shared__piano_alegre_two_together.ogg.b64",
+     "bytes": 602335,
+     "sha256": "4cdf17c14ef74e6c76fd004f9962666b1a9940e37ce0bcccb5c2ec89519cc05c"
+    },
+    {
+     "path": "assets/music/packs/shared/cordas_suaves_water_lily.ogg",
+     "remote": "assets__music__packs__shared__cordas_suaves_water_lily.ogg.b64",
+     "bytes": 656349,
+     "sha256": "fe5cd21c0ca0c06fa1c60119c13a4129be983314fe1896c8ff94e31c0951b821"
+    },
+    {
+     "path": "assets/icons/themes/meadow/achievements.png",
+     "remote": "assets__icons__themes__meadow__achievements.png.b64",
+     "bytes": 25884,
+     "sha256": "4f024180173fe30a432c61593053bf3c80d6f5f13c3b3f603ce5254b58a0618c"
+    },
+    {
+     "path": "assets/icons/themes/meadow/chest.png",
+     "remote": "assets__icons__themes__meadow__chest.png.b64",
+     "bytes": 26665,
+     "sha256": "5d398bf1905510bc260023030fefc17369c07572b84da928f0d1e6e22da8ac12"
+    },
+    {
+     "path": "assets/icons/themes/meadow/coin.png",
+     "remote": "assets__icons__themes__meadow__coin.png.b64",
+     "bytes": 22393,
+     "sha256": "64c4522e2c427dfad39d1083735f7040063e817451e865d4df105d6ecddfb4dc"
+    },
+    {
+     "path": "assets/icons/themes/meadow/diamond.png",
+     "remote": "assets__icons__themes__meadow__diamond.png.b64",
+     "bytes": 26497,
+     "sha256": "b52db6de798fcda9405ef958d94ce846635dbd18549017e46b0af1eedceecf58"
+    },
+    {
+     "path": "assets/icons/themes/meadow/games.png",
+     "remote": "assets__icons__themes__meadow__games.png.b64",
+     "bytes": 24434,
+     "sha256": "f3bd21b84b669ec86d8b281edfba36c9e67d7e4c1a4ac93439af7fe2be44a92a"
+    },
+    {
+     "path": "assets/icons/themes/meadow/journal.png",
+     "remote": "assets__icons__themes__meadow__journal.png.b64",
+     "bytes": 26177,
+     "sha256": "38e65bd40c38607509278257ddf0e416cc4bc95c7e7d327c8564b7a5b15a2c06"
+    },
+    {
+     "path": "assets/icons/themes/meadow/levels.png",
+     "remote": "assets__icons__themes__meadow__levels.png.b64",
+     "bytes": 25977,
+     "sha256": "de26d6c1bae22df8845e79d0fcaf8eaa5f4c49f661be978a8caa72b4241a3466"
+    },
+    {
+     "path": "assets/icons/themes/meadow/missions.png",
+     "remote": "assets__icons__themes__meadow__missions.png.b64",
+     "bytes": 26447,
+     "sha256": "70020004f317c5875cf7e7bf61c2754eefb0280c1d9dc711684b412ddb212371"
+    },
+    {
+     "path": "assets/icons/themes/meadow/rewards.png",
+     "remote": "assets__icons__themes__meadow__rewards.png.b64",
+     "bytes": 25018,
+     "sha256": "78898cafe6476d251b657f09f1d8b41614bb8040df6ac39621da1e2f93800913"
+    },
+    {
+     "path": "assets/icons/themes/meadow/settings.png",
+     "remote": "assets__icons__themes__meadow__settings.png.b64",
+     "bytes": 23569,
+     "sha256": "c5a1f226e9def31333c5bb5e0e42ee53857085f8dcf47fa3972fa36091a6d5a0"
+    },
+    {
+     "path": "assets/icons/themes/meadow/shop.png",
+     "remote": "assets__icons__themes__meadow__shop.png.b64",
+     "bytes": 28258,
+     "sha256": "6fa9aaae3a9c77d6e2b01cd2793c793d855d923790065519c062935d56e73f13"
+    },
+    {
+     "path": "assets/icons/themes/meadow/streak.png",
+     "remote": "assets__icons__themes__meadow__streak.png.b64",
+     "bytes": 25716,
+     "sha256": "09bfe9a4ab80e8b3ae209e5904b37d13b5c1f190f716b72425977f6522a6ef0c"
+    },
+    {
+     "path": "assets/icons/themes/meadow/themes.png",
+     "remote": "assets__icons__themes__meadow__themes.png.b64",
+     "bytes": 25047,
+     "sha256": "ddf293caf490fa24e7a8803df8062ca8ac515ad867317e3524ce4428826e3ee3"
+    },
+    {
+     "path": "assets/icons/themes/meadow/world.png",
+     "remote": "assets__icons__themes__meadow__world.png.b64",
+     "bytes": 24972,
+     "sha256": "97225a88adf776ae43e7cd979d62be323dd33c7738e69ded522daa37fbc5d040"
+    }
+   ]
+  },
+  {
+   "id": "theme_cafe",
+   "namePt": "Tema Café Aconchego",
+   "embedded": false,
+   "files": [
+    {
+     "path": "assets/images/themes/theme_cafe.webp",
+     "remote": "assets__images__themes__theme_cafe.webp.b64",
+     "bytes": 290946,
+     "sha256": "f5d7a23a5e0b24551e8014e9eafed42e95bc2ae6c85257595eb557d7daf819ad"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_classic.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_classic.webp.b64",
+     "bytes": 487824,
+     "sha256": "922e452969abb07382ff80798276c068a93b9f62d9448435c231f5237515c131"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_chromatography.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_chromatography.webp.b64",
+     "bytes": 363846,
+     "sha256": "cd12f94bc109d771a080abca6e68975bd53ea542e3a7c23a787d545a400a6785"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_microscope.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_microscope.webp.b64",
+     "bytes": 441770,
+     "sha256": "10bcf40a6c80c4a6d4c5a0b7c9b89b6c2234c2b20030bd1ebd708b810bd81cf9"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_conveyor.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_conveyor.webp.b64",
+     "bytes": 331134,
+     "sha256": "f73be7a76a17f3523e711deb627766be0411618c84b4b61f4fbc87d5f22f93f0"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_filters.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_filters.webp.b64",
+     "bytes": 466112,
+     "sha256": "9e2211d9d437a9ffe270217bf678db5c1fc550e7d46c94c0cf76d2f7efae5476"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_formula.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_formula.webp.b64",
+     "bytes": 374506,
+     "sha256": "4b17e0bcb33e61cdeab724747e51d28bd71aa5a7f10965fd87ef75efa072dd9e"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_prism.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_prism.webp.b64",
+     "bytes": 435380,
+     "sha256": "3b67ceabb67a38cef67e5f020e02110378f5da1ae8dd63579fca13ae060f7354"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_colorimeter.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_colorimeter.webp.b64",
+     "bytes": 328192,
+     "sha256": "3a74bf7202b09c834abfe52ccacc79827a4d22e96cd459f6de2bb82f4452ec95"
+    },
+    {
+     "path": "assets/images/themes/pack/theme_cafe_memory.webp",
+     "remote": "assets__images__themes__pack__theme_cafe_memory.webp.b64",
+     "bytes": 470686,
+     "sha256": "1fd6626da4a8456c67ffd807c09e1569211c195d206c25e97a6738ecb179b011"
+    },
+    {
+     "path": "assets/music/packs/shared/violino_piano_simple_duet.ogg",
+     "remote": "assets__music__packs__shared__violino_piano_simple_duet.ogg.b64",
+     "bytes": 551460,
+     "sha256": "7aa994978b6c3de87a21f445e7f302f0eae1cdcb7ef6015bd2b3654443b3884b"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_noturno_calmant.ogg",
+     "remote": "assets__music__packs__shared__piano_noturno_calmant.ogg.b64",
+     "bytes": 560886,
+     "sha256": "8a73e1a214bea817e49749420845dcfdc4e78b1fc4c641ceb1bfc349918df5de"
+    },
+    {
+     "path": "assets/music/packs/shared/folk_calmo_evening.ogg",
+     "remote": "assets__music__packs__shared__folk_calmo_evening.ogg.b64",
+     "bytes": 674065,
+     "sha256": "d951609d40a60967006607b103d17a1c86dc9ac71f287c436b23f08751ddbeff"
+    },
+    {
+     "path": "assets/music/packs/shared/piano_emotivo_touching_moments_one_pulse.ogg",
+     "remote": "assets__music__packs__shared__piano_emotivo_touching_moments_one_pulse.ogg.b64",
+     "bytes": 647045,
+     "sha256": "e529e60d191d8b1dad2bd2148b20c5e5d6bd878fe617bae9d5b414ec53f3171a"
+    },
+    {
+     "path": "assets/music/packs/shared/harpa_violino_decline.ogg",
+     "remote": "assets__music__packs__shared__harpa_violino_decline.ogg.b64",
+     "bytes": 656037,
+     "sha256": "3ef44b955b799818def4fa540eca2341cbaa012ce94e5bf77f1d4b1431784412"
+    },
+    {
+     "path": "assets/music/packs/shared/zen_cordas_that_zen_moment.ogg",
+     "remote": "assets__music__packs__shared__zen_cordas_that_zen_moment.ogg.b64",
+     "bytes": 600267,
+     "sha256": "211f4b820718d0ad3720628bc371859546002853dfb074c5646825f702e59752"
+    },
+    {
+     "path": "assets/icons/themes/cafe/achievements.png",
+     "remote": "assets__icons__themes__cafe__achievements.png.b64",
+     "bytes": 21913,
+     "sha256": "bbf3a7f541b4b983ef556ea3ce6d50314519a0a4d6fa678de06770bf05b2bab6"
+    },
+    {
+     "path": "assets/icons/themes/cafe/chest.png",
+     "remote": "assets__icons__themes__cafe__chest.png.b64",
+     "bytes": 27038,
+     "sha256": "a3049c59509b2ecb72dc7019d386b26d106e8ee9d94aeaee76adac3f8dd67277"
+    },
+    {
+     "path": "assets/icons/themes/cafe/coin.png",
+     "remote": "assets__icons__themes__cafe__coin.png.b64",
+     "bytes": 23316,
+     "sha256": "1308b93256f44be8f81d89f8c458eb721685ab9e3a487861542aa47dfca7c48d"
+    },
+    {
+     "path": "assets/icons/themes/cafe/diamond.png",
+     "remote": "assets__icons__themes__cafe__diamond.png.b64",
+     "bytes": 24482,
+     "sha256": "37e69b5205721ab00ea2d511e6afd8ac8a52c882a97d59020389981b788e9cc9"
+    },
+    {
+     "path": "assets/icons/themes/cafe/games.png",
+     "remote": "assets__icons__themes__cafe__games.png.b64",
+     "bytes": 21396,
+     "sha256": "a82f7e8ce11bf386210fd61d3bdf30c668652487574accf5d13e7d5b1f72f93f"
+    },
+    {
+     "path": "assets/icons/themes/cafe/journal.png",
+     "remote": "assets__icons__themes__cafe__journal.png.b64",
+     "bytes": 25993,
+     "sha256": "c662f9f45c35815dc3c0b32a9b6adec1e93a4e504389e20d323b8e40c983b0e8"
+    },
+    {
+     "path": "assets/icons/themes/cafe/levels.png",
+     "remote": "assets__icons__themes__cafe__levels.png.b64",
+     "bytes": 26545,
+     "sha256": "8540d783ed994b63b2c3525ab1bdc4a3125d83b576780f9000c3a2002a21853d"
+    },
+    {
+     "path": "assets/icons/themes/cafe/missions.png",
+     "remote": "assets__icons__themes__cafe__missions.png.b64",
+     "bytes": 22675,
+     "sha256": "712ddbe2da67d8a5f08953dc6d49e5eb2f623237e27317f11698533922f20fa1"
+    },
+    {
+     "path": "assets/icons/themes/cafe/rewards.png",
+     "remote": "assets__icons__themes__cafe__rewards.png.b64",
+     "bytes": 20082,
+     "sha256": "47cf9ec2de5200b88896b68ed5db64be0b4cd42c531692a0ec3d2a09c5647f28"
+    },
+    {
+     "path": "assets/icons/themes/cafe/settings.png",
+     "remote": "assets__icons__themes__cafe__settings.png.b64",
+     "bytes": 20522,
+     "sha256": "7643fa8d68180bd92367442ade3603932a5f767ee7e71c8ce7e3597f762cbb03"
+    },
+    {
+     "path": "assets/icons/themes/cafe/shop.png",
+     "remote": "assets__icons__themes__cafe__shop.png.b64",
+     "bytes": 26464,
+     "sha256": "e926ee4b20ef7244b620b849b674a93791390062614ca6d6ae1f11d9ca0e1de8"
+    },
+    {
+     "path": "assets/icons/themes/cafe/streak.png",
+     "remote": "assets__icons__themes__cafe__streak.png.b64",
+     "bytes": 24159,
+     "sha256": "524a805a935f599d5548aa8b4286e43a1c69c27f498509763bce6985ec6b7301"
+    },
+    {
+     "path": "assets/icons/themes/cafe/themes.png",
+     "remote": "assets__icons__themes__cafe__themes.png.b64",
+     "bytes": 23409,
+     "sha256": "9ca9239331e8b7a29b66d20dd238f049129289dd52a2751ce8a3544c1c6db234"
+    },
+    {
+     "path": "assets/icons/themes/cafe/world.png",
+     "remote": "assets__icons__themes__cafe__world.png.b64",
+     "bytes": 24923,
+     "sha256": "a0694a9a542ca1cbb1e2de059eb25cd58b6f5c0606a241fa17fdbf0970f57c8c"
+    }
+   ]
+  },
+  {
    "id": "avatar_chemist_kai_pack",
    "namePt": "Pupilo Químico",
    "embedded": false,
