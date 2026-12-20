@@ -3018,6 +3018,24 @@
      "sha256": "0483d5481aaf666bfb6096cc95e73aacbcceec709fc11b054cf5918dcd2f2113"
     },
     {
+     "path": "assets/images/avatars/wave/chemist_kai.webp",
+     "remote": "assets__images__avatars__wave__chemist_kai.webp.b64",
+     "bytes": 55132,
+     "sha256": "dc6ea6aeb1034d992674b63d04e5d5aaf773ced4993176e6aa6e1790d6ff4ba9"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/chemist_kai.webp",
+     "remote": "assets__images__avatars__celebrate__chemist_kai.webp.b64",
+     "bytes": 49504,
+     "sha256": "903b1831bec107d0b477adf14ebb61458e5d3472f00bd1bdf39e54474f005c12"
+    },
+    {
+     "path": "assets/images/avatars/point/chemist_kai.webp",
+     "remote": "assets__images__avatars__point__chemist_kai.webp.b64",
+     "bytes": 53894,
+     "sha256": "e63c55ad9d4e8493a0974b1e1e7cad87dbe7b3c3af861a9088ccb6e2bf73430a"
+    },
+    {
      "path": "assets/images/avatars/evolution/chemist_kai_e2.webp",
      "remote": "assets__images__avatars__evolution__chemist_kai_e2.webp.b64",
      "bytes": 58340,
@@ -3232,6 +3250,96 @@
      "remote": "assets__images__avatars__emotion__chemist_kai_adult_determination.webp.b64",
      "bytes": 35818,
      "sha256": "cf6c7f3fe1c6f52b275d431dd94f2734d483efaa4bc38aad5e015e9cb3b49034"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_praise.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_praise.jpg.b64",
+     "bytes": 189114,
+     "sha256": "edd1151719d8521c1e89f1e0f492ecc68e23b977d371b14ebc95b39f40d537eb"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_lab.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_lab.jpg.b64",
+     "bytes": 231727,
+     "sha256": "483f99bbb004b9286c8d96f423d2fc9f71af7763a05cae4d6ac3f1d3e317c3a8"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_city.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_city.jpg.b64",
+     "bytes": 216094,
+     "sha256": "cce0f57d0d97cbdad3e0a7039b0ddc8acdf19e0c5357726ecdabf7d72e92b020"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_aurelio.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_aurelio.jpg.b64",
+     "bytes": 170616,
+     "sha256": "038c3e2571372d5c14cb9f9b56018e73ac663dc77997f3f45fc1a489984f99de"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_celebration.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_celebration.jpg.b64",
+     "bytes": 221909,
+     "sha256": "da4162f0c2ab66547b7ec744ce6fefd357322121ff2f2d848b6685e55ac30c38"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_news.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_news.jpg.b64",
+     "bytes": 220173,
+     "sha256": "dee584be1a4513797797e157d390f687b553f6f96153c7e552e1f8f9456975af"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_trail_arrival.jpg.b64",
+     "bytes": 238734,
+     "sha256": "1660ae233af39bc43bb32520e516d5e8f7b1ebcfb05e8ac80b73a1e35e35efc1"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_trail_resident.jpg.b64",
+     "bytes": 213737,
+     "sha256": "a698c68d96bbc2165d805d79a4d0f6ec4ffb8ed6969cf6cae0c56fa6a0e36d85"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_call_window.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_call_window.jpg.b64",
+     "bytes": 216866,
+     "sha256": "6c8bbd47c69f84d9907a06ace1ff8141fc3be91dcc7d548b78de23764df2b9ac"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_scene_luminaria.jpg.b64",
+     "bytes": 180114,
+     "sha256": "0e58efa52b9496101a24d02717c095052aed2854fd6d2a9cf80d868dec836496"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_scene_vetralis.jpg.b64",
+     "bytes": 238937,
+     "sha256": "2b5fbb91149aae32326e333d328e3cfae0a9521052ae85af1d6eed44806cde53"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_scene_verdania.jpg.b64",
+     "bytes": 253275,
+     "sha256": "b9867c628c11a1b7530e197541046a52c9375c00e11ac21161bad96b652da8c9"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_scene_solmaria.jpg.b64",
+     "bytes": 198412,
+     "sha256": "4281d79f8b14906c8412c07923eda66b4665da5d373cb1a018994f4657fbdc7b"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_scene_noctivia.jpg.b64",
+     "bytes": 167905,
+     "sha256": "aa70dbac5e9812b6df0c1f970459325dc4807cfbea1b12e1090f32ede8af0373"
+    },
+    {
+     "path": "assets/images/avatars/master/chemist_kai_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__chemist_kai_journal_extra.jpg.b64",
+     "bytes": 192324,
+     "sha256": "70381478dc1bf78257d68865f69e156462110542d0d76e63682d67c79dbbbedd"
     }
    ]
   },
@@ -3257,6 +3365,24 @@
      "remote": "assets__images__avatars__labcoat__botanist_luna.webp.b64",
      "bytes": 54430,
      "sha256": "2420f529bdde9ea0644949e123d19bcfab428ee5d9ce6e5b8219a73c08204c7d"
+    },
+    {
+     "path": "assets/images/avatars/wave/botanist_luna.webp",
+     "remote": "assets__images__avatars__wave__botanist_luna.webp.b64",
+     "bytes": 50564,
+     "sha256": "7bb46569cfadff0660b9236fe37b085c84e4241d2e777930fede6192bd87678a"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/botanist_luna.webp",
+     "remote": "assets__images__avatars__celebrate__botanist_luna.webp.b64",
+     "bytes": 51450,
+     "sha256": "488a5aaa651f4b4f2ea4773a6395a3eeda8b2eaa5a0697a1f8d2bedfc563005d"
+    },
+    {
+     "path": "assets/images/avatars/point/botanist_luna.webp",
+     "remote": "assets__images__avatars__point__botanist_luna.webp.b64",
+     "bytes": 50428,
+     "sha256": "d7ac8cbe6864aa9e2c08792f1c4c0c562dad668528c6da5ff575fe756ea7d984"
     },
     {
      "path": "assets/images/avatars/evolution/botanist_luna_e2.webp",
@@ -3473,6 +3599,96 @@
      "remote": "assets__images__avatars__emotion__botanist_luna_adult_determination.webp.b64",
      "bytes": 52756,
      "sha256": "c3647f6b0c4382f58dc97bee01fd62e7b373aeeea121e7796c82e58b0dbdcf2e"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_praise.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_praise.jpg.b64",
+     "bytes": 213242,
+     "sha256": "99380de4c6e1a9812c1f67210994dd71addd498ff28833f6658d2e0d13e2c465"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_lab.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_lab.jpg.b64",
+     "bytes": 205344,
+     "sha256": "1f68ce64aca3892d43a9b2021b73547fa59b92bb26a30fd1801799d4a598e8e4"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_city.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_city.jpg.b64",
+     "bytes": 198981,
+     "sha256": "adc3845acd6639c3fe1396a8397d69c492f38507d20a48a2729095500671500a"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_aurelio.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_aurelio.jpg.b64",
+     "bytes": 160194,
+     "sha256": "a54b871ffd175611dc27ec039a11d7cc7e6b1b892d10ff1fe2aacd47ca99cac5"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_celebration.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_celebration.jpg.b64",
+     "bytes": 208987,
+     "sha256": "8a83c3b50bc3d32a22271053119395be735d77999b37df4d95d1f64f509e3e46"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_news.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_news.jpg.b64",
+     "bytes": 197234,
+     "sha256": "1276c41995fbdfcb83ae14645d37797d7e5926a3c16a1d343b54b044cdd78a06"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_trail_arrival.jpg.b64",
+     "bytes": 236252,
+     "sha256": "e428ea08ee2cd07d6558b48dd303edfc1c6d5660b4492a06ae48eacc81e52838"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_trail_resident.jpg.b64",
+     "bytes": 198457,
+     "sha256": "84209d2218899253c21c9309c90a37ac922efe7af65ee726dd897d322d08b8c0"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_call_window.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_call_window.jpg.b64",
+     "bytes": 224299,
+     "sha256": "4d5af0a71e3faeda5728e20ac7ed98d0d17ec5bcfa30293ba9bca37633943683"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_scene_luminaria.jpg.b64",
+     "bytes": 195527,
+     "sha256": "5b51bd9b5631d62bf999a3f59919ddf5a128fefb421571fcc8b89d073c75a868"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_scene_vetralis.jpg.b64",
+     "bytes": 222065,
+     "sha256": "9e14e553c768e8066b88e4d1e945c861c2150ec8c04f79d449113f1946ccdc63"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_scene_verdania.jpg.b64",
+     "bytes": 226259,
+     "sha256": "e92511f8b4dc910225ec482f7c035421b5bb3207a97fff83708d72704df56c19"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_scene_solmaria.jpg.b64",
+     "bytes": 192512,
+     "sha256": "edf0bf4fc16c45af57651cf40cb000c7fac8d258bc48a01d80918d13e163af7b"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_scene_noctivia.jpg.b64",
+     "bytes": 167562,
+     "sha256": "34ab800bd0d37756872eaa01c13ffc29176ddbae0023efea1a513bb62f376c1c"
+    },
+    {
+     "path": "assets/images/avatars/master/botanist_luna_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__botanist_luna_journal_extra.jpg.b64",
+     "bytes": 175960,
+     "sha256": "ffea966754f137493161ec22a24509acd36e987d54c82bf3fa3dcea078771438"
     }
    ]
   },
@@ -3498,6 +3714,24 @@
      "remote": "assets__images__avatars__labcoat__alchemist_theo.webp.b64",
      "bytes": 63834,
      "sha256": "9630ad966831ce2795fbf5f97c90759f00d3cd0d2239d0587abc705d086262d7"
+    },
+    {
+     "path": "assets/images/avatars/wave/alchemist_theo.webp",
+     "remote": "assets__images__avatars__wave__alchemist_theo.webp.b64",
+     "bytes": 89154,
+     "sha256": "28b9ad211fa6f4b9087b8bd2c93ea0843a28de912bc10c5f239d00db32e478b6"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/alchemist_theo.webp",
+     "remote": "assets__images__avatars__celebrate__alchemist_theo.webp.b64",
+     "bytes": 83280,
+     "sha256": "088f8fab0136de9feb1f321aff86311dea9d34f5d9b22b4ac78f07b775fbcf33"
+    },
+    {
+     "path": "assets/images/avatars/point/alchemist_theo.webp",
+     "remote": "assets__images__avatars__point__alchemist_theo.webp.b64",
+     "bytes": 72000,
+     "sha256": "7b3b7b4d801e8cdfd7eb6c9590dbced1b45a728b3240650ec3d2a74923af4155"
     },
     {
      "path": "assets/images/avatars/evolution/alchemist_theo_e2.webp",
@@ -3714,6 +3948,96 @@
      "remote": "assets__images__avatars__emotion__alchemist_theo_adult_determination.webp.b64",
      "bytes": 52658,
      "sha256": "479f34e75f66a48cb17f6a3bf657399bd89443bd41f283239bbc9c2f2050a1cf"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_praise.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_praise.jpg.b64",
+     "bytes": 154108,
+     "sha256": "a7ac615869718856b6719b70be2dabb79cfd0409bfec308902f59527830be221"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_lab.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_lab.jpg.b64",
+     "bytes": 241277,
+     "sha256": "eb47baa919bde06d4ce8027eddf083c4ea982cc7a27271931a71365eac4ea7ea"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_city.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_city.jpg.b64",
+     "bytes": 227668,
+     "sha256": "2b1cc53c8b350dc6504ae9ffd81c00180c2f764d45c44ad12a0a3792976ddc67"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_aurelio.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_aurelio.jpg.b64",
+     "bytes": 177641,
+     "sha256": "b91e85e284edce88e42c0b23002d7e500554683e89098dcaf8b97e987006d00f"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_celebration.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_celebration.jpg.b64",
+     "bytes": 232324,
+     "sha256": "1c31f44e2a70508bcbd38447b913e82a8d5bd146252511344df8e9e63615201d"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_news.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_news.jpg.b64",
+     "bytes": 221589,
+     "sha256": "fa82592559d23f31f9e77e880cf5079f09fa9a50783cb5b9710d436694fba4cf"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_trail_arrival.jpg.b64",
+     "bytes": 235121,
+     "sha256": "0752d91f50ed45edaf437fc2a47398194826bd8f9c3f8967242e095bd93f9411"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_trail_resident.jpg.b64",
+     "bytes": 220537,
+     "sha256": "d1fae26eb30096a7d6b34d05586c6908aebec26c43fc3ec40feb48304b33e56f"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_call_window.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_call_window.jpg.b64",
+     "bytes": 221346,
+     "sha256": "dab0b5daea2655dd502705b8ec0d897d4e08d31cccabf6fc6620f9c9f562e9a2"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_scene_luminaria.jpg.b64",
+     "bytes": 179621,
+     "sha256": "70ef2e5f2d72da5abd257391d670b7d017d762bf87a3c714d367c54c6cb7e9b3"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_scene_vetralis.jpg.b64",
+     "bytes": 237119,
+     "sha256": "edb6b9ebd53d3929aa1e655a2346b3e83e0debc7e3cf56860bb80a4b1a42fe76"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_scene_verdania.jpg.b64",
+     "bytes": 246916,
+     "sha256": "d1ae0e28e16fd60bcef415196eca2de6ce1d7a8ed25b38b526d776fb5e6f3dac"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_scene_solmaria.jpg.b64",
+     "bytes": 197093,
+     "sha256": "550b9d3227a4188df8c21dbad80593098c8e74b7020f9a51f117132bb88cbc00"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_scene_noctivia.jpg.b64",
+     "bytes": 191223,
+     "sha256": "004d4f460b0744ece6df616ba784cb1c294f79a571cf10c617bd348ca97fa148"
+    },
+    {
+     "path": "assets/images/avatars/master/alchemist_theo_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__alchemist_theo_journal_extra.jpg.b64",
+     "bytes": 204820,
+     "sha256": "6bbea76fad3d0304f29450a6e17a0a2d578c11cfcb3ccb36ccb5a4f6a4796d6c"
     }
    ]
   },
@@ -3739,6 +4063,24 @@
      "remote": "assets__images__avatars__labcoat__prism_aria.webp.b64",
      "bytes": 54926,
      "sha256": "883bc5e6388f4f663af2127b1d07243ee5d46bf656286716d132ec03aab8bdb4"
+    },
+    {
+     "path": "assets/images/avatars/wave/prism_aria.webp",
+     "remote": "assets__images__avatars__wave__prism_aria.webp.b64",
+     "bytes": 59114,
+     "sha256": "bd57f721a4df37c3a817125c85d21472369e49fca7e97e810ea3661eb257b549"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/prism_aria.webp",
+     "remote": "assets__images__avatars__celebrate__prism_aria.webp.b64",
+     "bytes": 59410,
+     "sha256": "017db93f558f0540f83a39aa8497c0b4574a3de3647537a53b5576cd06ade329"
+    },
+    {
+     "path": "assets/images/avatars/point/prism_aria.webp",
+     "remote": "assets__images__avatars__point__prism_aria.webp.b64",
+     "bytes": 54706,
+     "sha256": "e742262b65425f41439d4052d2b315d8c348cf6f86a07d1690434f1373f9605a"
     },
     {
      "path": "assets/images/avatars/evolution/prism_aria_e2.webp",
@@ -3955,6 +4297,96 @@
      "remote": "assets__images__avatars__emotion__prism_aria_adult_determination.webp.b64",
      "bytes": 46912,
      "sha256": "b7a7a1126b9989139d30d80f150fdec4574ad7aac59db98a4b0c72fee178b5c5"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_praise.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_praise.jpg.b64",
+     "bytes": 167622,
+     "sha256": "c83d4e4e8c3dc2719cc33408bb667f9052adf5641c4acc8e6585d17af0e1b7ac"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_lab.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_lab.jpg.b64",
+     "bytes": 213588,
+     "sha256": "0217da16a5b91e4133e652a01a6a9f8a5f7f87cde30a821b4bb75d180c32d01e"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_city.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_city.jpg.b64",
+     "bytes": 205906,
+     "sha256": "87eb88aade8f5e16b3c474493c687529e55752d5d1ae022f3434c9c5443d3b10"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_aurelio.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_aurelio.jpg.b64",
+     "bytes": 173478,
+     "sha256": "8c981317a293b84df1b059f69e3475a28795d8b492cabb5a16d3819daece69ea"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_celebration.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_celebration.jpg.b64",
+     "bytes": 222373,
+     "sha256": "6b9940cc2dfaccba3813ffc55ec68902547c22c9dfebce45e303c126b73d877a"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_news.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_news.jpg.b64",
+     "bytes": 200031,
+     "sha256": "97b33287c7ed3919397345777538aae0c6c0f94df9578aef0c8f1dd7c8f72447"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_trail_arrival.jpg.b64",
+     "bytes": 232632,
+     "sha256": "2737f8b0d928fe3dd2562b8742b3c78ee41abf73c35e3e4b19a1b5ebe9f3ca66"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_trail_resident.jpg.b64",
+     "bytes": 206696,
+     "sha256": "cc6c26edc971dce2574251ff50f2aea5711bfe183755024d9b9d5fe4729d04c6"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_call_window.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_call_window.jpg.b64",
+     "bytes": 234772,
+     "sha256": "582e717413d5d482f9e6d39b7d765e47222f97c81e40ea38b36b5dece1fea67f"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_scene_luminaria.jpg.b64",
+     "bytes": 192761,
+     "sha256": "fe1126285502b726afcc1dfc17693f007004b51f2710ff5d0f4844a657c61c8a"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_scene_vetralis.jpg.b64",
+     "bytes": 205325,
+     "sha256": "75e483cb1973ea907488f2358510977e5cc176086e5146b3ae9dc473871014e1"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_scene_verdania.jpg.b64",
+     "bytes": 230156,
+     "sha256": "39ce2a4d1a7dadcc88ca0a85efbd5a441189ab783b85c14cc80c7b0e7761b352"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_scene_solmaria.jpg.b64",
+     "bytes": 190409,
+     "sha256": "c38d1475a922fe95abc3d4534726273852997e340eb8001ec114404eacea44e1"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_scene_noctivia.jpg.b64",
+     "bytes": 171514,
+     "sha256": "11c78a5c2d5c2edefb0170507595a2f11bd8724540eae98861933ae0bc828c00"
+    },
+    {
+     "path": "assets/images/avatars/master/prism_aria_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__prism_aria_journal_extra.jpg.b64",
+     "bytes": 182297,
+     "sha256": "562f4d7a23a2726db76b3b7dbfb8c2c34271f6d0ca0b19b460fedf3301bd5e4e"
     }
    ]
   },
@@ -3980,6 +4412,24 @@
      "remote": "assets__images__avatars__labcoat__cyber_zack.webp.b64",
      "bytes": 53630,
      "sha256": "185b9e069974f324cf30fd8720c5f7e01385df1442beaa7a72a078e80311ec80"
+    },
+    {
+     "path": "assets/images/avatars/wave/cyber_zack.webp",
+     "remote": "assets__images__avatars__wave__cyber_zack.webp.b64",
+     "bytes": 54482,
+     "sha256": "32b6cff8352d56c904f551dd80ef1fc3aaefe273fd6909fcd8a189c5d7213d78"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/cyber_zack.webp",
+     "remote": "assets__images__avatars__celebrate__cyber_zack.webp.b64",
+     "bytes": 57082,
+     "sha256": "cabbc06234d6a54444a0b759926d5b0e3db420c0b9dcad298d3bf56df3b83b88"
+    },
+    {
+     "path": "assets/images/avatars/point/cyber_zack.webp",
+     "remote": "assets__images__avatars__point__cyber_zack.webp.b64",
+     "bytes": 46936,
+     "sha256": "356b34b976acc284ade4b55887f1ff4bb7ae344df691d646587fe4467581193d"
     },
     {
      "path": "assets/images/avatars/evolution/cyber_zack_e2.webp",
@@ -4196,6 +4646,96 @@
      "remote": "assets__images__avatars__emotion__cyber_zack_adult_determination.webp.b64",
      "bytes": 31110,
      "sha256": "8a43ec6287a37116201ffd3b3aaf18fb43c95935d299c5bdd0f67f6cba8411f8"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_praise.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_praise.jpg.b64",
+     "bytes": 158317,
+     "sha256": "a9527a91e27f62e32da332b73be2f11c71db803122197df07a94e8118ea15f73"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_lab.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_lab.jpg.b64",
+     "bytes": 229858,
+     "sha256": "f4761ab4581cd82d16a0554f6b035f1d8ad53bef117ca0f38a52379d9e10d4db"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_city.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_city.jpg.b64",
+     "bytes": 220234,
+     "sha256": "61a33900a3bb11325e3e55a72d812fad0e72784fbe2aa052621e71d3caa18e77"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_aurelio.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_aurelio.jpg.b64",
+     "bytes": 171649,
+     "sha256": "7668c071a0dfbe840d6f7b43ba3c1d5651fbf231d5bf7ef8626191a35269efb1"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_celebration.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_celebration.jpg.b64",
+     "bytes": 231438,
+     "sha256": "c0d39542335d583202aaf18ddc3d01ba63ccdabf10ae571e94dfd57dddf4a841"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_news.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_news.jpg.b64",
+     "bytes": 220758,
+     "sha256": "cf3102b94d71bdb9db68c25082a5d60dde6a7334a64de544de1078b9663b4624"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_trail_arrival.jpg.b64",
+     "bytes": 233774,
+     "sha256": "fb4903a605d599d63f07e06ae79eb357767bfa7f957228430526506f879dc2a3"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_trail_resident.jpg.b64",
+     "bytes": 219097,
+     "sha256": "5f539b98ff3a165a4ddbf02248ec4aad689b0c94dc24f34bbd7339c575fbbe7c"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_call_window.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_call_window.jpg.b64",
+     "bytes": 219254,
+     "sha256": "ef6eb5bedfcb327cb8211a4c5a3ce429c7d88aa27af182751c6eaec5fadef13d"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_scene_luminaria.jpg.b64",
+     "bytes": 184652,
+     "sha256": "ef7226dfd704b6a9a7c43882460c7d9fcc577c90a29e30d94707c004e6c9a951"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_scene_vetralis.jpg.b64",
+     "bytes": 242147,
+     "sha256": "24114a647a196cd57800df969b24753c4fc314ee11827185227528cace175a3a"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_scene_verdania.jpg.b64",
+     "bytes": 257158,
+     "sha256": "13bf0cd1954740dffde7ed79bf77ec4f140eac9782a050a171c0ed3291763d8b"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_scene_solmaria.jpg.b64",
+     "bytes": 209388,
+     "sha256": "27f56e5b03f36f2793760d64affbcab362eb4f821178bbb4c45f63111791a3db"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_scene_noctivia.jpg.b64",
+     "bytes": 186958,
+     "sha256": "50d0ae1505521e5d17d64870e08a841adca3a4e5e556fb582e3269db2564583f"
+    },
+    {
+     "path": "assets/images/avatars/master/cyber_zack_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__cyber_zack_journal_extra.jpg.b64",
+     "bytes": 201767,
+     "sha256": "e1053525d89fc99d8684b06b6025d030cd35f5019ba2c4862fb7de043dc76070"
     }
    ]
   },
@@ -4221,6 +4761,24 @@
      "remote": "assets__images__avatars__labcoat__nova_elena.webp.b64",
      "bytes": 54898,
      "sha256": "7959d1c8db8b28241a831dff9db0cfb96eca9335e056db483f8961009cba82d4"
+    },
+    {
+     "path": "assets/images/avatars/wave/nova_elena.webp",
+     "remote": "assets__images__avatars__wave__nova_elena.webp.b64",
+     "bytes": 57722,
+     "sha256": "b198bd0f6e407719209303d44da828d744d7771ccfe7cb9a1becf3b2239f8cdf"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/nova_elena.webp",
+     "remote": "assets__images__avatars__celebrate__nova_elena.webp.b64",
+     "bytes": 57404,
+     "sha256": "e77b205da5885729e7b10790a23b300a8ae646dad6ef23621ae4b0c8d8ffac9a"
+    },
+    {
+     "path": "assets/images/avatars/point/nova_elena.webp",
+     "remote": "assets__images__avatars__point__nova_elena.webp.b64",
+     "bytes": 49070,
+     "sha256": "0beefb8a55b1ff1cec80592543f075faeabaf4cafa9efcc6157b2ff05ce72c3d"
     },
     {
      "path": "assets/images/avatars/evolution/nova_elena_e2.webp",
@@ -4437,6 +4995,96 @@
      "remote": "assets__images__avatars__emotion__nova_elena_adult_determination.webp.b64",
      "bytes": 60854,
      "sha256": "7301a36ac262e81555a05b569f2169b38de596dad6c5bcff24ca1535f64a9b66"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_praise.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_praise.jpg.b64",
+     "bytes": 162194,
+     "sha256": "a69c29fb4e8cbf6cb053c7f7889479a6ef72c4a73c8009bd3f71892d6c756c47"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_lab.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_lab.jpg.b64",
+     "bytes": 216518,
+     "sha256": "a85336ae8e5d8b95ef80eb05808e67d539f97ef59dd5d21426b4439383ba5060"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_city.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_city.jpg.b64",
+     "bytes": 213229,
+     "sha256": "91da24c91c9cee1d20bc39afee3fdf031781cc5366ec28b78af158cbf40f62db"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_aurelio.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_aurelio.jpg.b64",
+     "bytes": 174358,
+     "sha256": "448ed8aba7f672b0c2cc78f33d69de6cf50755375c5ff29c51949162047f9b69"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_celebration.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_celebration.jpg.b64",
+     "bytes": 222567,
+     "sha256": "64db69e40223b2a7dde4a7dfb162973ee628f6ba9d360f2ee06df625e6363108"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_news.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_news.jpg.b64",
+     "bytes": 201379,
+     "sha256": "d4b11bb4b5d4daba7db482c77c10e1891c7b3cda8435d12ef41a513059f96f37"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_trail_arrival.jpg.b64",
+     "bytes": 242214,
+     "sha256": "ed87fbc0851d936ebb31721e9b914d98ef757b8616eafbdb31e2855c697effa5"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_trail_resident.jpg.b64",
+     "bytes": 201415,
+     "sha256": "2d8d4da81769b1d4bf620e320a2e489e88325543ad1a235002b64aab0b881918"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_call_window.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_call_window.jpg.b64",
+     "bytes": 229833,
+     "sha256": "07299f72ff8d178ded3cc98f038a57b099ca55d70c3c6eb97f1a5ffcb2830429"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_scene_luminaria.jpg.b64",
+     "bytes": 196219,
+     "sha256": "3f99058f75a25f33db7b7c20626f4b80b9bf44ae94bcaf241a5b005e4f510fb9"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_scene_vetralis.jpg.b64",
+     "bytes": 233028,
+     "sha256": "2a56a4f6ab062b5b21cc4f236ffc29c364baf82cc82c71b83768d3f5c5f94f7f"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_scene_verdania.jpg.b64",
+     "bytes": 227742,
+     "sha256": "b2e8715705e1e00573554fb1c35e882316e7568cb42b993edcce0da37c977e3d"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_scene_solmaria.jpg.b64",
+     "bytes": 193147,
+     "sha256": "6bb232baa1267927ebc27c1a16bca42d5b7d3d607b038c0249fafd6d36f3120c"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_scene_noctivia.jpg.b64",
+     "bytes": 163494,
+     "sha256": "94e56578b7c6720734ada8ab3129c5f766a88623f2bcd58c87cace6c20974e5e"
+    },
+    {
+     "path": "assets/images/avatars/master/nova_elena_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__nova_elena_journal_extra.jpg.b64",
+     "bytes": 175469,
+     "sha256": "3a98d30769130ba36af0c57e0df5605b8859048d27dc80962042719e7816d4bf"
     }
    ]
   },
@@ -4462,6 +5110,24 @@
      "remote": "assets__images__avatars__labcoat__quantum_drake.webp.b64",
      "bytes": 49646,
      "sha256": "8211b7e8e639f9ff4df981a1ebe0e347f80b1e164671781b3a9e48ecd77b2bef"
+    },
+    {
+     "path": "assets/images/avatars/wave/quantum_drake.webp",
+     "remote": "assets__images__avatars__wave__quantum_drake.webp.b64",
+     "bytes": 45572,
+     "sha256": "75c68344b71ff03fc57d6cdec6167131a20a7c4c19c1ac6d2a2e9feba8ede96d"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/quantum_drake.webp",
+     "remote": "assets__images__avatars__celebrate__quantum_drake.webp.b64",
+     "bytes": 42070,
+     "sha256": "993eb37fcb4792d56447ecf2c91498269a504745fa3077454d78b438e8ade0fb"
+    },
+    {
+     "path": "assets/images/avatars/point/quantum_drake.webp",
+     "remote": "assets__images__avatars__point__quantum_drake.webp.b64",
+     "bytes": 33784,
+     "sha256": "044951ae4d918027e6b20e87e7098ced055cd8953da2ace99e25b0b148957b54"
     },
     {
      "path": "assets/images/avatars/evolution/quantum_drake_e2.webp",
@@ -4678,6 +5344,96 @@
      "remote": "assets__images__avatars__emotion__quantum_drake_adult_determination.webp.b64",
      "bytes": 35294,
      "sha256": "f57dfd930f75cffbec6b3533df69397d59f09f7b14e933cb09855918259611c1"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_praise.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_praise.jpg.b64",
+     "bytes": 151190,
+     "sha256": "1f8706a3692ffabe67f71f2ccf7e2c8f0ed37b7636f829fbdfbd30b37dfc0a4b"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_lab.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_lab.jpg.b64",
+     "bytes": 230985,
+     "sha256": "3c1e0a162d694a60becb8a8ca0c531329748679cb12b2c7b923779a5d5d586ad"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_city.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_city.jpg.b64",
+     "bytes": 218882,
+     "sha256": "04b2e6da28703db28082cfc60d810d62b7c21f0f22dc5c784750eec839640900"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_aurelio.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_aurelio.jpg.b64",
+     "bytes": 170120,
+     "sha256": "79a91e57ebdc316ce683ee081fd509d5ea2773a6693a9759ce8958e1de2285b3"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_celebration.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_celebration.jpg.b64",
+     "bytes": 224126,
+     "sha256": "559fa2a1e424a1b262e8d46ae6854d2cf6e7e71459db73ae8f804ae37863cebf"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_news.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_news.jpg.b64",
+     "bytes": 220471,
+     "sha256": "afdc253f44c49227f84407cd4e406bc335db1ff2594975e3a620570af7236fbe"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_trail_arrival.jpg.b64",
+     "bytes": 236794,
+     "sha256": "d2953b3eb944bdda7f905bdf9dd5d913fbae930ea5e56f1f94c8961b2657608a"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_trail_resident.jpg.b64",
+     "bytes": 220775,
+     "sha256": "a84a6634a7495acea62f01c4885fde309bffbf6943da0137a2963db8f27922f6"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_call_window.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_call_window.jpg.b64",
+     "bytes": 220889,
+     "sha256": "8ccbdce87f3dcd104e4fd715f733748f688e9c77024df7e7ca3283e4e5aa1cf5"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_scene_luminaria.jpg.b64",
+     "bytes": 176068,
+     "sha256": "e22353bb376ed44b85185df7b0424607ce4ecb309c5a5cdec1bc63339adc037d"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_scene_vetralis.jpg.b64",
+     "bytes": 229691,
+     "sha256": "7fa0efb1dc497dd859510a4cbcf7b3577f6158b595cb57b5878134b8c2c0ef82"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_scene_verdania.jpg.b64",
+     "bytes": 255434,
+     "sha256": "08541779bc0e6f4ff33cb236009f3f8a511840e532ae177968774610d62cef3d"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_scene_solmaria.jpg.b64",
+     "bytes": 204666,
+     "sha256": "2622c8e48e4929784a530f76d62cfc280d60150b9ad19a42cb88f683f064fe97"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_scene_noctivia.jpg.b64",
+     "bytes": 182756,
+     "sha256": "1d333582cb43118991b9bee21efddd94bd4108468aa92ae8448ba6f28ff00d33"
+    },
+    {
+     "path": "assets/images/avatars/master/quantum_drake_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__quantum_drake_journal_extra.jpg.b64",
+     "bytes": 194873,
+     "sha256": "a6b506163690e9c8ca148ea3d0249460f1423b2ae38e253bb3c2fc3c24412cb1"
     }
    ]
   },
@@ -4703,6 +5459,24 @@
      "remote": "assets__images__avatars__labcoat__crystal_seraph.webp.b64",
      "bytes": 55528,
      "sha256": "65f89395aad7279425539b18746c85e25ab6c1c72ee28dd96ebab0dacf60d0ec"
+    },
+    {
+     "path": "assets/images/avatars/wave/crystal_seraph.webp",
+     "remote": "assets__images__avatars__wave__crystal_seraph.webp.b64",
+     "bytes": 62466,
+     "sha256": "277573dff61d84324f0d6f8163a6675a6729ea8513eac98107bded16e15493b3"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/crystal_seraph.webp",
+     "remote": "assets__images__avatars__celebrate__crystal_seraph.webp.b64",
+     "bytes": 63688,
+     "sha256": "e66b97d34a1720d53f3137a826707eac6f7108b5ab3d210b3674f9bd9a086d81"
+    },
+    {
+     "path": "assets/images/avatars/point/crystal_seraph.webp",
+     "remote": "assets__images__avatars__point__crystal_seraph.webp.b64",
+     "bytes": 57316,
+     "sha256": "b659d3e71fa0f7168ae3002c6e2513166bf45ee0609bf139c4f1b5fc93c6506f"
     },
     {
      "path": "assets/images/avatars/evolution/crystal_seraph_e2.webp",
@@ -4919,6 +5693,96 @@
      "remote": "assets__images__avatars__emotion__crystal_seraph_adult_determination.webp.b64",
      "bytes": 46440,
      "sha256": "6ab63ec98830f7b8f7ce3599688a95b47b5784855ef1bee5de1e8a00f588cf22"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_praise.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_praise.jpg.b64",
+     "bytes": 164497,
+     "sha256": "1ba90b8d35315b7d277cd65e27cb63387a64e8018b54ec549b0b04a4714f9b31"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_lab.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_lab.jpg.b64",
+     "bytes": 205810,
+     "sha256": "fda17bdf4564a2bec76e4b319cbd4b74bf2381d5779ef42e67a52446951d342a"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_city.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_city.jpg.b64",
+     "bytes": 199891,
+     "sha256": "0dd5818deccbe1015686c224c671ac314063afa1da1708617b7bf42b40a318c7"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_aurelio.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_aurelio.jpg.b64",
+     "bytes": 164111,
+     "sha256": "07c330eaf2eb7d32d60f6713b95a0d8ecc97876df9f56698eac7f5ee3c88ac56"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_celebration.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_celebration.jpg.b64",
+     "bytes": 212425,
+     "sha256": "ee2704c1da6a0521e0dad3b4847fec34990ff2b8d35793791cc6fc4ddc10b6b8"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_news.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_news.jpg.b64",
+     "bytes": 206901,
+     "sha256": "d410beff3f425365ac0c09df501b6c3ec29b6e7c5f7e2fa8559743479fd4e7f6"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_trail_arrival.jpg.b64",
+     "bytes": 246152,
+     "sha256": "8690f108e82270be8a91cc846420ae193c62f33860a4f2741576568965c3c06f"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_trail_resident.jpg.b64",
+     "bytes": 211716,
+     "sha256": "b1b79b073165cc9e03db83af2070042320fed3c546a8172c8bee5c5f695af75d"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_call_window.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_call_window.jpg.b64",
+     "bytes": 239137,
+     "sha256": "70207b60767e1e17cea1fcf2f18508393c84b79386e114e1ce4ebec35bfdee86"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_scene_luminaria.jpg.b64",
+     "bytes": 201276,
+     "sha256": "c87fa9af809927794167c737e3120fc27fe685d639451bba985f5e6f3aa9dccd"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_scene_vetralis.jpg.b64",
+     "bytes": 234236,
+     "sha256": "97700601b8e6a85d961e4abbd1fe27c39dbbddc5d2ce1b891b3455feef2ae3ff"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_scene_verdania.jpg.b64",
+     "bytes": 230165,
+     "sha256": "c3c8373918bf359eb733185f19a80c71adce48b70d55c4cd1e1804cc5f809dff"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_scene_solmaria.jpg.b64",
+     "bytes": 190164,
+     "sha256": "42cf42e035148e15b3ebc925d08f8ed8f4216cd741ebffc0815d7d33c494301b"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_scene_noctivia.jpg.b64",
+     "bytes": 171213,
+     "sha256": "f0c5004ecfbd4586b56e16f5217c38e74215863894233efc5f5ac6e70b7f6017"
+    },
+    {
+     "path": "assets/images/avatars/master/crystal_seraph_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__crystal_seraph_journal_extra.jpg.b64",
+     "bytes": 183738,
+     "sha256": "c4c09c63e5c09c61d45ca02d3304b156c937e9f3f2e4c5d8d3be65ff4dafddb7"
     }
    ]
   },
@@ -4944,6 +5808,24 @@
      "remote": "assets__images__avatars__labcoat__solar_archmage.webp.b64",
      "bytes": 57366,
      "sha256": "0f55304afb9c0d1f053eb9157145a2ded0faa566e7e87f7158f4b0fa7107a9b9"
+    },
+    {
+     "path": "assets/images/avatars/wave/solar_archmage.webp",
+     "remote": "assets__images__avatars__wave__solar_archmage.webp.b64",
+     "bytes": 74808,
+     "sha256": "8efcee5781c56cee6fbb328f7cc8bc229c502a795c7aa727b07424c42924c1fc"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/solar_archmage.webp",
+     "remote": "assets__images__avatars__celebrate__solar_archmage.webp.b64",
+     "bytes": 71092,
+     "sha256": "0fcbd8dc6c15c4864c9197c98325aac91592c6bea61407cb9cb08147b68d2f96"
+    },
+    {
+     "path": "assets/images/avatars/point/solar_archmage.webp",
+     "remote": "assets__images__avatars__point__solar_archmage.webp.b64",
+     "bytes": 63372,
+     "sha256": "a8e1753bd167f1b1f8d0f06312f5e8defff8aeede8e31c8ad5666f34145e47f8"
     },
     {
      "path": "assets/images/avatars/evolution/solar_archmage_e2.webp",
@@ -5160,6 +6042,96 @@
      "remote": "assets__images__avatars__emotion__solar_archmage_adult_determination.webp.b64",
      "bytes": 45656,
      "sha256": "8cf2e90ab1a28f4c5422f89f17530113754104d592d27ee47391d45b597f01f2"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_praise.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_praise.jpg.b64",
+     "bytes": 157939,
+     "sha256": "6ea0ac0bbf1b0f265212aeb4febc21230d79776b733f50c5cc4ecec973bffead"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_lab.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_lab.jpg.b64",
+     "bytes": 230058,
+     "sha256": "8d9e6b247207c17c7959ef29740b5c1a81bb1bfe41081a8c0ec73da63ffdaa18"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_city.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_city.jpg.b64",
+     "bytes": 216566,
+     "sha256": "d81d1701f4e633c3213f8d5196bb9a2561a756f292eb1cdbe350fb52d5183dce"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_aurelio.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_aurelio.jpg.b64",
+     "bytes": 173301,
+     "sha256": "ab167090512230fb1f562c242685bd43ddd6bd25bf1397cb10cca509f8657a55"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_celebration.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_celebration.jpg.b64",
+     "bytes": 231041,
+     "sha256": "e1302b817b46e0872979b71fc7e8f5dc60e7c10c469ed56e85f948480250e51c"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_news.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_news.jpg.b64",
+     "bytes": 225556,
+     "sha256": "9b3d3ce3eff4c47d7e43a0ad85799855639351666d23fed6bb0742eaaea82231"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_trail_arrival.jpg.b64",
+     "bytes": 237154,
+     "sha256": "3b768299df0c4e76e5f2c05d94f281f152a1b32db1210633d50a1965bfc1a585"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_trail_resident.jpg.b64",
+     "bytes": 218509,
+     "sha256": "43ecd3a689bcea1f36063437d36f38942609ba159812bc26c12762d1cf535d46"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_call_window.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_call_window.jpg.b64",
+     "bytes": 225563,
+     "sha256": "78bdbd5562c025eb5433bf3439d515a1c2154663c8e6d8c6188afe747daaab15"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_scene_luminaria.jpg.b64",
+     "bytes": 180610,
+     "sha256": "17819802cca3fd6169fb69b5063b6e3f22bdbb7b26e416ad57f29ca497a18a32"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_scene_vetralis.jpg.b64",
+     "bytes": 241181,
+     "sha256": "de80f75ac5f623ea0085578277d1878e4805f62b4568239b1a9df773f958de54"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_scene_verdania.jpg.b64",
+     "bytes": 248088,
+     "sha256": "6deb5b5c56204e8f55d3cba1f854b709640e45c9d19c89b467c288ccc2bd7d7d"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_scene_solmaria.jpg.b64",
+     "bytes": 202587,
+     "sha256": "848fd5a4a4b04f7d8275fedfdd227492e0b6144df27c45e6b2878302b1778922"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_scene_noctivia.jpg.b64",
+     "bytes": 189737,
+     "sha256": "e2d7291ba856e810f47cfc97b4f76fa1222c065c6c2364205d542af9a75eded8"
+    },
+    {
+     "path": "assets/images/avatars/master/solar_archmage_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__solar_archmage_journal_extra.jpg.b64",
+     "bytes": 201143,
+     "sha256": "be50c6e1f86144afde8ec8128436998168c2b3301487484f3c36e2a5c7924909"
     }
    ]
   },
@@ -5185,6 +6157,24 @@
      "remote": "assets__images__avatars__labcoat__orion_heir.webp.b64",
      "bytes": 66064,
      "sha256": "ee8cfd0fa616dd4b0f1eb8a2eef0b43057bb77ecd249136b267ffde128c1d5fb"
+    },
+    {
+     "path": "assets/images/avatars/wave/orion_heir.webp",
+     "remote": "assets__images__avatars__wave__orion_heir.webp.b64",
+     "bytes": 62158,
+     "sha256": "7cc3f0df40eeb43434d1cd6e9f8134e1b74f171a4c8c7eacfadc70db52fe216e"
+    },
+    {
+     "path": "assets/images/avatars/celebrate/orion_heir.webp",
+     "remote": "assets__images__avatars__celebrate__orion_heir.webp.b64",
+     "bytes": 58976,
+     "sha256": "0fb3ff811fdea0fff407ec0481a4f8288ac2b1e4972aab2c9b3a19398fff21fd"
+    },
+    {
+     "path": "assets/images/avatars/point/orion_heir.webp",
+     "remote": "assets__images__avatars__point__orion_heir.webp.b64",
+     "bytes": 41196,
+     "sha256": "b696adff4e16592f2d0d5ef4bb34cb59c2f688a03ae9f2094d221641a250a040"
     },
     {
      "path": "assets/images/avatars/evolution/orion_heir_e2.webp",
@@ -5401,6 +6391,96 @@
      "remote": "assets__images__avatars__emotion__orion_heir_adult_determination.webp.b64",
      "bytes": 48770,
      "sha256": "f7cf2e3aa243ae1e03c83611d2c79a66dcfe572f85488f1dd315ac9c048b6afb"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_praise.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_praise.jpg.b64",
+     "bytes": 161989,
+     "sha256": "af3ced23dc06818dcb0408ef40977b6814d30909058b98e900ed84bc78bc1599"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_lab.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_lab.jpg.b64",
+     "bytes": 239728,
+     "sha256": "15324df45a874a723d04b2321d8c613100f4b82c86ccfa29c8b703f99d8cf344"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_city.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_city.jpg.b64",
+     "bytes": 227363,
+     "sha256": "643714b6e8f2714b8147c2208762d97388d32a4113d2aea4d9e6291f44a94bb3"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_aurelio.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_aurelio.jpg.b64",
+     "bytes": 178654,
+     "sha256": "75e4ba266359d22c1a7a99b353ac993fd7d4cb48f5e57f30e64362d73f2657d1"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_celebration.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_celebration.jpg.b64",
+     "bytes": 232664,
+     "sha256": "79b7a4a00297c022766466c2b3bcef98004937978f16db77dcee7a2d1bbf8804"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_news.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_news.jpg.b64",
+     "bytes": 228533,
+     "sha256": "11261bd1c9ab6ed6007ba65065e395d53a00d3b857168105ba19fe5339e9701b"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_trail_arrival.jpg.b64",
+     "bytes": 242238,
+     "sha256": "d85b4aa54f8569b76bf34aee710cbed0789f45d1516fd348b219dbb0ec7539e0"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_trail_resident.jpg.b64",
+     "bytes": 217901,
+     "sha256": "3cb036fd91ab6b69b1f6734efa600f333beb7319a9cadb87bde6f71f6e58bd2f"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_call_window.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_call_window.jpg.b64",
+     "bytes": 217137,
+     "sha256": "c5f985d32ef3a83947201cc986f0ba9bf0b85132b1be2332ce2ff6ce80615b82"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_scene_luminaria.jpg.b64",
+     "bytes": 178860,
+     "sha256": "438d449783295b750cfe5c49eb1b9355ffbc5fa4051424028b25118113a36e92"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_scene_vetralis.jpg.b64",
+     "bytes": 228991,
+     "sha256": "487fca505fb2479ecc0293cd9fe2e6d1daded54799510607f79520e086b0f308"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_scene_verdania.jpg.b64",
+     "bytes": 259651,
+     "sha256": "4a20cdf4936d786a864ad17eeb87afa85a69778a3c9f0fbfda47cbb87e7f571e"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_scene_solmaria.jpg.b64",
+     "bytes": 217618,
+     "sha256": "431c02ffad3324181b323a4bbc6fc5963b7285d23a7e6596c33cfd5efa6f0ea7"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_scene_noctivia.jpg.b64",
+     "bytes": 188252,
+     "sha256": "e130212cdbf632e2fdc2fa49e50ed8d4ed578676069a7e65977ad4c7c6c663b4"
+    },
+    {
+     "path": "assets/images/avatars/master/orion_heir_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__orion_heir_journal_extra.jpg.b64",
+     "bytes": 202801,
+     "sha256": "643bc84baac22c851c32b054d819f820adad7bd45843110cf2951ecc118162c8"
     }
    ]
   },
@@ -5422,6 +6502,12 @@
      "sha256": "3f161d23d90e8501cf2d7944a2b72ad7da5fb650838aceaf71f04596b0cabc7d"
     },
     {
+     "path": "assets/images/avatars/labcoat/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__labcoat__balloon_pilot_finn.webp.b64",
+     "bytes": 55108,
+     "sha256": "5d7f3d2c69f9712346f5126c24102609857cc727a4690c823c06270d4d87d8fd"
+    },
+    {
      "path": "assets/images/avatars/wave/balloon_pilot_finn.webp",
      "remote": "assets__images__avatars__wave__balloon_pilot_finn.webp.b64",
      "bytes": 57396,
@@ -5432,6 +6518,12 @@
      "remote": "assets__images__avatars__celebrate__balloon_pilot_finn.webp.b64",
      "bytes": 61986,
      "sha256": "da2aaa8eaf7e88dbb5265b04baf2a2899c6a1c6bebd5beb0cde3ff5e903c3868"
+    },
+    {
+     "path": "assets/images/avatars/point/balloon_pilot_finn.webp",
+     "remote": "assets__images__avatars__point__balloon_pilot_finn.webp.b64",
+     "bytes": 52194,
+     "sha256": "6023d2db4486342604fcead6bab11b4587a08e4a0672570c3bf9256776939faf"
     },
     {
      "path": "assets/images/avatars/evolution/balloon_pilot_finn_e2.webp",
@@ -5648,6 +6740,96 @@
      "remote": "assets__images__avatars__emotion__balloon_pilot_finn_adult_determination.webp.b64",
      "bytes": 43154,
      "sha256": "6b53ac2c1778ebf83ad69683fa18bf4b7f4fbace6f3e0c93ccaae1a247dd9097"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_praise.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_praise.jpg.b64",
+     "bytes": 154857,
+     "sha256": "194b7a1c7c5d6bb8b8e6d3f53ecf4f6e92d88246d32d212e77b0f2e659abc2fd"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_lab.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_lab.jpg.b64",
+     "bytes": 227095,
+     "sha256": "f6a680937003f6b2003627ff9330d9487a87fe48d632974160877f8adb85fc7a"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_city.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_city.jpg.b64",
+     "bytes": 215650,
+     "sha256": "b88a5ef2dbb6823819a62dd82bd8163b5727cff90167958107a9396535628eed"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_aurelio.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_aurelio.jpg.b64",
+     "bytes": 173066,
+     "sha256": "b79c51ed7e7159c7b9329e378a588ab328671b834742f4ac16ea7552e44249e0"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_celebration.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_celebration.jpg.b64",
+     "bytes": 225821,
+     "sha256": "cf837a8fed3857c0db86e19d696e85e7a0017b98f08ae0d9ec991e278055f1a8"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_news.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_news.jpg.b64",
+     "bytes": 221619,
+     "sha256": "13d288184639df006e32c19d72f0241e7ccf335421416b4316502dd78f5e7379"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_trail_arrival.jpg.b64",
+     "bytes": 237908,
+     "sha256": "b34611bb4f5795c054fa336843e89c8f1b072e5b76b40ce4b4ff6163f3dd6e2f"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_trail_resident.jpg.b64",
+     "bytes": 216494,
+     "sha256": "45b5a164c2a13239da809d815b6227a10cf1839b69bc661b0901a9426bb21ccd"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_call_window.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_call_window.jpg.b64",
+     "bytes": 221738,
+     "sha256": "ecbd6e88c73b81794dc38e0bc1bcc507d4fd7b1cf5ad3cb4158f47b584765b72"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_scene_luminaria.jpg.b64",
+     "bytes": 178533,
+     "sha256": "4c799aa101214242893f3452327941a934ce68e9dfd29206a6fa9601e3fb00af"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_scene_vetralis.jpg.b64",
+     "bytes": 233832,
+     "sha256": "94ae73850c6e7dade67e14117cd61619237392579c357169983116ddf48c66f2"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_scene_verdania.jpg.b64",
+     "bytes": 259091,
+     "sha256": "d846b8f6ee55aacbaea24735c739df2c61415c38cf27c911c243fc2a54e4690f"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_scene_solmaria.jpg.b64",
+     "bytes": 213813,
+     "sha256": "03504acc5cd70dcd73aa6a5ee207a575360405abdb0e8a959c158f120f8586ec"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_scene_noctivia.jpg.b64",
+     "bytes": 179637,
+     "sha256": "be884077e83bc440d78798a3de65471a3e62d7f1add56571aebc367dcc272d40"
+    },
+    {
+     "path": "assets/images/avatars/master/balloon_pilot_finn_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__balloon_pilot_finn_journal_extra.jpg.b64",
+     "bytes": 194290,
+     "sha256": "b9ed63fd9975065a50c2fc184a54349e7924c8646a2eb4fc5254b10e7aa97521"
     }
    ]
   },
@@ -5669,6 +6851,12 @@
      "sha256": "93e9595b347b2f533732f6b35e790ae9ce5f4126f010e42ee5dd5ff27d32bde2"
     },
     {
+     "path": "assets/images/avatars/labcoat/chef_amara.webp",
+     "remote": "assets__images__avatars__labcoat__chef_amara.webp.b64",
+     "bytes": 37506,
+     "sha256": "ffdeab69560d6be1b0af6adb4b021318ae42ec99c0b9fc4b32f2b1881f066fe2"
+    },
+    {
      "path": "assets/images/avatars/wave/chef_amara.webp",
      "remote": "assets__images__avatars__wave__chef_amara.webp.b64",
      "bytes": 49910,
@@ -5679,6 +6867,12 @@
      "remote": "assets__images__avatars__celebrate__chef_amara.webp.b64",
      "bytes": 50052,
      "sha256": "fa44972ecaabd658ad55b7292000d8c290c2de7e1b643a04fbbf87d9121a4a70"
+    },
+    {
+     "path": "assets/images/avatars/point/chef_amara.webp",
+     "remote": "assets__images__avatars__point__chef_amara.webp.b64",
+     "bytes": 33944,
+     "sha256": "9e925ef7d2386a586943bd4369085441212d619f1ece504e7d929471c94fbe90"
     },
     {
      "path": "assets/images/avatars/evolution/chef_amara_e2.webp",
@@ -5895,6 +7089,96 @@
      "remote": "assets__images__avatars__emotion__chef_amara_adult_determination.webp.b64",
      "bytes": 30100,
      "sha256": "2b976f33ccd2e659163f41709383184cefca1e15e77a31d93bd819507b76a096"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_praise.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_praise.jpg.b64",
+     "bytes": 167953,
+     "sha256": "b78f5408f3c030589ec7f575e4b0773c8d9ee45f077213b92ab977b53e932f34"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_lab.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_lab.jpg.b64",
+     "bytes": 205243,
+     "sha256": "d6822570e2c8a94a4ad673a4c46dbe48c2a7271ff68716bbc9bc77ae667770b0"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_city.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_city.jpg.b64",
+     "bytes": 199464,
+     "sha256": "250519b26bd5a221231d5afb5d89b331af95d074793bec4220149b2a80ac00df"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_aurelio.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_aurelio.jpg.b64",
+     "bytes": 165007,
+     "sha256": "75aefabd2dc462f31640a9a671fbc1776127aba65e55b2a12f33e1bd05db5b99"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_celebration.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_celebration.jpg.b64",
+     "bytes": 213851,
+     "sha256": "be78b0858927685ba38536d14456b149f59fc4f2c874148f72b4d2d0c673485e"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_news.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_news.jpg.b64",
+     "bytes": 192835,
+     "sha256": "dae9cb36bc8023723717120e9820ab8d8269bc47ddeba363fa1be8a1a3796cc6"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_trail_arrival.jpg.b64",
+     "bytes": 235866,
+     "sha256": "f7bc4bd6870a8e93bc9329ab27ed0820edb9b49aea33f9161fa1f1084326a7bd"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_trail_resident.jpg.b64",
+     "bytes": 200732,
+     "sha256": "db61f4de8a6cad456cbd0a06785c1a5564c39cc81a40f7bc0cadafb3210fd443"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_call_window.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_call_window.jpg.b64",
+     "bytes": 221098,
+     "sha256": "048c61dd520a59a991fb1d0d195e4816c1df2d1424639aaacd76f69cee106d1b"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_scene_luminaria.jpg.b64",
+     "bytes": 187555,
+     "sha256": "59536f2e3290cb03c582840b530fb1ae3e8ec02198be35c594d61755f7024f83"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_scene_vetralis.jpg.b64",
+     "bytes": 213303,
+     "sha256": "af6900ca392b58dcc06e00d5a13cffaad6721f9a9d8b2c2a0a701bcea3bc9ae6"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_scene_verdania.jpg.b64",
+     "bytes": 223717,
+     "sha256": "f2c4622842f919c638e23bd866b1a20b802749df10ff974f6add494a8fd5bbab"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_scene_solmaria.jpg.b64",
+     "bytes": 186563,
+     "sha256": "ff0018cf10fe70ccb5a31545eae2fa4250cb9d2088c8d16a15196c0489be7ca0"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_scene_noctivia.jpg.b64",
+     "bytes": 169371,
+     "sha256": "00128375c35b179d272b496adbffb61f6100b2cde19b341fddf4f4796b55b247"
+    },
+    {
+     "path": "assets/images/avatars/master/chef_amara_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__chef_amara_journal_extra.jpg.b64",
+     "bytes": 173225,
+     "sha256": "8cab3a1b5e43bdf5bf6f08bf4c2799e41248967c9c15499cfc0e862e528e1312"
     }
    ]
   },
@@ -5916,6 +7200,12 @@
      "sha256": "4b766cb1595b69ac9a54fd77b76c52b418ef4a08c02a365fe924e4a739e30085"
     },
     {
+     "path": "assets/images/avatars/labcoat/athlete_kenji.webp",
+     "remote": "assets__images__avatars__labcoat__athlete_kenji.webp.b64",
+     "bytes": 48168,
+     "sha256": "4e0a75f38e00b4b37d976619a3f4030bc6ec73cdd5d01ec9ff74602c6ca1ec04"
+    },
+    {
      "path": "assets/images/avatars/wave/athlete_kenji.webp",
      "remote": "assets__images__avatars__wave__athlete_kenji.webp.b64",
      "bytes": 53884,
@@ -5926,6 +7216,12 @@
      "remote": "assets__images__avatars__celebrate__athlete_kenji.webp.b64",
      "bytes": 59148,
      "sha256": "9d5434a1fe30825acb4e37769311a024fcf01bad9e39af30615baa1bb1ea122b"
+    },
+    {
+     "path": "assets/images/avatars/point/athlete_kenji.webp",
+     "remote": "assets__images__avatars__point__athlete_kenji.webp.b64",
+     "bytes": 39282,
+     "sha256": "c7e9f3e78f0738a532c703289b1094d9adc001a7b5384ba7822dbd326dc0d11d"
     },
     {
      "path": "assets/images/avatars/evolution/athlete_kenji_e2.webp",
@@ -6142,6 +7438,96 @@
      "remote": "assets__images__avatars__emotion__athlete_kenji_adult_determination.webp.b64",
      "bytes": 38930,
      "sha256": "045d82746260b1185622074cb70770c8687ae90c9686f222fed6fbae19e23d04"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_praise.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_praise.jpg.b64",
+     "bytes": 151309,
+     "sha256": "6ba3a2a420aa305097e76f2407f3bd8a68096cfb1842c41af23737f7c7adcf73"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_lab.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_lab.jpg.b64",
+     "bytes": 233466,
+     "sha256": "fdddac1bffe645d722f95e46b059d4f98cb8668223f38f2e604ea3215b0c669c"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_city.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_city.jpg.b64",
+     "bytes": 222407,
+     "sha256": "09c780034227a9c95712b3a4cb0c70455ca55e8e4175d046cbe15cee2dfab287"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_aurelio.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_aurelio.jpg.b64",
+     "bytes": 173244,
+     "sha256": "e1852ca7f20448c4e65548d2315938046e43e03c07771877251632be813b80c0"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_celebration.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_celebration.jpg.b64",
+     "bytes": 226911,
+     "sha256": "5e80f7fd51996930b53a344195bab14655dd8c081a2aff1fc2ec644b6e2526b6"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_news.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_news.jpg.b64",
+     "bytes": 224517,
+     "sha256": "c1957da13d881f793ccf43e3217d17de2aa664da7699e5ecd41c4c67ff1e7dcd"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_trail_arrival.jpg.b64",
+     "bytes": 239523,
+     "sha256": "41a422b2213d32d892593d62001c77c00a532a66b35fb44a43618ae4b93593ba"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_trail_resident.jpg.b64",
+     "bytes": 223022,
+     "sha256": "270706c167574b4b5ea6e7afe952d5382b347c24be5eab4b3c105bb8370d33be"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_call_window.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_call_window.jpg.b64",
+     "bytes": 220408,
+     "sha256": "9a1cde08053c482d53b05fa85817770079c8637b7c0fe2035ffeaf93eb9e730e"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_scene_luminaria.jpg.b64",
+     "bytes": 174723,
+     "sha256": "b971916ac39968cef77790edd25c7f4d4f118ae24203c769fb1e4bc97b554e44"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_scene_vetralis.jpg.b64",
+     "bytes": 224574,
+     "sha256": "a77c57f6511a82a093fbdaa99c0009f85ba797eeeb5329163c41a19d65803ba3"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_scene_verdania.jpg.b64",
+     "bytes": 255185,
+     "sha256": "8731375dbb687d0f1538c6d95d9a420de78328e06e5ccadd2bc258076566bbda"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_scene_solmaria.jpg.b64",
+     "bytes": 213664,
+     "sha256": "2269bfc19f3a4bab17505364d544a011773aece5cd063b0b7ad8d1d27fa95329"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_scene_noctivia.jpg.b64",
+     "bytes": 178844,
+     "sha256": "95af5e08ea9182a6bb33ba1b7e72f964d7398262a3dbcab4669eb1ae46f8ffd6"
+    },
+    {
+     "path": "assets/images/avatars/master/athlete_kenji_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__athlete_kenji_journal_extra.jpg.b64",
+     "bytes": 194528,
+     "sha256": "ee420b6d6283f65cfdadbe2c93357c616fba4b34f411205aa71a51c0b4c1f223"
     }
    ]
   },
@@ -6163,6 +7549,12 @@
      "sha256": "f89381c21e137b6207f18408a25056fcad617c447e7aef6289d95b956c8c3675"
     },
     {
+     "path": "assets/images/avatars/labcoat/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__labcoat__festival_dancer_lia.webp.b64",
+     "bytes": 106880,
+     "sha256": "bb8fdca24b3f99310e497874f2ea825781f7e8bef4563151bda9086968f58ca4"
+    },
+    {
      "path": "assets/images/avatars/wave/festival_dancer_lia.webp",
      "remote": "assets__images__avatars__wave__festival_dancer_lia.webp.b64",
      "bytes": 101888,
@@ -6173,6 +7565,12 @@
      "remote": "assets__images__avatars__celebrate__festival_dancer_lia.webp.b64",
      "bytes": 105296,
      "sha256": "65658ac33afa465a14a3f538757b1ceb0fc294ba94b89a593055dd04f6187fca"
+    },
+    {
+     "path": "assets/images/avatars/point/festival_dancer_lia.webp",
+     "remote": "assets__images__avatars__point__festival_dancer_lia.webp.b64",
+     "bytes": 109216,
+     "sha256": "75cd5c6fb3c3ecf88e4cc50cf76a94e14d8d648d792c17e09c944da6d7f9bbfb"
     },
     {
      "path": "assets/images/avatars/evolution/festival_dancer_lia_e2.webp",
@@ -6389,6 +7787,96 @@
      "remote": "assets__images__avatars__emotion__festival_dancer_lia_adult_determination.webp.b64",
      "bytes": 56478,
      "sha256": "5a55da3a0c62c5ff529112a3d9e3c6d71c76c44dfb8a33ddd150cab67db7a7de"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_praise.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_praise.jpg.b64",
+     "bytes": 196344,
+     "sha256": "f706876a3e4b0f7ffe1417acbf5994423402fe8f15d055e2efa299995f31d25b"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_lab.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_lab.jpg.b64",
+     "bytes": 206802,
+     "sha256": "764c5df4ec1c58895e71759e97e9a4806cefcb780bfd2c623f18c3ffe1f12095"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_city.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_city.jpg.b64",
+     "bytes": 197570,
+     "sha256": "4ccde09640c9ee3ed4abcf075e4b3408828ea2d7cc2f18b3fa7de360530183b2"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_aurelio.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_aurelio.jpg.b64",
+     "bytes": 161902,
+     "sha256": "b3edb7b6e0c814ee086c73b87e642861e6516a5ec7b96d8bcb06d20886b58014"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_celebration.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_celebration.jpg.b64",
+     "bytes": 214014,
+     "sha256": "44fe5159a164f1388b12a675a3d92455114dc2dbd292ab8748d08b7cd66d90d9"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_news.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_news.jpg.b64",
+     "bytes": 207398,
+     "sha256": "2268eed46cae0c0c24c07fa9360bb0f35d6d592912455e41840aa153c33da9c0"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_trail_arrival.jpg.b64",
+     "bytes": 234355,
+     "sha256": "86ed6d7f188bab15ed83ed88adf80435ec6fe29575a2f57beb86158f642ae660"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_trail_resident.jpg.b64",
+     "bytes": 199326,
+     "sha256": "f8ea6ebf332869e57df251a379b000b8c3e1896baa769c796208a346ebd57ef3"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_call_window.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_call_window.jpg.b64",
+     "bytes": 232890,
+     "sha256": "22bb7449ffc4be1041a45becf6a4b3a3c5cb1beea955b47be44b56a5a6ce9ca1"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_scene_luminaria.jpg.b64",
+     "bytes": 197096,
+     "sha256": "81de66078cf861cd2a50eaf34f891937ab3f98290bba51256ec0e28c1261720e"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_scene_vetralis.jpg.b64",
+     "bytes": 216388,
+     "sha256": "ce74c5fa676c28db6dbe3b455939542ef402c34a0716e49507a146d2e049f023"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_scene_verdania.jpg.b64",
+     "bytes": 222885,
+     "sha256": "405aa9389440e5f768e6e5e5cd1de1021f72f88020719c970c251e91546146a7"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_scene_solmaria.jpg.b64",
+     "bytes": 189658,
+     "sha256": "8dd2962257be1a4f8cba2deae586296702ce739fe58a81f43f8441f5f277c6a4"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_scene_noctivia.jpg.b64",
+     "bytes": 170294,
+     "sha256": "43dd40ed4e2eeb76f56bf12e9614d8193a3c9d694fd7a2d13477253ddd6ca5a5"
+    },
+    {
+     "path": "assets/images/avatars/master/festival_dancer_lia_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__festival_dancer_lia_journal_extra.jpg.b64",
+     "bytes": 178110,
+     "sha256": "5e7174f9a088c0a62bc210c65d10959a4bd8032fa13cbd0752c2c95c07e9ddf9"
     }
    ]
   },
@@ -6410,6 +7898,12 @@
      "sha256": "98f8e9e6877d0432842c981884c9f003b8ae327e18edc6413eb48c2caf27ca59"
     },
     {
+     "path": "assets/images/avatars/labcoat/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__labcoat__harbor_captain_marina.webp.b64",
+     "bytes": 57982,
+     "sha256": "c94f3cd0fe143a93b5e5cc10759bb71adfde84fd5829138249fcfcf815e19bcc"
+    },
+    {
      "path": "assets/images/avatars/wave/harbor_captain_marina.webp",
      "remote": "assets__images__avatars__wave__harbor_captain_marina.webp.b64",
      "bytes": 66558,
@@ -6420,6 +7914,12 @@
      "remote": "assets__images__avatars__celebrate__harbor_captain_marina.webp.b64",
      "bytes": 69740,
      "sha256": "356ca1c718555732406b67064ddbc76ee1b0e9b1730a51803d63832043c35971"
+    },
+    {
+     "path": "assets/images/avatars/point/harbor_captain_marina.webp",
+     "remote": "assets__images__avatars__point__harbor_captain_marina.webp.b64",
+     "bytes": 53460,
+     "sha256": "8c2e27215788152ec6bfeada1da4884948d93706cc55ae85ead1ca6a7c611e9d"
     },
     {
      "path": "assets/images/avatars/evolution/harbor_captain_marina_e2.webp",
@@ -6636,6 +8136,96 @@
      "remote": "assets__images__avatars__emotion__harbor_captain_marina_adult_determination.webp.b64",
      "bytes": 39452,
      "sha256": "a835c8cadc490db9c4dede22f2bc627dbdf68bb49b897b5240573d5d79b6e4e9"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_praise.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_praise.jpg.b64",
+     "bytes": 169940,
+     "sha256": "8f9e502540d8be031edb483e40663aaa3b4279a3bf5b92d64003585d29759cf9"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_lab.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_lab.jpg.b64",
+     "bytes": 206192,
+     "sha256": "8f5bb2df071a5bf8c3999b62c1f087907ad7425683df98846328e54c0a5cf49b"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_city.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_city.jpg.b64",
+     "bytes": 200082,
+     "sha256": "ca70a435169e635467278902de449c33d15067c995e606fcc0aa17bae3b557ab"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_aurelio.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_aurelio.jpg.b64",
+     "bytes": 161358,
+     "sha256": "c447f83298967f386e78346655345e24053c700fdc62462ae60aa10e1662c2ab"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_celebration.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_celebration.jpg.b64",
+     "bytes": 208491,
+     "sha256": "a81bbe329810aa38239c20f66cc3e8d73a23bad7630fdf0ff1af7bd33a29c427"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_news.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_news.jpg.b64",
+     "bytes": 201957,
+     "sha256": "e0e0894517fa128e5abbc0be3f1cf46a1bbca7971bbc3ca9375cdb4800d043ad"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_trail_arrival.jpg.b64",
+     "bytes": 237996,
+     "sha256": "7beae74b28a5b1378969a276859609255b137c09316ca1691d0f51aeb8e2b211"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_trail_resident.jpg.b64",
+     "bytes": 205716,
+     "sha256": "e5c9cdaa0a41c9b1c6edae81ad3b43109cc946106892fb2cb5f2fcc3e7a1cd5f"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_call_window.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_call_window.jpg.b64",
+     "bytes": 220172,
+     "sha256": "00f29518d6cc33ee8704a1d64ae61178bea42c7819120e86c7ab8a756bb23f73"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_scene_luminaria.jpg.b64",
+     "bytes": 184357,
+     "sha256": "bf3c47df638382a13bf849658ff6da1e22cfadff0735b1fc78579f15544639da"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_scene_vetralis.jpg.b64",
+     "bytes": 210894,
+     "sha256": "08a09c2667a97dcea0a115010fe9df89abf94447bd59f1f6cfc2de49d48ea688"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_scene_verdania.jpg.b64",
+     "bytes": 223759,
+     "sha256": "a9160c03e9fc25863816433467376b6ec1f04f456f3a0ade32c83c6819914ed0"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_scene_solmaria.jpg.b64",
+     "bytes": 189563,
+     "sha256": "4ec85aca7cef0434e18dd414ae2a2de5040b0542fc644d4aecd3e9c4e1010082"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_scene_noctivia.jpg.b64",
+     "bytes": 180165,
+     "sha256": "6929fe97b26ec948327979224cc520be82fd58bde0488033a558b10932733d82"
+    },
+    {
+     "path": "assets/images/avatars/master/harbor_captain_marina_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__harbor_captain_marina_journal_extra.jpg.b64",
+     "bytes": 181834,
+     "sha256": "35c29d0e1f96e54636397fff09fda124e410fcd307fd4c7569c0f9f3f7ff0fc5"
     }
    ]
   },
@@ -6657,6 +8247,12 @@
      "sha256": "871a7212a65dadd416b71543a8da37e274aae0f09f9d905189c029b581846cdd"
     },
     {
+     "path": "assets/images/avatars/labcoat/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__labcoat__forest_guardian_kaia.webp.b64",
+     "bytes": 114094,
+     "sha256": "4ecb5cbe22f201d79a42edf0afb54b1d14c70ff74942908871b691f2288c6d1f"
+    },
+    {
      "path": "assets/images/avatars/wave/forest_guardian_kaia.webp",
      "remote": "assets__images__avatars__wave__forest_guardian_kaia.webp.b64",
      "bytes": 105474,
@@ -6667,6 +8263,12 @@
      "remote": "assets__images__avatars__celebrate__forest_guardian_kaia.webp.b64",
      "bytes": 97654,
      "sha256": "883c72d47f20913d5113c9bfc9df26d14d38075ec16a161ff8b57e3cf81ef1aa"
+    },
+    {
+     "path": "assets/images/avatars/point/forest_guardian_kaia.webp",
+     "remote": "assets__images__avatars__point__forest_guardian_kaia.webp.b64",
+     "bytes": 93844,
+     "sha256": "8149c95a085d2ec2323509ab81c850202032724450eb2ae401d5ae1f1a6695e8"
     },
     {
      "path": "assets/images/avatars/evolution/forest_guardian_kaia_e2.webp",
@@ -6883,6 +8485,96 @@
      "remote": "assets__images__avatars__emotion__forest_guardian_kaia_adult_determination.webp.b64",
      "bytes": 46318,
      "sha256": "62c18b1b8ed5c0387ff83e6ea453bd7e25d52f9cb80d870c94938ad15e9dfdfe"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_praise.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_praise.jpg.b64",
+     "bytes": 166993,
+     "sha256": "304817702630572a3e69995bb00e0d7889df1a9ae851a8a0408ff8ca15f899dd"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_lab.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_lab.jpg.b64",
+     "bytes": 210161,
+     "sha256": "acb3f10bb49ec05951680cfa291c2c24c2ea2f563bcb057e557d0d8ec6bd3838"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_city.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_city.jpg.b64",
+     "bytes": 200684,
+     "sha256": "7d423efeadea28a2d8674065e5b2d6ff3dda0b1eda7951155b66c4806b6f454a"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_aurelio.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_aurelio.jpg.b64",
+     "bytes": 165566,
+     "sha256": "b8f3409ba5c074ec4d74d0be4ac12dd038327543ed4927a2222b8863af7ea8d0"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_celebration.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_celebration.jpg.b64",
+     "bytes": 219597,
+     "sha256": "ab718d2565f747fd99aacbf5200e530b7bcf4215de36694f0ccdb6cc5bd917bc"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_news.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_news.jpg.b64",
+     "bytes": 218855,
+     "sha256": "f1d8440454b29c1dc86fdcb7cf0322c35bc7a6978d61e6cfea31e747cc8099ca"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_trail_arrival.jpg.b64",
+     "bytes": 245533,
+     "sha256": "6ec4f3b35e7ce45a79b61a7b6edbe8d7fb1b184e46a1e0fdc4485a30a8052a64"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_trail_resident.jpg.b64",
+     "bytes": 202333,
+     "sha256": "a3333ef725aa841db44f3f8cb86924e89c0ee7b465d65dedd335f0597cba0ffa"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_call_window.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_call_window.jpg.b64",
+     "bytes": 235841,
+     "sha256": "cb3d73bc256b3c3d4847fa428b68d28f6d07e1f8df773265c2fea6f32c70791d"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_scene_luminaria.jpg.b64",
+     "bytes": 193666,
+     "sha256": "b61bbd7c6bfff8607c22579ec0a722ba5d919c88bade1298f2aa68fdfce1a674"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_scene_vetralis.jpg.b64",
+     "bytes": 208860,
+     "sha256": "1cde2a891217c09ecd227cb67a066a72840b630c82243b7b2d5a122f2c7f585c"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_scene_verdania.jpg.b64",
+     "bytes": 232916,
+     "sha256": "bc1f2ea983d979bec7e857edd909f3b33d2bea85651e8b17521df9a797624bd1"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_scene_solmaria.jpg.b64",
+     "bytes": 205211,
+     "sha256": "2fcc0b1dace682f7bbc85d12806f4895cd1a8f50f9b2079de7aa2b234dd42f4f"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_scene_noctivia.jpg.b64",
+     "bytes": 177127,
+     "sha256": "ba8ffef45b98c9d7e5a561ea9cc4c941821f824d4ae8074b305acb047f5c0f71"
+    },
+    {
+     "path": "assets/images/avatars/master/forest_guardian_kaia_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__forest_guardian_kaia_journal_extra.jpg.b64",
+     "bytes": 181308,
+     "sha256": "ea6c98864e3607c20bf8cdb527233796d9199f5527b01b62af1a2557a29c109a"
     }
    ]
   },
@@ -6904,6 +8596,12 @@
      "sha256": "a4281e6d1aedac1a43a99eac64661952b70c3ee8b894e44d6a77266feecb4299"
     },
     {
+     "path": "assets/images/avatars/labcoat/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__labcoat__inventor_elder_otto.webp.b64",
+     "bytes": 65978,
+     "sha256": "c1fd089e80927f02ed773b59250ec59806dfbc6ae3ee6622381090f1372e8322"
+    },
+    {
      "path": "assets/images/avatars/wave/inventor_elder_otto.webp",
      "remote": "assets__images__avatars__wave__inventor_elder_otto.webp.b64",
      "bytes": 78540,
@@ -6914,6 +8612,12 @@
      "remote": "assets__images__avatars__celebrate__inventor_elder_otto.webp.b64",
      "bytes": 79436,
      "sha256": "dd1a0828edd3ce69dd5cf8c28727cbaf4bcc9a7ccef494b261f3ed36369e5fec"
+    },
+    {
+     "path": "assets/images/avatars/point/inventor_elder_otto.webp",
+     "remote": "assets__images__avatars__point__inventor_elder_otto.webp.b64",
+     "bytes": 60268,
+     "sha256": "5f62f40c204610ae3677c55a4f1fcd3fd47b7d3f5b20b58602afa59f498c3a51"
     },
     {
      "path": "assets/images/avatars/evolution/inventor_elder_otto_e2.webp",
@@ -7130,6 +8834,96 @@
      "remote": "assets__images__avatars__emotion__inventor_elder_otto_adult_determination.webp.b64",
      "bytes": 42776,
      "sha256": "cb37f367a40c67e3a49d8c0f32c2df72c7ad45b71ce0989975ca478aa4edeef3"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_praise.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_praise.jpg.b64",
+     "bytes": 154613,
+     "sha256": "a4559d0e4bbc3d320b9f308328e740495ea8ec600427e7914ebc17f37b729c60"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_lab.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_lab.jpg.b64",
+     "bytes": 241242,
+     "sha256": "677ca7612943bcd148cdcc371c3a37635e513483aa62c1907bb4e1b37fc16531"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_city.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_city.jpg.b64",
+     "bytes": 225727,
+     "sha256": "afb98b411a819e06c1be888316bd13c99921f3c07355c1562bc1141282f521b8"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_aurelio.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_aurelio.jpg.b64",
+     "bytes": 179485,
+     "sha256": "1ecc6819c9871e18cac4c3a90ecb448aeba4efadd020757efda6c5e28bed0389"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_celebration.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_celebration.jpg.b64",
+     "bytes": 232736,
+     "sha256": "5a0e7059a48ee8ea149aef0784cb35829db37c9f2f91a4f6a4dfddbf8f6307cd"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_news.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_news.jpg.b64",
+     "bytes": 229992,
+     "sha256": "fab7f9a2ffc949181f57c005bcdd4f6fc984ebb981ccf4d96628dc84bf4cba66"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_trail_arrival.jpg.b64",
+     "bytes": 238172,
+     "sha256": "5e6aabb5c2b0d550d884fd705ac7ffb814dcbc4ec0852189841f1f284a66b10f"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_trail_resident.jpg.b64",
+     "bytes": 221509,
+     "sha256": "580bccee3fcd66e2ef695f78beeac08f13019599f482e1ca2436b90fe6e6a9ac"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_call_window.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_call_window.jpg.b64",
+     "bytes": 225783,
+     "sha256": "f0b1dfd64a97cde7ea747741534c48d110d77b19bb8dd790da830a351edd065a"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_scene_luminaria.jpg.b64",
+     "bytes": 189127,
+     "sha256": "e3f398eea837d97e996f8c794ffe84fc15c576db0dabef8958399819f7c5ceda"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_scene_vetralis.jpg.b64",
+     "bytes": 246150,
+     "sha256": "630ef07d3ffbba443735f720305965c70b8afd6e5b3e4e762ac7637ebab7e480"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_scene_verdania.jpg.b64",
+     "bytes": 272636,
+     "sha256": "8f4b788d28fb0fc7ce0d4931a889e5a7a1dfa954c4ca4130cabdd5c62a0028b6"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_scene_solmaria.jpg.b64",
+     "bytes": 227910,
+     "sha256": "8546b7c65bebe1691142b3ad3f2893711d9475735650d4ee37c393402db2f499"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_scene_noctivia.jpg.b64",
+     "bytes": 176580,
+     "sha256": "a5ed809f55667b84348aacecc25f340ff641e8e01f256701959c72a9f785a3ac"
+    },
+    {
+     "path": "assets/images/avatars/master/inventor_elder_otto_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__inventor_elder_otto_journal_extra.jpg.b64",
+     "bytes": 188953,
+     "sha256": "23fc97cb959f621fb3bd1e40c231b132aaeaf43a135c030b1edb6c7d2af0525d"
     }
    ]
   },
@@ -7151,6 +8945,12 @@
      "sha256": "2587a31fbfe29f988e95d0c9d07deb8caeeaa8d13a12ff491f3949803210936c"
     },
     {
+     "path": "assets/images/avatars/labcoat/astronomer_zara.webp",
+     "remote": "assets__images__avatars__labcoat__astronomer_zara.webp.b64",
+     "bytes": 58616,
+     "sha256": "76cb8bea6452795b8c0f695380532baf96d7ac828af0155f83b6b8fbac375285"
+    },
+    {
      "path": "assets/images/avatars/wave/astronomer_zara.webp",
      "remote": "assets__images__avatars__wave__astronomer_zara.webp.b64",
      "bytes": 64464,
@@ -7161,6 +8961,12 @@
      "remote": "assets__images__avatars__celebrate__astronomer_zara.webp.b64",
      "bytes": 61480,
      "sha256": "2d40958e728c9c41079cdd9d099d612b12d6bd607a48fcc74881c02391ee8b88"
+    },
+    {
+     "path": "assets/images/avatars/point/astronomer_zara.webp",
+     "remote": "assets__images__avatars__point__astronomer_zara.webp.b64",
+     "bytes": 58170,
+     "sha256": "e8f411e57e50f5186a58e7cd5252ce12991a1c77717bdfbb64a9be5437443d85"
     },
     {
      "path": "assets/images/avatars/evolution/astronomer_zara_e2.webp",
@@ -7377,6 +9183,96 @@
      "remote": "assets__images__avatars__emotion__astronomer_zara_adult_determination.webp.b64",
      "bytes": 36322,
      "sha256": "79dd57dbf03b5546df27dc87a8f01e81836779b3f25f55f842d6dd9a97e90ce1"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_praise.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_praise.jpg.b64",
+     "bytes": 169387,
+     "sha256": "385af8c6dc8aadea30d756d4419098d371a46417e1f3f8ff5bdd969779b27d06"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_lab.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_lab.jpg.b64",
+     "bytes": 210605,
+     "sha256": "296359e287474a6f02fdf8a3b2fedfb8380bf709ba568871be1f13103f56f91f"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_city.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_city.jpg.b64",
+     "bytes": 207263,
+     "sha256": "88725f926c2da5a42dc3a89ab5f39dfdeb592dc8847fee0ac109e35e06bd835f"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_aurelio.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_aurelio.jpg.b64",
+     "bytes": 169677,
+     "sha256": "7690faa0300f14ad3a0a6ee1c58c3bac50fbafe5633a8b58f81c15dd7e153364"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_celebration.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_celebration.jpg.b64",
+     "bytes": 214217,
+     "sha256": "1e0236106a1a22d94770afbf39cc1bf04d299779af120c1ed81b0dc5ec8aa328"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_news.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_news.jpg.b64",
+     "bytes": 188390,
+     "sha256": "dfc303acd652cd93f0b4c160547595e39b1231c7ed89234995fab0aaaa6701b9"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_trail_arrival.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_trail_arrival.jpg.b64",
+     "bytes": 228343,
+     "sha256": "81c09c8f6c00194e5e13570f02361e1808c927e746364f54947968da35695920"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_trail_resident.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_trail_resident.jpg.b64",
+     "bytes": 199218,
+     "sha256": "bdd99b1220fe6d3af3897bf32f5dd93f77367490c00412cf99f38549f470566e"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_call_window.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_call_window.jpg.b64",
+     "bytes": 225667,
+     "sha256": "7d4def0319bc3753e77b7cc29fbcdc08715e0663c53b011b1dd7bd82485486c0"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_scene_luminaria.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_scene_luminaria.jpg.b64",
+     "bytes": 192055,
+     "sha256": "ef30301dce6630afd1e817510995e05ebeff3b646b00ec70c21ed03e6ea76ab7"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_scene_vetralis.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_scene_vetralis.jpg.b64",
+     "bytes": 219816,
+     "sha256": "0157f48d1509b2c98d30bcc7a2b0e626d92177d873a0db3391cab641f2fe6450"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_scene_verdania.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_scene_verdania.jpg.b64",
+     "bytes": 219822,
+     "sha256": "0ce25416a2be275505216ccda567bdf62160eaf15bb1d7a5070da845c4fbb74e"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_scene_solmaria.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_scene_solmaria.jpg.b64",
+     "bytes": 187064,
+     "sha256": "730acc9bdaced5a696ec042f585c1b99c68eb29b24556b35d5a84c13e573ab87"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_scene_noctivia.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_scene_noctivia.jpg.b64",
+     "bytes": 175243,
+     "sha256": "4514c04daae73947c1a9aa11a2145d3d42c6a28ba310ba7a9b9e58fd3c179d59"
+    },
+    {
+     "path": "assets/images/avatars/master/astronomer_zara_journal_extra.jpg",
+     "remote": "assets__images__avatars__master__astronomer_zara_journal_extra.jpg.b64",
+     "bytes": 186206,
+     "sha256": "d8baa15d908d933aed9d8882fa974293a60bb71d3ab180197c891b3cf52f8ac3"
     }
    ]
   },
