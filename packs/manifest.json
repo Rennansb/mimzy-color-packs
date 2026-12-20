@@ -7490,14 +7490,14 @@
     {
      "path": "assets/images/story/miliis_telejornal.jpg",
      "remote": "assets__images__story__miliis_telejornal.jpg.b64",
-     "bytes": 212384,
-     "sha256": "4421fb615422b1405908089ba37f17d37480162b62069566094aedf7fd9051fd"
+     "bytes": 250608,
+     "sha256": "cb8b638bfbc3a1c17a6232bcd245e519fdf7cdf0fcc76919546a70cc3de7cfee"
     },
     {
      "path": "assets/images/story/miliis_testemunha.jpg",
      "remote": "assets__images__story__miliis_testemunha.jpg.b64",
-     "bytes": 255298,
-     "sha256": "3d68f4ebe6cc5381882e4bdb6e07aa1ac63c52c44fe94238005a29621506571b"
+     "bytes": 278952,
+     "sha256": "93590f86272769e6fc0c892d774955cdc986f505804039a04d012990929f0cc3"
     },
     {
      "path": "assets/images/story/prisma_lab_bg.jpg",
@@ -7836,7 +7836,7 @@
   },
   {
    "id": "city_pack",
-   "namePt": "Cidade Prisma (cenas e moradores)",
+   "namePt": "Luminária (cenas e moradores)",
    "embedded": false,
    "files": [
     {
@@ -8797,8 +8797,8 @@
     {
      "path": "assets/master/journal_extra_scene.jpg",
      "remote": "assets__master__journal_extra_scene.jpg.b64",
-     "bytes": 182911,
-     "sha256": "c2278703b3c0238df96d10bfda5d05c233a33dce7636d5c4ec4614772942c0bd"
+     "bytes": 225864,
+     "sha256": "74ef99131aa2d80663df1a5068e37549a4278f82aabb7d68c3114c282ce7aa68"
     },
     {
      "path": "assets/master/scene_aurelia_lab.jpg",
